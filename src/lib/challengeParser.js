@@ -511,7 +511,23 @@ function normalizeBookKey(title) {
     .trim();
 }
 
-// Parse one Day block into { dayInfo, entryDate, books: [...], reflection }
+function cleanReflectionText(raw) {
+  if (!raw) return null;
+  const cleaned = raw
+    .replace(/^>\s*/gm, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (
+    !cleaned ||
+    /^(?:skipped(?:\s+today)?|none|nil|n\/?a|na|nothing|no\s+reflection|-+|\.+)$/i.test(
+      cleaned,
+    )
+  ) {
+    return null;
+  }
+  return cleaned;
+}
+
 function parseDayBlock(blockText, fallbackDateIso) {
   const lines = blockText.split(/\r?\n/);
   const dayInfo = parseDayHeader(lines[0]);
@@ -669,12 +685,12 @@ function parseDayBlock(blockText, fallbackDateIso) {
       /^(?:quick\s*reflection(?:\s*\/\s*[^:]+)?|reflection|thoughts?|quote|fav(?:ourite)?\s*line|notes?|takeaway)\s*[:\-–]\s*(.*)$/i,
     );
     if (reflMatch) {
-      const reflText = reflMatch[1].trim();
+      const reflText = cleanReflectionText(reflMatch[1]);
       if (currentBook) {
-        currentBook.reflection = reflText || null;
+        currentBook.reflection = reflText;
         capturingReflectionTarget = "book";
       } else {
-        generalReflection = reflText || null;
+        generalReflection = reflText;
         capturingReflectionTarget = "general";
       }
       continue;
@@ -682,15 +698,17 @@ function parseDayBlock(blockText, fallbackDateIso) {
 
     // Continuation of multi-line reflection
     if (capturingReflectionTarget === "book" && currentBook) {
-      currentBook.reflection = currentBook.reflection
-        ? `${currentBook.reflection} ${stripped}`
-        : stripped;
+      currentBook.reflection = cleanReflectionText(
+        currentBook.reflection
+          ? `${currentBook.reflection} ${stripped}`
+          : stripped,
+      );
       continue;
     }
     if (capturingReflectionTarget === "general") {
-      generalReflection = generalReflection
-        ? `${generalReflection} ${stripped}`
-        : stripped;
+      generalReflection = cleanReflectionText(
+        generalReflection ? `${generalReflection} ${stripped}` : stripped,
+      );
       continue;
     }
 
@@ -822,6 +840,7 @@ export function parseChallengeExport(
 
   const messages = tokenizeMessages(rawText);
   const readerMap = new Map();
+  const seenBlockKeys = new Set();
   const unparsedMessages = [];
   const dailyMap = new Map();
   const timeOfDayBuckets = {
@@ -889,6 +908,12 @@ export function parseChallengeExport(
       if (!parsed) continue;
 
       const { dayInfo, entryDate, books, generalReflection } = parsed;
+      const blockSig = `${rawSender}|${dayInfo.primaryDay}|${entryDate}|${books
+        .map((b) => `${normalizeBookKey(b.title)}:${b.progress?.raw || ""}`)
+        .join(",")}`;
+      if (seenBlockKeys.has(blockSig)) continue;
+      seenBlockKeys.add(blockSig);
+
       for (const d of dayInfo.allDays) {
         reader.loggedDaysSet.add(d);
       }
@@ -1188,6 +1213,16 @@ export function parseChallengeExport(
       b.date.localeCompare(a.date) || b.dayNumber - a.dayNumber,
   );
 
+  // Deduplicate identical reflections by the same reader on the same book
+  const seenReflFeed = new Set();
+  const uniqueReflections = [];
+  for (const item of reflections) {
+    const sig = `${item.readerId}|${item.bookKey}|${item.text.toLowerCase()}`;
+    if (seenReflFeed.has(sig)) continue;
+    seenReflFeed.add(sig);
+    uniqueReflections.push(item);
+  }
+
   const dailyActivity = [...dailyMap.values()]
     .filter((d) => d.date >= CHALLENGE_START_ISO)
     .sort((a, b) => a.date.localeCompare(b.date))
@@ -1286,7 +1321,7 @@ export function parseChallengeExport(
     topAuthors,
     readers,
     books,
-    reflections: reflections.slice(0, 150),
+    reflections: uniqueReflections.slice(0, 150),
     unparsedMessages,
     missingPageCountBooks: [...missingPageCountBooksMap.values()],
   };

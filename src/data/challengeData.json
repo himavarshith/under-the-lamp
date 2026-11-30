@@ -7,15 +7,15 @@
     "currentChallengeDay": 11,
     "latestActivityDate": "2026-11-30",
     "activeCutoffDate": "2026-11-27",
-    "generatedAt": "2026-11-30T10:49:05.451Z"
+    "generatedAt": "2026-11-30T11:08:27.078Z"
   },
   "stats": {
     "activeReaders": 50,
     "totalParticipants": 70,
-    "totalCheckIns": 504,
-    "totalDirectPagesLogged": 13951,
+    "totalCheckIns": 503,
+    "totalDirectPagesLogged": 13915,
     "totalEquivalentPagesLogged": 2412,
-    "totalPagesLogged": 16363,
+    "totalPagesLogged": 16327,
     "totalUniqueBooks": 134,
     "totalCompletions": 31,
     "multiBookReaders": 37,
@@ -84,9 +84,9 @@
     },
     {
       "date": "2026-11-29",
-      "checkIns": 40,
+      "checkIns": 39,
       "uniqueReaders": 39,
-      "pagesLogged": 1452
+      "pagesLogged": 1416
     },
     {
       "date": "2026-11-30",
@@ -735,10 +735,10 @@
       ],
       "currentStreak": 11,
       "longestStreak": 11,
-      "totalCheckIns": 12,
-      "directPagesLogged": 325,
+      "totalCheckIns": 11,
+      "directPagesLogged": 289,
       "equivalentPagesLogged": 0,
-      "totalPagesLogged": 325,
+      "totalPagesLogged": 289,
       "booksCount": 4,
       "booksCompleted": 2,
       "currentBook": {
@@ -911,10 +911,10 @@
           "key": "andha ullu",
           "title": "Andha Ullu",
           "author": "Sadegh Hedayat 🦉",
-          "logsCount": 4,
-          "directPagesLogged": 58,
+          "logsCount": 3,
+          "directPagesLogged": 42,
           "equivalentPagesLogged": 0,
-          "totalPagesLogged": 58,
+          "totalPagesLogged": 42,
           "bookTotalPages": null,
           "latestProgress": "25-40",
           "isFinished": false,
@@ -923,11 +923,6 @@
             {
               "dayNumber": 9,
               "date": "2026-11-28",
-              "text": "A morbid tale of being"
-            },
-            {
-              "dayNumber": 10,
-              "date": "2026-11-29",
               "text": "A morbid tale of being"
             },
             {
@@ -946,20 +941,15 @@
           "key": "dead in the water",
           "title": "Dead in the Water",
           "author": "Matthew Campbell 🚢",
-          "logsCount": 3,
-          "directPagesLogged": 61,
+          "logsCount": 2,
+          "directPagesLogged": 41,
           "equivalentPagesLogged": 0,
-          "totalPagesLogged": 61,
+          "totalPagesLogged": 41,
           "bookTotalPages": null,
           "latestProgress": "20-40",
           "isFinished": false,
           "lastReadDate": "2026-11-30",
           "reflections": [
-            {
-              "dayNumber": 10,
-              "date": "2026-11-29",
-              "text": "Deep dive into one of the most secretive businesses"
-            },
             {
               "dayNumber": 10,
               "date": "2026-11-29",
@@ -975,8 +965,8 @@
       ],
       "checkIns": [
         {
-          "id": "ari-100-11-2026-11-30-11",
-          "seq": 11,
+          "id": "ari-100-11-2026-11-30-10",
+          "seq": 10,
           "dayNumber": 11,
           "allDays": [
             11
@@ -1019,52 +1009,6 @@
           "directPagesCount": 37,
           "equivalentPagesCount": 0,
           "pagesCount": 37
-        },
-        {
-          "id": "ari-100-10-2026-11-29-10",
-          "seq": 10,
-          "dayNumber": 10,
-          "allDays": [
-            10
-          ],
-          "date": "2026-11-29",
-          "postedDate": "2026-11-29",
-          "actDate": "2026-11-29",
-          "time": "8:40 AM",
-          "books": [
-            {
-              "title": "Andha Ullu",
-              "author": "Sadegh Hedayat 🦉",
-              "progress": {
-                "raw": "10-25",
-                "type": "pages",
-                "start": 10,
-                "end": 25,
-                "delta": 16,
-                "pagesCount": 16,
-                "isFinished": false
-              },
-              "reflection": "A morbid tale of being"
-            },
-            {
-              "title": "Dead in the Water",
-              "author": "Matthew Campbell 🚢",
-              "progress": {
-                "raw": "1-20",
-                "type": "pages",
-                "start": 1,
-                "end": 20,
-                "delta": 20,
-                "pagesCount": 20,
-                "isFinished": false
-              },
-              "reflection": "Deep dive into one of the most secretive businesses"
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 36,
-          "equivalentPagesCount": 0,
-          "pagesCount": 36
         },
         {
           "id": "ari-100-10-2026-11-29-9",
@@ -2069,7 +2013,7 @@
             {
               "dayNumber": 10,
               "date": "2026-11-29",
-              "text": "> \" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
+              "text": "\" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
             }
           ]
         },
@@ -2094,7 +2038,7 @@
             {
               "dayNumber": 2,
               "date": "2026-11-21",
-              "text": "It's sad to know that the  teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
+              "text": "It's sad to know that the teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
             },
             {
               "dayNumber": 3,
@@ -2243,7 +2187,7 @@
                 "pagesCount": 107,
                 "isFinished": false
               },
-              "reflection": "> \" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
+              "reflection": "\" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
             }
           ],
           "generalReflection": null,
@@ -2611,7 +2555,7 @@
                 "pagesCount": 7,
                 "isFinished": false
               },
-              "reflection": "It's sad to know that the  teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
+              "reflection": "It's sad to know that the teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
             },
             {
               "title": "this substack article, ( https://benthams.substack.com/p/against-biodiversity )",
@@ -8092,11 +8036,6 @@
             "text": "Further divide between the intellectuals in Europe due to the WW 1 and impact on their research due to it."
           },
           {
-            "dayNumber": 5,
-            "date": "2026-11-24",
-            "text": "skipped today"
-          },
-          {
             "dayNumber": 6,
             "date": "2026-11-25",
             "text": "Divorce and relationship with his son."
@@ -8107,19 +8046,9 @@
             "text": "Amused to see how people were far ahead in thoughts and ideas back then."
           },
           {
-            "dayNumber": 8,
-            "date": "2026-11-27",
-            "text": "Skipped today"
-          },
-          {
             "dayNumber": 9,
             "date": "2026-11-28",
             "text": "Scientists on Earth are trying to figure out the reason for an anomaly in Mercury’s orbit. I wonder why? Any thoughts?"
-          },
-          {
-            "dayNumber": 10,
-            "date": "2026-11-29",
-            "text": "Skipped today"
           }
         ]
       },
@@ -8158,11 +8087,6 @@
               "text": "Further divide between the intellectuals in Europe due to the WW 1 and impact on their research due to it."
             },
             {
-              "dayNumber": 5,
-              "date": "2026-11-24",
-              "text": "skipped today"
-            },
-            {
               "dayNumber": 6,
               "date": "2026-11-25",
               "text": "Divorce and relationship with his son."
@@ -8173,19 +8097,9 @@
               "text": "Amused to see how people were far ahead in thoughts and ideas back then."
             },
             {
-              "dayNumber": 8,
-              "date": "2026-11-27",
-              "text": "Skipped today"
-            },
-            {
               "dayNumber": 9,
               "date": "2026-11-28",
               "text": "Scientists on Earth are trying to figure out the reason for an anomaly in Mercury’s orbit. I wonder why? Any thoughts?"
-            },
-            {
-              "dayNumber": 10,
-              "date": "2026-11-29",
-              "text": "Skipped today"
             }
           ]
         },
@@ -8295,7 +8209,7 @@
                 "pagesCount": 0,
                 "isFinished": false
               },
-              "reflection": "Skipped today"
+              "reflection": null
             },
             {
               "title": "Belonging. A journey of love",
@@ -8387,7 +8301,7 @@
                 "pagesCount": 0,
                 "isFinished": false
               },
-              "reflection": "Skipped today"
+              "reflection": null
             },
             {
               "title": "Belonging. A journey of love",
@@ -8525,7 +8439,7 @@
                 "pagesCount": 0,
                 "isFinished": false
               },
-              "reflection": "skipped today"
+              "reflection": null
             },
             {
               "title": "Belonging, a journey of love",
@@ -14227,7 +14141,7 @@
           {
             "dayNumber": 6,
             "date": "2026-11-25",
-            "text": "It was yesterday Loris meandering  were starting to make sense.   Now again she is becoming a mystery"
+            "text": "It was yesterday Loris meandering were starting to make sense. Now again she is becoming a mystery"
           },
           {
             "dayNumber": 7,
@@ -14278,7 +14192,7 @@
             {
               "dayNumber": 6,
               "date": "2026-11-25",
-              "text": "It was yesterday Loris meandering  were starting to make sense.   Now again she is becoming a mystery"
+              "text": "It was yesterday Loris meandering were starting to make sense. Now again she is becoming a mystery"
             },
             {
               "dayNumber": 7,
@@ -14577,7 +14491,7 @@
                 "pagesCount": 7,
                 "isFinished": false
               },
-              "reflection": "It was yesterday Loris meandering  were starting to make sense.   Now again she is becoming a mystery"
+              "reflection": "It was yesterday Loris meandering were starting to make sense. Now again she is becoming a mystery"
             }
           ],
           "generalReflection": null,
@@ -17399,7 +17313,7 @@
             {
               "dayNumber": 9,
               "date": "2026-11-29",
-              "text": "previously on my DNF list,  I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
+              "text": "previously on my DNF list, I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
             }
           ]
         }
@@ -17429,7 +17343,7 @@
                 "pagesCount": 22,
                 "isFinished": false
               },
-              "reflection": "previously on my DNF list,  I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
+              "reflection": "previously on my DNF list, I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
             }
           ],
           "generalReflection": null,
@@ -24816,17 +24730,6 @@
       "completionsCount": 0,
       "reflections": [
         {
-          "id": "girish-einstein his life and universe-10-2026-11-29",
-          "readerId": "girish",
-          "readerName": "Girish",
-          "bookKey": "einstein his life and universe",
-          "bookTitle": "Einstein, his life and universe",
-          "author": "Walter Isaacson",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "Skipped today"
-        },
-        {
           "id": "girish-einstein his life and universe-9-2026-11-28",
           "readerId": "girish",
           "readerName": "Girish",
@@ -24836,17 +24739,6 @@
           "dayNumber": 9,
           "date": "2026-11-28",
           "text": "Scientists on Earth are trying to figure out the reason for an anomaly in Mercury’s orbit. I wonder why? Any thoughts?"
-        },
-        {
-          "id": "girish-einstein his life and universe-8-2026-11-27",
-          "readerId": "girish",
-          "readerName": "Girish",
-          "bookKey": "einstein his life and universe",
-          "bookTitle": "Einstein, his life and universe",
-          "author": "Walter Isaacson",
-          "dayNumber": 8,
-          "date": "2026-11-27",
-          "text": "Skipped today"
         },
         {
           "id": "girish-einstein his life and universe-7-2026-11-26",
@@ -24871,15 +24763,37 @@
           "text": "Divorce and relationship with his son."
         },
         {
-          "id": "girish-einstein his life and universe-5-2026-11-24",
+          "id": "girish-einstein his life and universe-4-2026-11-23",
           "readerId": "girish",
           "readerName": "Girish",
           "bookKey": "einstein his life and universe",
           "bookTitle": "Einstein, his life and universe",
           "author": "Walter Isaacson",
-          "dayNumber": 5,
-          "date": "2026-11-24",
-          "text": "skipped today"
+          "dayNumber": 4,
+          "date": "2026-11-23",
+          "text": "Further divide between the intellectuals in Europe due to the WW 1 and impact on their research due to it."
+        },
+        {
+          "id": "girish-einstein his life and universe-3-2026-11-22",
+          "readerId": "girish",
+          "readerName": "Girish",
+          "bookKey": "einstein his life and universe",
+          "bookTitle": "Einstein, his life and universe",
+          "author": "Walter Isaacson",
+          "dayNumber": 3,
+          "date": "2026-11-22",
+          "text": "impact of the First World War and the split between the scientific community in Europe."
+        },
+        {
+          "id": "girish-einstein his life and universe-2-2026-11-21",
+          "readerId": "girish",
+          "readerName": "Girish",
+          "bookKey": "einstein his life and universe",
+          "bookTitle": "Einstein, his life and universe",
+          "author": "Walter Isaacson",
+          "dayNumber": 2,
+          "date": "2026-11-21",
+          "text": "In 1912, Einstein is trying to prove that a straight line on Earth is not actually a straight line; and now my head is spinning. 😵‍💫"
         }
       ]
     },
@@ -25452,7 +25366,7 @@
           "author": "Clarice Lispector",
           "dayNumber": 6,
           "date": "2026-11-25",
-          "text": "It was yesterday Loris meandering  were starting to make sense.   Now again she is becoming a mystery"
+          "text": "It was yesterday Loris meandering were starting to make sense. Now again she is becoming a mystery"
         },
         {
           "id": "karthick-apprenticeship or the book of pleasures-5-2026-11-24",
@@ -26399,70 +26313,6 @@
       ]
     },
     {
-      "key": "andha ullu",
-      "title": "Andha Ullu",
-      "author": "Sadegh Hedayat 🦉",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "ari-100",
-          "name": "Ari",
-          "isFinished": false,
-          "logsCount": 4,
-          "latestProgress": "25-40"
-        }
-      ],
-      "checkInsCount": 4,
-      "totalPagesLogged": 58,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "ari-100-andha ullu-11-2026-11-30",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "andha ullu",
-          "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
-          "dayNumber": 11,
-          "date": "2026-11-30",
-          "text": "A morbid tale of being"
-        },
-        {
-          "id": "ari-100-andha ullu-10-2026-11-29",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "andha ullu",
-          "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "A morbid tale of being"
-        },
-        {
-          "id": "ari-100-andha ullu-10-2026-11-29",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "andha ullu",
-          "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "A morbid tale of being"
-        },
-        {
-          "id": "ari-100-andha ullu-9-2026-11-28",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "andha ullu",
-          "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
-          "dayNumber": 9,
-          "date": "2026-11-28",
-          "text": "A morbid tale of being"
-        }
-      ]
-    },
-    {
       "key": "beloved",
       "title": "Beloved",
       "author": "Toni Morrison",
@@ -26703,7 +26553,7 @@
           "author": "Scott Hawkins (Re-read)",
           "dayNumber": 10,
           "date": "2026-11-29",
-          "text": "> \" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
+          "text": "\" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
         },
         {
           "id": "abhi-library at mount char-7-2026-11-26",
@@ -26769,6 +26619,59 @@
       "reflections": []
     },
     {
+      "key": "andha ullu",
+      "title": "Andha Ullu",
+      "author": "Sadegh Hedayat 🦉",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "ari-100",
+          "name": "Ari",
+          "isFinished": false,
+          "logsCount": 3,
+          "latestProgress": "25-40"
+        }
+      ],
+      "checkInsCount": 3,
+      "totalPagesLogged": 42,
+      "completionsCount": 0,
+      "reflections": [
+        {
+          "id": "ari-100-andha ullu-11-2026-11-30",
+          "readerId": "ari-100",
+          "readerName": "Ari",
+          "bookKey": "andha ullu",
+          "bookTitle": "Andha Ullu",
+          "author": "Sadegh Hedayat 🦉",
+          "dayNumber": 11,
+          "date": "2026-11-30",
+          "text": "A morbid tale of being"
+        },
+        {
+          "id": "ari-100-andha ullu-10-2026-11-29",
+          "readerId": "ari-100",
+          "readerName": "Ari",
+          "bookKey": "andha ullu",
+          "bookTitle": "Andha Ullu",
+          "author": "Sadegh Hedayat 🦉",
+          "dayNumber": 10,
+          "date": "2026-11-29",
+          "text": "A morbid tale of being"
+        },
+        {
+          "id": "ari-100-andha ullu-9-2026-11-28",
+          "readerId": "ari-100",
+          "readerName": "Ari",
+          "bookKey": "andha ullu",
+          "bookTitle": "Andha Ullu",
+          "author": "Sadegh Hedayat 🦉",
+          "dayNumber": 9,
+          "date": "2026-11-28",
+          "text": "A morbid tale of being"
+        }
+      ]
+    },
+    {
       "key": "best offer wins",
       "title": "Best Offer Wins",
       "author": "Marisa Kashino",
@@ -26796,59 +26699,6 @@
           "dayNumber": 5,
           "date": "2026-11-24",
           "text": "May the best offer win"
-        }
-      ]
-    },
-    {
-      "key": "dead in the water",
-      "title": "Dead in the Water",
-      "author": "Matthew Campbell 🚢",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "ari-100",
-          "name": "Ari",
-          "isFinished": false,
-          "logsCount": 3,
-          "latestProgress": "20-40"
-        }
-      ],
-      "checkInsCount": 3,
-      "totalPagesLogged": 61,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "ari-100-dead in the water-11-2026-11-30",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "dead in the water",
-          "bookTitle": "Dead in the Water",
-          "author": "Matthew Campbell 🚢",
-          "dayNumber": 11,
-          "date": "2026-11-30",
-          "text": "Deep dive into one of the most secretive businesses"
-        },
-        {
-          "id": "ari-100-dead in the water-10-2026-11-29",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "dead in the water",
-          "bookTitle": "Dead in the Water",
-          "author": "Matthew Campbell 🚢",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "Deep dive into one of the most secretive businesses"
-        },
-        {
-          "id": "ari-100-dead in the water-10-2026-11-29",
-          "readerId": "ari-100",
-          "readerName": "Ari",
-          "bookKey": "dead in the water",
-          "bookTitle": "Dead in the Water",
-          "author": "Matthew Campbell 🚢",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "Deep dive into one of the most secretive businesses"
         }
       ]
     },
@@ -27047,7 +26897,7 @@
           "author": "David Pearce",
           "dayNumber": 2,
           "date": "2026-11-21",
-          "text": "It's sad to know that the  teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
+          "text": "It's sad to know that the teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
         },
         {
           "id": "abhi-hedonistic imperative-1-2026-11-20",
@@ -27363,6 +27213,48 @@
           "dayNumber": 7,
           "date": "2026-11-27",
           "text": "Recently, a non reader friend surprisingly, recommended Fyodor Dostoevsky.I've never read him, but I'm curious to understand what makes his writing so profound. Though I've always wondered if some of the hype also comes from the intellectual image associated with reading him. No offence to his admirers... perhaps it's time I find out for myself and (should probably pick it up instead of judging🥲)"
+        }
+      ]
+    },
+    {
+      "key": "dead in the water",
+      "title": "Dead in the Water",
+      "author": "Matthew Campbell 🚢",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "ari-100",
+          "name": "Ari",
+          "isFinished": false,
+          "logsCount": 2,
+          "latestProgress": "20-40"
+        }
+      ],
+      "checkInsCount": 2,
+      "totalPagesLogged": 41,
+      "completionsCount": 0,
+      "reflections": [
+        {
+          "id": "ari-100-dead in the water-11-2026-11-30",
+          "readerId": "ari-100",
+          "readerName": "Ari",
+          "bookKey": "dead in the water",
+          "bookTitle": "Dead in the Water",
+          "author": "Matthew Campbell 🚢",
+          "dayNumber": 11,
+          "date": "2026-11-30",
+          "text": "Deep dive into one of the most secretive businesses"
+        },
+        {
+          "id": "ari-100-dead in the water-10-2026-11-29",
+          "readerId": "ari-100",
+          "readerName": "Ari",
+          "bookKey": "dead in the water",
+          "bookTitle": "Dead in the Water",
+          "author": "Matthew Campbell 🚢",
+          "dayNumber": 10,
+          "date": "2026-11-29",
+          "text": "Deep dive into one of the most secretive businesses"
         }
       ]
     },
@@ -28278,7 +28170,7 @@
           "author": "",
           "dayNumber": 9,
           "date": "2026-11-29",
-          "text": "previously on my DNF list,  I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
+          "text": "previously on my DNF list, I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
         }
       ]
     },
@@ -28688,50 +28580,6 @@
       "text": "Deep dive into one of the most secretive businesses"
     },
     {
-      "id": "ari-100-andha ullu-10-2026-11-29",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "andha ullu",
-      "bookTitle": "Andha Ullu",
-      "author": "Sadegh Hedayat 🦉",
-      "dayNumber": 10,
-      "date": "2026-11-29",
-      "text": "A morbid tale of being"
-    },
-    {
-      "id": "ari-100-andha ullu-10-2026-11-29",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "andha ullu",
-      "bookTitle": "Andha Ullu",
-      "author": "Sadegh Hedayat 🦉",
-      "dayNumber": 10,
-      "date": "2026-11-29",
-      "text": "A morbid tale of being"
-    },
-    {
-      "id": "ari-100-dead in the water-10-2026-11-29",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "dead in the water",
-      "bookTitle": "Dead in the Water",
-      "author": "Matthew Campbell 🚢",
-      "dayNumber": 10,
-      "date": "2026-11-29",
-      "text": "Deep dive into one of the most secretive businesses"
-    },
-    {
-      "id": "ari-100-dead in the water-10-2026-11-29",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "dead in the water",
-      "bookTitle": "Dead in the Water",
-      "author": "Matthew Campbell 🚢",
-      "dayNumber": 10,
-      "date": "2026-11-29",
-      "text": "Deep dive into one of the most secretive businesses"
-    },
-    {
       "id": "91-98403-78225-nobodys girl-10-2026-11-29",
       "readerId": "91-98403-78225",
       "readerName": "Trishna",
@@ -28773,7 +28621,7 @@
       "author": "Scott Hawkins (Re-read)",
       "dayNumber": 10,
       "date": "2026-11-29",
-      "text": "> \" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
+      "text": "\" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
     },
     {
       "id": "abhi-there is no anti memetics divison-10-2026-11-29",
@@ -28796,17 +28644,6 @@
       "dayNumber": 10,
       "date": "2026-11-29",
       "text": "All this mentioning of middle eastern cooking in A Woman is no Man made me order shawarma today."
-    },
-    {
-      "id": "girish-einstein his life and universe-10-2026-11-29",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "einstein his life and universe",
-      "bookTitle": "Einstein, his life and universe",
-      "author": "Walter Isaacson",
-      "dayNumber": 10,
-      "date": "2026-11-29",
-      "text": "Skipped today"
     },
     {
       "id": "girish-belonging a journey of love-10-2026-11-29",
@@ -28839,7 +28676,7 @@
       "author": "",
       "dayNumber": 9,
       "date": "2026-11-29",
-      "text": "previously on my DNF list,  I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
+      "text": "previously on my DNF list, I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
     },
     {
       "id": "ari-100-on the road-9-2026-11-28",
@@ -28851,17 +28688,6 @@
       "dayNumber": 9,
       "date": "2026-11-28",
       "text": "you feel like taking a no frills road trip"
-    },
-    {
-      "id": "ari-100-andha ullu-9-2026-11-28",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "andha ullu",
-      "bookTitle": "Andha Ullu",
-      "author": "Sadegh Hedayat 🦉",
-      "dayNumber": 9,
-      "date": "2026-11-28",
-      "text": "A morbid tale of being"
     },
     {
       "id": "91-98403-78225-nobodys girl-9-2026-11-28",
@@ -28996,17 +28822,6 @@
       "text": "Woohoo, I read 36 pages after a long time."
     },
     {
-      "id": "ari-100-on the road-8-2026-11-27",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "on the road",
-      "bookTitle": "On the Road",
-      "author": "Jack Kerouac",
-      "dayNumber": 8,
-      "date": "2026-11-27",
-      "text": "you feel like taking a no frills road trip"
-    },
-    {
       "id": "ari-100-deewar mein ek khidki rahti thi-8-2026-11-27",
       "readerId": "ari-100",
       "readerName": "Ari",
@@ -29106,17 +28921,6 @@
       "text": "Hope has two faces: Rational and irrational"
     },
     {
-      "id": "girish-einstein his life and universe-8-2026-11-27",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "einstein his life and universe",
-      "bookTitle": "Einstein, his life and universe",
-      "author": "Walter Isaacson",
-      "dayNumber": 8,
-      "date": "2026-11-27",
-      "text": "Skipped today"
-    },
-    {
       "id": "girish-belonging a journey of love-8-2026-11-27",
       "readerId": "girish",
       "readerName": "Girish",
@@ -29170,28 +28974,6 @@
       "dayNumber": 6,
       "date": "2026-11-27",
       "text": "Forgot to update yesterday night. And no, I don't wanna have 4 walls of screen surrounding me."
-    },
-    {
-      "id": "ari-100-on the road-7-2026-11-26",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "on the road",
-      "bookTitle": "On the Road",
-      "author": "Jack Kerouac",
-      "dayNumber": 7,
-      "date": "2026-11-26",
-      "text": "you feel like taking a no frills road trip"
-    },
-    {
-      "id": "ari-100-deewar mein ek khidki rahti thi-7-2026-11-26",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "deewar mein ek khidki rahti thi",
-      "bookTitle": "Deewar mein ek Khidki Rahti Thi",
-      "author": "Vinod K Shukl",
-      "dayNumber": 7,
-      "date": "2026-11-26",
-      "text": "how you make the mundane details of lower middle class life magical ✨"
     },
     {
       "id": "91-98403-78225-nobodys girl-7-2026-11-26",
@@ -29381,17 +29163,6 @@
       "text": "The art of not missing the tiniest details"
     },
     {
-      "id": "91-98403-78225-nobodys girl-6-2026-11-25",
-      "readerId": "91-98403-78225",
-      "readerName": "Trishna",
-      "bookKey": "nobodys girl",
-      "bookTitle": "Nobody’s Girl",
-      "author": "Virginia Roberts Guiffre",
-      "dayNumber": 6,
-      "date": "2026-11-25",
-      "text": "Reading as a silent observer of the persons struggles …."
-    },
-    {
       "id": "deepti-kumar-everything i know about love-6-2026-11-25",
       "readerId": "deepti-kumar",
       "readerName": "Deepti Kumar",
@@ -29466,7 +29237,7 @@
       "author": "Clarice Lispector",
       "dayNumber": 6,
       "date": "2026-11-25",
-      "text": "It was yesterday Loris meandering  were starting to make sense.   Now again she is becoming a mystery"
+      "text": "It was yesterday Loris meandering were starting to make sense. Now again she is becoming a mystery"
     },
     {
       "id": "girish-einstein his life and universe-6-2026-11-25",
@@ -29535,28 +29306,6 @@
       "text": "I understand you Montag, you are not at all happy. The story is still not to the point where I want to binge it."
     },
     {
-      "id": "ari-100-on the road-5-2026-11-24",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "on the road",
-      "bookTitle": "On the Road",
-      "author": "Jack Kerouac",
-      "dayNumber": 5,
-      "date": "2026-11-24",
-      "text": "travel tales of a vagabond"
-    },
-    {
-      "id": "ari-100-deewar mein ek khidki rahti thi-5-2026-11-24",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "deewar mein ek khidki rahti thi",
-      "bookTitle": "Deewar mein ek Khidki Rahti Thi",
-      "author": "Vinod K Shukl",
-      "dayNumber": 5,
-      "date": "2026-11-24",
-      "text": "The art of not missing the tiniest details"
-    },
-    {
       "id": "deepti-kumar-love hypothesis-5-2026-11-24",
       "readerId": "deepti-kumar",
       "readerName": "Deepti Kumar",
@@ -29623,17 +29372,6 @@
       "text": "the words salad scattered across the last 13 pages are now starting to make sense at the 14th page and this awesome feeling of getting it is priceless."
     },
     {
-      "id": "girish-einstein his life and universe-5-2026-11-24",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "einstein his life and universe",
-      "bookTitle": "Einstein, his life and universe",
-      "author": "Walter Isaacson",
-      "dayNumber": 5,
-      "date": "2026-11-24",
-      "text": "skipped today"
-    },
-    {
       "id": "girish-belonging a journey of love-5-2026-11-24",
       "readerId": "girish",
       "readerName": "Girish",
@@ -29687,28 +29425,6 @@
       "dayNumber": 3,
       "date": "2026-11-24",
       "text": "sometimes the predators are closer than you think !"
-    },
-    {
-      "id": "ari-100-on the road-4-2026-11-23",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "on the road",
-      "bookTitle": "On the Road",
-      "author": "Jack Kerouac",
-      "dayNumber": 4,
-      "date": "2026-11-23",
-      "text": "travel tales of a vagabond"
-    },
-    {
-      "id": "ari-100-deewar mein ek khidki rahti thi-4-2026-11-23",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "deewar mein ek khidki rahti thi",
-      "bookTitle": "Deewar mein ek Khidki Rahti Thi",
-      "author": "Vinod K Shukl",
-      "dayNumber": 4,
-      "date": "2026-11-23",
-      "text": "The art of not missing the tiniest details"
     },
     {
       "id": "91-99678-35094-belonging a journey of love-4-2026-11-23",
@@ -29874,28 +29590,6 @@
       "dayNumber": 4,
       "date": "2026-11-23",
       "text": "This book is so full of quips and quotable sentences and I’m enjoying it in so many ways. “Mimicry of the oppressor is a tool of the oppressed”."
-    },
-    {
-      "id": "ari-100-on the road-3-2026-11-22",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "on the road",
-      "bookTitle": "On the Road",
-      "author": "Jack Kerouac",
-      "dayNumber": 3,
-      "date": "2026-11-22",
-      "text": "travel tales of a vagabond"
-    },
-    {
-      "id": "ari-100-deewar mein ek khidki rahti thi-3-2026-11-22",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "deewar mein ek khidki rahti thi",
-      "bookTitle": "Deewar mein ek Khidki Rahti Thi",
-      "author": "Vinod K Shukl",
-      "dayNumber": 3,
-      "date": "2026-11-22",
-      "text": "The art of not missing the tiniest details"
     },
     {
       "id": "91-96649-11561-power of your subconscious mind-3-2026-11-22",
@@ -30074,28 +29768,6 @@
       "text": "Person narrating her memoir is beginning to reflect on the trauma that was inflicted to her 20 years ago."
     },
     {
-      "id": "ari-100-on the road-2-2026-11-21",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "on the road",
-      "bookTitle": "On the Road",
-      "author": "Jack Kerouac",
-      "dayNumber": 2,
-      "date": "2026-11-21",
-      "text": "travel tales of a vagabond"
-    },
-    {
-      "id": "ari-100-deewar mein ek khidki rahti thi-2-2026-11-21",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "deewar mein ek khidki rahti thi",
-      "bookTitle": "Deewar mein ek Khidki Rahti Thi",
-      "author": "Vinod K Shukl",
-      "dayNumber": 2,
-      "date": "2026-11-21",
-      "text": "The art of not missing the tiniest details"
-    },
-    {
       "id": "deepti-kumar-and then there were none-2-2026-11-21",
       "readerId": "deepti-kumar",
       "readerName": "Deepti Kumar",
@@ -30137,7 +29809,7 @@
       "author": "David Pearce",
       "dayNumber": 2,
       "date": "2026-11-21",
-      "text": "It's sad to know that the  teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
+      "text": "It's sad to know that the teachings of Indic religions will be rightfully dismissed as passive, dysfunctional fatalism."
     },
     {
       "id": "abhi-stranger-2-2026-11-21",
@@ -30305,15 +29977,235 @@
       "text": "A story that reflects the transformative power of “seeing” people for who they really are and practising intentional kindness in a divided world"
     },
     {
-      "id": "ari-100-deewar mein ek khidki rahti thi-1-2026-11-20",
-      "readerId": "ari-100",
-      "readerName": "Ari",
-      "bookKey": "deewar mein ek khidki rahti thi",
-      "bookTitle": "Deewar mein ek Khidki Rahti Thi",
-      "author": "Vinod K Shukl",
+      "id": "91-98403-78225-theo of golden-1-2026-11-20",
+      "readerId": "91-98403-78225",
+      "readerName": "Trishna",
+      "bookKey": "theo of golden",
+      "bookTitle": "Theo of Golden",
+      "author": "Allen Levi",
       "dayNumber": 1,
       "date": "2026-11-20",
-      "text": "The art of not missing the tiniest details"
+      "text": "Winter is a time of rest and rejuvenation"
+    },
+    {
+      "id": "91-99164-93656-iron gold-1-2026-11-20",
+      "readerId": "91-99164-93656",
+      "readerName": "Chirag Shah",
+      "bookKey": "iron gold",
+      "bookTitle": "Iron Gold",
+      "author": "Pierce Brown",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Slow burn at the begining but a good segue to what’s to come."
+    },
+    {
+      "id": "91-70453-30834-lost lambs-1-2026-11-20",
+      "readerId": "91-70453-30834",
+      "readerName": "Aditi Goyal",
+      "bookKey": "lost lambs",
+      "bookTitle": "Lost Lambs",
+      "author": "Madeline Cash",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Completely eccentric"
+    },
+    {
+      "id": "91-98995-82074-sophie standing there-1-2026-11-20",
+      "readerId": "91-98995-82074",
+      "readerName": "Tanya Khatri",
+      "bookKey": "sophie standing there",
+      "bookTitle": "Sophie, Standing There",
+      "author": "Meg Mason",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Slow but not burning; however, the writing is good."
+    },
+    {
+      "id": "91-96649-11561-power of your subconscious mind-1-2026-11-20",
+      "readerId": "91-96649-11561",
+      "readerName": "Paras Mehta",
+      "bookKey": "power of your subconscious mind",
+      "bookTitle": "The Power of your Subconscious Mind",
+      "author": "",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "The conscious mind is the gatekeeper of what the subconscious mind believes, so think rationally and let only good pass through"
+    },
+    {
+      "id": "deepika-100-dont let her stay-1-2026-11-20",
+      "readerId": "deepika-100",
+      "readerName": "Deepika",
+      "bookKey": "dont let her stay",
+      "bookTitle": "don't let her stay",
+      "author": "",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "A bit slow but seems interesting"
+    },
+    {
+      "id": "pratyush-neogi-our share of night-1-2026-11-20",
+      "readerId": "pratyush-neogi",
+      "readerName": "Pratyush Neogi",
+      "bookKey": "our share of night",
+      "bookTitle": "Our Share of Night",
+      "author": "Marianna Enriquez",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Not much to say. The second act of the book is considerably slower than the first and seems to drag at times. Still enjoying it, I'm just waiting for it to pick the pace back up again."
+    },
+    {
+      "id": "pratyush-neogi-beloved-1-2026-11-20",
+      "readerId": "pratyush-neogi",
+      "readerName": "Pratyush Neogi",
+      "bookKey": "beloved",
+      "bookTitle": "Beloved",
+      "author": "Toni Morrison",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "This book might have one of the most beautifully written prose I have ever read. I am driven to the brink of tears by so many passages. My reading is going slow because I have to read most of the passages multiple times, they are that poignant."
+    },
+    {
+      "id": "91-77985-18903-emma-1-2026-11-20",
+      "readerId": "91-77985-18903",
+      "readerName": "Smruti",
+      "bookKey": "emma",
+      "bookTitle": "Emma",
+      "author": "Jane Austen",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "influence of societal expectations on personal choices"
+    },
+    {
+      "id": "abhi-hedonistic imperative-1-2026-11-20",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "hedonistic imperative",
+      "bookTitle": "The Hedonistic Imperative",
+      "author": "David Pearce",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "The authors basic premise to treat the normal human attitude toward suffering and involuntary mortality as a kind of evolutionary adaptive resignation rather than a deep insight is a strange but clarifying frame since everyone simply assumes those things are as fixed as the laws of gravity."
+    },
+    {
+      "id": "abhi-blightfall-1-2026-11-20",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "blightfall",
+      "bookTitle": "Blightfall (Riftwake #1)",
+      "author": "Brandon Sanderson and Janci Patterson",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Hoping this sequel series to the Skyward saga holds up. Early pages are promising so far. Let's c"
+    },
+    {
+      "id": "harshita-reddy-nicomachean ethics-1-2026-11-20",
+      "readerId": "harshita-reddy",
+      "readerName": "Harshita Reddy",
+      "bookKey": "nicomachean ethics",
+      "bookTitle": "Nicomachean Ethics",
+      "author": "Aristotle",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Why have I done this to myself?"
+    },
+    {
+      "id": "saye-sharan-utl-julie chan is dead-1-2026-11-20",
+      "readerId": "saye-sharan-utl",
+      "readerName": "Saye Sharan UTL",
+      "bookKey": "julie chan is dead",
+      "bookTitle": "Julie Chan is Dead",
+      "author": "",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Already unhinged, only going to get more unhinged"
+    },
+    {
+      "id": "91-96405-78072-atlas of the heart-1-2026-11-20",
+      "readerId": "91-96405-78072",
+      "readerName": "Adil Shaik",
+      "bookKey": "atlas of the heart",
+      "bookTitle": "Atlas of the heart",
+      "author": "Brené Brown",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "needs to be a mandatory reading for surviving adulthood"
+    },
+    {
+      "id": "91-99676-97694-anxious people-1-2026-11-20",
+      "readerId": "91-99676-97694",
+      "readerName": "Ratna",
+      "bookKey": "anxious people",
+      "bookTitle": "Anxious People",
+      "author": "Fredrik Backman",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "This is my second Backman book after A Man Called Ove. I can already tell I am in for a similar heartwarming comforting read."
+    },
+    {
+      "id": "91-99683-05380-room of ones own-1-2026-11-20",
+      "readerId": "91-99683-05380",
+      "readerName": "Yashna Paliya",
+      "bookKey": "room of ones own",
+      "bookTitle": "A Room of One’s Own",
+      "author": "Virginia Woolf",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "medium to high chance of this going to my grave unread"
+    },
+    {
+      "id": "91-99683-05380-eye of goliath-1-2026-11-20",
+      "readerId": "91-99683-05380",
+      "readerName": "Yashna Paliya",
+      "bookKey": "eye of goliath",
+      "bookTitle": "The Eye of Goliath",
+      "author": "Diego Muzzio",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "started a new book as a ceremonious tribute to the challenge (and to offset the distress from the other)"
+    },
+    {
+      "id": "karthick-vigilant-1-2026-11-20",
+      "readerId": "karthick",
+      "readerName": "Karthick",
+      "bookKey": "vigilant",
+      "bookTitle": "The Vigilant",
+      "author": "Stephen Crane",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "ChatGPT says I should have picked this one after “Red badge of courage” to better appreciate."
+    },
+    {
+      "id": "91-99864-82382-zen-1-2026-11-20",
+      "readerId": "91-99864-82382",
+      "readerName": "Satabdi",
+      "bookKey": "zen",
+      "bookTitle": "Zen",
+      "author": "Shabnam Minwalla",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Starts chaotically; I am hooked"
+    },
+    {
+      "id": "girish-einstein his life and universe-1-2026-11-20",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "einstein his life and universe",
+      "bookTitle": "Einstein, his life and universe",
+      "author": "Walter Isaacson",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Amzed to see Einstein going through failed marriage like a common person and, also, he was a close friend to Marie Curie."
+    },
+    {
+      "id": "girish-haunting of hill house-1-2026-11-20",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "haunting of hill house",
+      "bookTitle": "The Haunting of Hill House",
+      "author": "Shirley Jackson",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "text": "Really not liking the character of Mrs. Montague, and Arthur. 😌"
     }
   ],
   "unparsedMessages": [],

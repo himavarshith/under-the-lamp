@@ -1368,11 +1368,11 @@ export default function Challenge() {
           </div>
 
           {/* Recent Reflections Stream */}
-          <div className="bg-white rounded-3xl p-6 border border-parchment-dark">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div className="bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 sm:mb-5">
               <div>
                 <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-carbon flex items-center gap-2">
-                  <MessageSquareHeart className="w-5 h-5 text-brand-blue" />
+                  <MessageSquareHeart className="w-5 h-5 text-brand-blue shrink-0" />
                   Recent Group Reflections
                 </h3>
                 <p className="text-xs text-carbon-muted font-sans mt-0.5">
@@ -1396,27 +1396,32 @@ export default function Challenge() {
                 No reflections match your search.
               </p>
             ) : (
-              <div className="grid md:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
                 {filteredReflections.slice(0, 12).map((ref) => (
                   <div
                     key={ref.id}
-                    className="rounded-2xl p-4 bg-parchment/55 border border-parchment-dark/80 flex flex-col justify-between gap-3"
+                    className="min-w-0 rounded-2xl p-3.5 sm:p-4 bg-parchment/55 border border-parchment-dark/80 flex flex-col justify-between gap-3"
                   >
-                    <p className="font-serif italic text-sm text-carbon/90 leading-relaxed">
-                      <Quote className="w-3.5 h-3.5 text-brand-blue/60 inline mr-1 -mt-1" />
+                    <p className="font-serif italic text-sm text-carbon/90 leading-relaxed break-words line-clamp-5">
+                      <Quote className="w-3.5 h-3.5 text-brand-blue/60 inline mr-1.5 -mt-1" />
                       {ref.text}
                     </p>
-                    <div className="flex items-center justify-between gap-2 text-xs font-sans pt-2 border-t border-parchment-dark/60">
-                      <button
-                        type="button"
-                        onClick={() => setSelectedReader(ref.readerId)}
-                        className="font-bold text-brand-blue hover:underline truncate"
-                      >
-                        {ref.readerName}
-                      </button>
-                      <span className="text-carbon-muted truncate text-right">
-                        {ref.bookTitle} · Day {ref.dayNumber}
-                      </span>
+                    <div className="pt-2.5 border-t border-parchment-dark/60 space-y-0.5 font-sans">
+                      <div className="flex items-center justify-between gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setSelectedReader(ref.readerId)}
+                          className="text-xs font-bold text-brand-blue hover:underline truncate"
+                        >
+                          {ref.readerName}
+                        </button>
+                        <span className="text-[10px] font-display font-bold uppercase px-2 py-0.5 rounded bg-brand-blue/10 text-brand-blue shrink-0">
+                          Day {ref.dayNumber}
+                        </span>
+                      </div>
+                      <p className="text-[11px] text-carbon-muted truncate">
+                        {ref.bookTitle}
+                      </p>
                     </div>
                   </div>
                 ))}
