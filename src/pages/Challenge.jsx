@@ -839,6 +839,7 @@ export default function Challenge() {
   const [readerFilter, setReaderFilter] = useState("all");
   const [bookSearch, setBookSearch] = useState("");
   const [bookFilter, setBookFilter] = useState("all");
+  const [bookGenreFilter, setBookGenreFilter] = useState("all");
   const [reflectionSearch, setReflectionSearch] = useState("");
   const [pinnedReaderId, setPinnedReaderId] = useState(() => {
     try {
@@ -886,6 +887,8 @@ export default function Challenge() {
   const reflections = challengeData?.reflections || [];
   const stats = challengeData?.stats || {};
   const meta = challengeData?.meta || {};
+  const bookInsights = challengeData?.bookInsights || {};
+  const genreBreakdown = bookInsights.genreBreakdown || [];
 
   const selectedReader = useMemo(
     () => readers.find((r) => r.id === selectedReaderId) || null,
@@ -960,14 +963,16 @@ export default function Challenge() {
     return books.filter((b) => {
       if (bookFilter === "shared" && b.readersCount < 2) return false;
       if (bookFilter === "finished" && b.completionsCount < 1) return false;
+      if (bookGenreFilter !== "all" && b.genre !== bookGenreFilter) return false;
       if (!q) return true;
       return (
         b.title.toLowerCase().includes(q) ||
         (b.author && b.author.toLowerCase().includes(q)) ||
+        (b.genre && b.genre.toLowerCase().includes(q)) ||
         b.readers.some((r) => r.name.toLowerCase().includes(q))
       );
     });
-  }, [books, bookSearch, bookFilter]);
+  }, [books, bookSearch, bookFilter, bookGenreFilter]);
 
   const filteredReflections = useMemo(() => {
     const q = reflectionSearch.trim().toLowerCase();
@@ -1367,6 +1372,166 @@ export default function Challenge() {
             </div>
           </div>
 
+          {/* Book & Genre Insights */}
+          {genreBreakdown.length > 0 && (
+            <div className="grid lg:grid-cols-2 gap-6">
+              {/* Genre Breakdown */}
+              <div className="bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark">
+                <div className="flex items-center justify-between gap-2 mb-4">
+                  <div>
+                    <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-carbon">
+                      Genres We’re Reading
+                    </h3>
+                    <p className="text-xs font-sans text-carbon-muted mt-0.5">
+                      Tap a genre to browse its books
+                    </p>
+                  </div>
+                  <span className="text-xs font-sans font-bold text-brand-blue">
+                    {books.length} titles
+                  </span>
+                </div>
+
+                <div className="space-y-3">
+                  {genreBreakdown.map((g) => {
+                    const pct = Math.max(
+                      4,
+                      Math.round((g.booksCount / (books.length || 1)) * 100),
+                    );
+                    return (
+                      <button
+                        key={g.genre}
+                        type="button"
+                        onClick={() => {
+                          setBookGenreFilter(g.genre);
+                          setBookFilter("all");
+                          setActiveTab("bookshelf");
+                        }}
+                        className="w-full text-left group"
+                      >
+                        <div className="flex items-center justify-between gap-2 text-xs font-sans mb-1">
+                          <span className="font-semibold text-carbon group-hover:text-brand-blue transition truncate">
+                            {g.genre}
+                          </span>
+                          <span className="text-carbon-muted shrink-0">
+                            <strong className="text-carbon">
+                              {g.booksCount}
+                            </strong>{" "}
+                            books · {g.checkInsCount} logs
+                          </span>
+                        </div>
+                        <div className="h-2.5 bg-parchment rounded-full overflow-hidden">
+                          <div
+                            className="h-full bg-brand-blue group-hover:bg-lime-dark rounded-full transition-all"
+                            style={{ width: `${pct}%` }}
+                          />
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Format & Completion Highlights */}
+              <div className="bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark flex flex-col justify-between gap-5">
+                <div>
+                  <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-carbon mb-1">
+                    Book Formats & Highlights
+                  </h3>
+                  <p className="text-xs font-sans text-carbon-muted mb-4">
+                    How the group tracks and finishes books
+                  </p>
+
+                  {/* Format bar */}
+                  {(() => {
+                    const fb = bookInsights.formatBreakdown || {};
+                    const totalFmtLogs =
+                      (fb.printLogs || 0) + (fb.percentLogs || 0) || 1;
+                    const printPct = Math.round(
+                      ((fb.printLogs || 0) / totalFmtLogs) * 100,
+                    );
+                    const digitalPct = 100 - printPct;
+                    return (
+                      <div className="bg-parchment/60 rounded-2xl p-3.5 border border-parchment-dark/60 mb-4">
+                        <div className="flex items-center justify-between text-xs font-sans mb-2">
+                          <span className="font-semibold text-carbon">
+                            Print / Page-tracked ({printPct}%)
+                          </span>
+                          <span className="font-semibold text-brand-blue">
+                            E-book / Audio % ({digitalPct}%)
+                          </span>
+                        </div>
+                        <div className="h-2.5 rounded-full overflow-hidden flex bg-white">
+                          <div
+                            className="bg-carbon h-full"
+                            style={{ width: `${printPct}%` }}
+                          />
+                          <div
+                            className="bg-brand-blue h-full"
+                            style={{ width: `${digitalPct}%` }}
+                          />
+                        </div>
+                        <p className="text-[11px] font-sans text-carbon-muted mt-2">
+                          {fb.printBooks || 0} print ·{" "}
+                          {(fb.digitalBooks || 0) + (fb.hybridBooks || 0)}{" "}
+                          e-book/audiobook titles
+                        </p>
+                      </div>
+                    );
+                  })()}
+
+                  {/* Most Logged vs Most Finished */}
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    <div>
+                      <p className="text-[11px] font-display font-bold uppercase tracking-wider text-carbon-muted mb-2">
+                        Most-Logged Books
+                      </p>
+                      <div className="space-y-1.5">
+                        {(bookInsights.mostLoggedBooks || [])
+                          .slice(0, 4)
+                          .map((b) => (
+                            <div
+                              key={b.key}
+                              className="flex items-center justify-between gap-2 text-xs font-sans"
+                            >
+                              <span className="truncate font-medium text-carbon">
+                                {b.title}
+                              </span>
+                              <span className="text-brand-blue font-bold shrink-0">
+                                {b.checkInsCount} logs
+                              </span>
+                            </div>
+                          ))}
+                      </div>
+                    </div>
+
+                    <div>
+                      <p className="text-[11px] font-display font-bold uppercase tracking-wider text-carbon-muted mb-2">
+                        Recently Finished
+                      </p>
+                      <div className="space-y-1.5">
+                        {(bookInsights.mostFinishedBooks || [])
+                          .slice(0, 4)
+                          .map((b) => (
+                            <div
+                              key={b.key}
+                              className="flex items-center justify-between gap-2 text-xs font-sans"
+                            >
+                              <span className="truncate font-medium text-carbon">
+                                {b.title}
+                              </span>
+                              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-lime text-carbon shrink-0">
+                                {b.completionsCount}×
+                              </span>
+                            </div>
+                          ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
           {/* Recent Reflections Stream */}
           <div className="bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 sm:mb-5">
@@ -1623,6 +1788,21 @@ export default function Challenge() {
                   {f.label}
                 </button>
               ))}
+
+              {genreBreakdown.length > 0 && (
+                <select
+                  value={bookGenreFilter}
+                  onChange={(e) => setBookGenreFilter(e.target.value)}
+                  className="px-3 py-1.5 rounded-xl border border-parchment-dark text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30 max-w-full"
+                >
+                  <option value="all">All Genres</option>
+                  {genreBreakdown.map((g) => (
+                    <option key={g.genre} value={g.genre}>
+                      {g.genre} ({g.booksCount})
+                    </option>
+                  ))}
+                </select>
+              )}
             </div>
           </div>
 
@@ -1649,6 +1829,11 @@ export default function Challenge() {
                           <p className="text-xs font-sans text-carbon-muted mt-0.5 truncate">
                             by {book.author}
                           </p>
+                        )}
+                        {book.genre && (
+                          <span className="inline-block mt-1.5 text-[10px] font-sans font-semibold px-2 py-0.5 rounded-md bg-parchment text-carbon-muted">
+                            {book.genre}
+                          </span>
                         )}
                       </div>
                       <div className="flex flex-col items-end gap-1 shrink-0">

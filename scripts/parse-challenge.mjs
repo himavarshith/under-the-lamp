@@ -11,6 +11,7 @@ const inputPath =
 const outPath = path.join(rootDir, "src", "data", "challengeData.json");
 const aliasesPath = path.join(rootDir, "src", "data", "defaultAliases.json");
 const pageCountsPath = path.join(rootDir, "src", "data", "bookPageCounts.json");
+const genresPath = path.join(rootDir, "src", "data", "bookGenres.json");
 
 if (!fs.existsSync(inputPath)) {
   console.error(`Input file not found: ${inputPath}`);
@@ -23,9 +24,17 @@ const defaultAliases = fs.existsSync(aliasesPath)
 const bookPageCounts = fs.existsSync(pageCountsPath)
   ? JSON.parse(fs.readFileSync(pageCountsPath, "utf8"))
   : {};
+const bookGenres = fs.existsSync(genresPath)
+  ? JSON.parse(fs.readFileSync(genresPath, "utf8"))
+  : {};
 
 const rawText = fs.readFileSync(inputPath, "utf8");
-const parsed = parseChallengeExport(rawText, defaultAliases, bookPageCounts);
+const parsed = parseChallengeExport(
+  rawText,
+  defaultAliases,
+  bookPageCounts,
+  bookGenres,
+);
 
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, JSON.stringify(parsed, null, 2), "utf8");

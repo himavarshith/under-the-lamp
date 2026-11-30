@@ -598,6 +598,13 @@ function parseDayBlock(blockText, fallbackDateIso) {
       stripped = `Book: ${mergedDateBook[2]}`;
     }
 
+    // Handle typo like "Move 28" for "Nov 28"
+    if (/^move\s+\d{1,2}\b/i.test(stripped)) {
+      entryDate = parseFlexibleDate(stripped.replace(/^move/i, "Nov"), fallbackDateIso);
+      capturingReflectionTarget = null;
+      continue;
+    }
+
     // 1. Date line (with or without colon, e.g. "Date: 23/11/2026" or "Date 23/11/26")
     if (/^date(?:\s*[:\-–]|\s+(?=\d|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
       entryDate = parseFlexibleDate(stripped, fallbackDateIso);
@@ -801,10 +808,32 @@ function isoDateDiffDays(startIso, endIso) {
   return Math.floor((e - s) / 86400000) + 1;
 }
 
+function inferBookGenre(key, title, author, bookGenres = {}) {
+  if (bookGenres[key]) return bookGenres[key];
+  const hay = `${title} ${author || ""}`.toLowerCase();
+  if (/(newsletter|substack|article|magazine|magzine|databricks|azure|rag\b|\bai\b)/.test(hay)) {
+    return "Short Stories, Graphic & Articles";
+  }
+  if (/(murder|detective|guilty|patient|housemaid|thriller|malice|agatha christie)/.test(hay)) {
+    return "Mystery & Thriller";
+  }
+  if (/(sci-?fi|fantasy|mistborn|bobiverse|sanderson|jemisin|bradbury|asimov)/.test(hay)) {
+    return "Sci-Fi & Fantasy";
+  }
+  if (/(horror|haunting|ghost|cunning folk)/.test(hay)) {
+    return "Horror & Gothic";
+  }
+  if (/(memoir|ethics|psychology|theory|biography|subconscious|einstein|non-?fiction)/.test(hay)) {
+    return "Non-Fiction & Memoir";
+  }
+  return "Literary & Contemporary Fiction";
+}
+
 export function parseChallengeExport(
   rawText,
   aliases = {},
   bookPageCounts = {},
+  bookGenres = {},
 ) {
   const normalizedPageCounts = {};
   for (const [k, v] of Object.entries(bookPageCounts || {})) {
@@ -1070,6 +1099,8 @@ export function parseChallengeExport(
             directPagesLogged: 0,
             equivalentPagesLogged: 0,
             totalPagesLogged: 0,
+            printLogsCount: 0,
+            percentLogsCount: 0,
             bookTotalPages: lookupBookPages(b.title)?.totalPages || null,
             latestProgress: null,
             isFinished: false,
@@ -1079,6 +1110,8 @@ export function parseChallengeExport(
         }
         const rb = r.booksMap.get(key);
         rb.logsCount++;
+        if (b.progress?.type === "pages") rb.printLogsCount++;
+        if (b.progress?.type === "percent") rb.percentLogsCount++;
         if (!rb.author && b.author) rb.author = b.author;
         if (b.title.length > rb.title.length && !rb.title.includes("(")) {
           rb.title = b.title;
@@ -1165,8 +1198,11 @@ export function parseChallengeExport(
           key: b.key,
           title: b.title,
           author: b.author,
+          genre: inferBookGenre(b.key, b.title, b.author, bookGenres),
           readersMap: new Map(),
           checkInsCount: 0,
+          printLogsCount: 0,
+          percentLogsCount: 0,
           totalPagesLogged: 0,
           completionsCount: 0,
           reflections: [],
@@ -1178,6 +1214,8 @@ export function parseChallengeExport(
         gb.title = b.title;
       }
       gb.checkInsCount += b.logsCount;
+      gb.printLogsCount += b.printLogsCount || 0;
+      gb.percentLogsCount += b.percentLogsCount || 0;
       gb.totalPagesLogged += b.totalPagesLogged;
       if (b.isFinished) gb.completionsCount++;
       gb.readersMap.set(r.id, {
@@ -1217,9 +1255,12 @@ export function parseChallengeExport(
       key: gb.key,
       title: gb.title,
       author: gb.author,
+      genre: gb.genre,
       readersCount: gb.readersMap.size,
       readers: [...gb.readersMap.values()],
       checkInsCount: gb.checkInsCount,
+      printLogsCount: gb.printLogsCount,
+      percentLogsCount: gb.percentLogsCount,
       totalPagesLogged: gb.totalPagesLogged,
       completionsCount: gb.completionsCount,
       reflections: gb.reflections
@@ -1232,6 +1273,91 @@ export function parseChallengeExport(
         b.checkInsCount - a.checkInsCount ||
         a.title.localeCompare(b.title),
     );
+
+  // Genre & Format Insights
+  const genreMap = new Map();
+  let printBooks = 0;
+  let digitalBooks = 0;
+  let hybridBooks = 0;
+  let printLogs = 0;
+  let percentLogs = 0;
+
+  for (const b of books) {
+    if (b.printLogsCount > 0 && b.percentLogsCount > 0) hybridBooks++;
+    else if (b.percentLogsCount > 0) digitalBooks++;
+    else printBooks++;
+
+    printLogs += b.printLogsCount;
+    percentLogs += b.percentLogsCount;
+
+    if (!genreMap.has(b.genre)) {
+      genreMap.set(b.genre, {
+        genre: b.genre,
+        booksCount: 0,
+        readersSet: new Set(),
+        checkInsCount: 0,
+        pagesLogged: 0,
+      });
+    }
+    const g = genreMap.get(b.genre);
+    g.booksCount++;
+    g.checkInsCount += b.checkInsCount;
+    g.pagesLogged += b.totalPagesLogged;
+    for (const rd of b.readers) g.readersSet.add(rd.id);
+  }
+
+  const genreBreakdown = [...genreMap.values()]
+    .map((g) => ({
+      genre: g.genre,
+      booksCount: g.booksCount,
+      readersCount: g.readersSet.size,
+      checkInsCount: g.checkInsCount,
+      pagesLogged: g.pagesLogged,
+    }))
+    .sort(
+      (a, b) =>
+        b.booksCount - a.booksCount || b.checkInsCount - a.checkInsCount,
+    );
+
+  const mostLoggedBooks = [...books]
+    .sort((a, b) => b.checkInsCount - a.checkInsCount)
+    .slice(0, 6)
+    .map((b) => ({
+      key: b.key,
+      title: b.title,
+      author: b.author,
+      genre: b.genre,
+      checkInsCount: b.checkInsCount,
+      readersCount: b.readersCount,
+    }));
+
+  const mostFinishedBooks = [...books]
+    .filter((b) => b.completionsCount > 0)
+    .sort(
+      (a, b) =>
+        b.completionsCount - a.completionsCount ||
+        b.checkInsCount - a.checkInsCount,
+    )
+    .slice(0, 6)
+    .map((b) => ({
+      key: b.key,
+      title: b.title,
+      author: b.author,
+      completionsCount: b.completionsCount,
+    }));
+
+  const bookInsights = {
+    genreBreakdown,
+    formatBreakdown: {
+      printBooks,
+      digitalBooks,
+      hybridBooks,
+      printLogs,
+      percentLogs,
+    },
+    mostLoggedBooks,
+    mostFinishedBooks,
+  };
 
   reflections.sort(
     (a, b) =>
@@ -1344,6 +1470,7 @@ export function parseChallengeExport(
     },
     dailyActivity,
     topAuthors,
+    bookInsights,
     readers,
     books,
     reflections: uniqueReflections.slice(0, 150),

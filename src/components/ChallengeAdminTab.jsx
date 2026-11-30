@@ -12,6 +12,7 @@ import {
   BookOpen,
 } from "lucide-react";
 import { parseChallengeExport } from "../lib/challengeParser";
+import defaultBookGenres from "../data/bookGenres.json";
 import {
   CHALLENGE_TABLE_SQL,
   loadChallengeSnapshot,
@@ -90,7 +91,12 @@ export default function ChallengeAdminTab() {
       setPreview(null);
       return;
     }
-    const parsed = parseChallengeExport(text, nextAliases, nextPageCounts);
+    const parsed = parseChallengeExport(
+      text,
+      nextAliases,
+      nextPageCounts,
+      defaultBookGenres,
+    );
     setPreview(parsed);
   };
 
