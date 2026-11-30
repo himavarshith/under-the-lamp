@@ -1,8 +1,9 @@
 import { Outlet, Link, useLocation } from "react-router-dom";
-import { Camera, Home, Instagram, Mail, Users } from "lucide-react";
+import { Camera, Flame, Home, Instagram, Mail, Users } from "lucide-react";
 
 const navItems = [
   { to: "/", label: "Home", icon: Home },
+  { to: "/100-days", label: "100 Days", icon: Flame },
   { to: "/gallery", label: "Gallery", icon: Camera },
   { to: "/join", label: "Waitlist", icon: Users },
 ];

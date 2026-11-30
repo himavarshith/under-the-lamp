@@ -18,7 +18,9 @@ import {
   EyeOff,
   AlertTriangle,
   X,
+  Flame,
 } from "lucide-react";
+import ChallengeAdminTab from "../components/ChallengeAdminTab";
 
 // ----- Custom confirm dialog -----
 function useConfirm() {
@@ -1354,6 +1356,7 @@ export default function Admin() {
     { id: "waitlist", label: "Waitlist", icon: Users },
     { id: "photos", label: "Photos", icon: Camera },
     { id: "book", label: "Book", icon: BookOpen },
+    { id: "challenge", label: "100 Days", icon: Flame },
   ];
 
   return (
@@ -1399,6 +1402,7 @@ export default function Admin() {
       {activeTab === "waitlist" && <WaitlistTab />}
       {activeTab === "photos" && <PhotoUploadTab />}
       {activeTab === "book" && <BookTab />}
+      {activeTab === "challenge" && <ChallengeAdminTab />}
     </div>
   );
 }

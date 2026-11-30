@@ -116,5 +116,24 @@ create policy "Public read albums"
 create policy "Public read photos"
   on photos for select using (true);
 
+-- 6. 100 Days of Reading Challenge Snapshots
+create table if not exists challenge_snapshots (
+  id text primary key default 'latest',
+  payload jsonb not null,
+  aliases jsonb not null default '{}'::jsonb,
+  updated_at timestamptz default now()
+);
+
+alter table challenge_snapshots enable row level security;
+
+create policy "Public read challenge_snapshots"
+  on challenge_snapshots for select using (true);
+
+create policy "Public insert challenge_snapshots"
+  on challenge_snapshots for insert with check (true);
+
+create policy "Public update challenge_snapshots"
+  on challenge_snapshots for update using (true);
+
 -- Service role (edge functions) can do everything via service key
 -- Admin policies would use auth.uid() checks in production
