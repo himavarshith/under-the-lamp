@@ -456,7 +456,7 @@ function splitTitleAndAuthor(rawBook) {
   if (byMatch) {
     return {
       title: byMatch[1].replace(/^[‘“"']+|[’”"'.\s]+$/g, "").trim(),
-      author: byMatch[2].replace(/[.\s]+$/, "").trim(),
+      author: cleanAuthorName(byMatch[2]),
       inlineProgress,
     };
   }
@@ -466,7 +466,7 @@ function splitTitleAndAuthor(rawBook) {
   if (dashMatch) {
     return {
       title: dashMatch[1].trim(),
-      author: dashMatch[2].replace(/[.\s]+$/, "").trim(),
+      author: cleanAuthorName(dashMatch[2]),
       inlineProgress,
     };
   }
@@ -476,7 +476,7 @@ function splitTitleAndAuthor(rawBook) {
   if (possMatch) {
     return {
       title: possMatch[2].trim(),
-      author: possMatch[1].trim(),
+      author: cleanAuthorName(possMatch[1]),
       inlineProgress,
     };
   }
@@ -488,7 +488,7 @@ function splitTitleAndAuthor(rawBook) {
   if (commaMatch && commaMatch[2].trim().split(/\s+/).length <= 4) {
     return {
       title: commaMatch[1].trim(),
-      author: commaMatch[2].replace(/[.\s]+$/, "").trim(),
+      author: cleanAuthorName(commaMatch[2]),
       inlineProgress,
     };
   }
@@ -500,8 +500,29 @@ function splitTitleAndAuthor(rawBook) {
   };
 }
 
+function cleanAuthorName(author) {
+  if (!author) return "";
+  return author
+    .replace(/\((?:re-?read|audiobook|ebook|e-book|kindle)\)/gi, "")
+    .replace(/[\p{Emoji_Presentation}\p{Extended_Pictographic}]/gu, "")
+    .replace(/[.\s]+$/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const CANONICAL_BOOK_KEYS = {
+  belonging: "belonging a journey of love",
+  "bandit queen": "bandit queens",
+  "taipel story": "taipei story",
+  "fahrenheit 45q": "fahrenheit 451",
+  "malagalalli madumagalu": "malegalalli madumagalu",
+  "perfume a story of a murderer": "perfume the story of a murderer",
+  "perfume story of a murderer": "perfume the story of a murderer",
+  "gentlemen from moscow": "gentleman in moscow",
+};
+
 function normalizeBookKey(title) {
-  return title
+  const key = title
     .toLowerCase()
     .replace(/[\u2018\u2019']/g, "")
     .replace(/\(.*?\)/g, "")
@@ -509,6 +530,7 @@ function normalizeBookKey(title) {
     .replace(/^(the|a|an)\s+/i, "")
     .replace(/\s+/g, " ")
     .trim();
+  return CANONICAL_BOOK_KEYS[key] || key;
 }
 
 function cleanReflectionText(raw) {
@@ -1152,6 +1174,9 @@ export function parseChallengeExport(
       }
       const gb = globalBooksMap.get(b.key);
       if (!gb.author && b.author) gb.author = b.author;
+      if (b.title.length > gb.title.length && !b.title.includes("(")) {
+        gb.title = b.title;
+      }
       gb.checkInsCount += b.logsCount;
       gb.totalPagesLogged += b.totalPagesLogged;
       if (b.isFinished) gb.completionsCount++;

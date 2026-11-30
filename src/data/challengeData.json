@@ -7,7 +7,7 @@
     "currentChallengeDay": 11,
     "latestActivityDate": "2026-11-30",
     "activeCutoffDate": "2026-11-27",
-    "generatedAt": "2026-11-30T11:08:27.078Z"
+    "generatedAt": "2026-11-30T11:14:32.638Z"
   },
   "stats": {
     "activeReaders": 50,
@@ -16,9 +16,9 @@
     "totalDirectPagesLogged": 13915,
     "totalEquivalentPagesLogged": 2412,
     "totalPagesLogged": 16327,
-    "totalUniqueBooks": 134,
+    "totalUniqueBooks": 128,
     "totalCompletions": 31,
-    "multiBookReaders": 37,
+    "multiBookReaders": 36,
     "sharedBooksCount": 11,
     "timeOfDayBuckets": {
       "morning": 107,
@@ -99,7 +99,7 @@
     {
       "name": "Sonia Gandhi",
       "readersCount": 4,
-      "booksCount": 2,
+      "booksCount": 1,
       "checkInsCount": 30
     },
     {
@@ -117,7 +117,7 @@
     {
       "name": "Parini Shroff",
       "readersCount": 3,
-      "booksCount": 2,
+      "booksCount": 1,
       "checkInsCount": 10
     },
     {
@@ -133,13 +133,13 @@
       "checkInsCount": 13
     },
     {
-      "name": "Pierce Brown",
+      "name": "R.F Kuang",
       "readersCount": 2,
-      "booksCount": 2,
+      "booksCount": 1,
       "checkInsCount": 12
     },
     {
-      "name": "R.F. Kuang",
+      "name": "Pierce Brown",
       "readersCount": 2,
       "booksCount": 2,
       "checkInsCount": 12
@@ -186,29 +186,37 @@
       "directPagesLogged": 518,
       "equivalentPagesLogged": 383,
       "totalPagesLogged": 901,
-      "booksCount": 6,
+      "booksCount": 5,
       "booksCompleted": 2,
       "currentBook": {
-        "key": "love hypothesis",
-        "title": "The Love Hypothesis",
-        "author": "Ali Hazelwood",
-        "logsCount": 3,
-        "directPagesLogged": 0,
-        "equivalentPagesLogged": 373,
-        "totalPagesLogged": 373,
-        "bookTotalPages": 373,
-        "latestProgress": "55% - 100%",
+        "key": "bandit queens",
+        "title": "The Bandit Queens",
+        "author": "Parini Shroff",
+        "logsCount": 4,
+        "directPagesLogged": 342,
+        "equivalentPagesLogged": 0,
+        "totalPagesLogged": 342,
+        "bookTotalPages": null,
+        "latestProgress": "Page 117 - 342 (Completed)",
         "isFinished": true,
-        "lastReadDate": "2026-11-24",
-        "reflections": [
-          {
-            "dayNumber": 5,
-            "date": "2026-11-24",
-            "text": "As beings with higher than average intelligence on earth, we sure know how to complicate stuff by not telling the truth 😭"
-          }
-        ]
+        "lastReadDate": "2026-11-29",
+        "reflections": []
       },
       "books": [
+        {
+          "key": "bandit queens",
+          "title": "The Bandit Queens",
+          "author": "Parini Shroff",
+          "logsCount": 4,
+          "directPagesLogged": 342,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 342,
+          "bookTotalPages": null,
+          "latestProgress": "Page 117 - 342 (Completed)",
+          "isFinished": true,
+          "lastReadDate": "2026-11-29",
+          "reflections": []
+        },
         {
           "key": "love hypothesis",
           "title": "The Love Hypothesis",
@@ -268,34 +276,6 @@
               "text": "I was kinda hoping the same as the characters cause that would've been very cool"
             }
           ]
-        },
-        {
-          "key": "bandit queens",
-          "title": "The Bandit Queens",
-          "author": "Parini Shroff",
-          "logsCount": 2,
-          "directPagesLogged": 238,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 238,
-          "bookTotalPages": null,
-          "latestProgress": "Page 117 - 342 (Completed)",
-          "isFinished": true,
-          "lastReadDate": "2026-11-29",
-          "reflections": []
-        },
-        {
-          "key": "bandit queen",
-          "title": "The Bandit Queen",
-          "author": "Parini Shroff",
-          "logsCount": 2,
-          "directPagesLogged": 104,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 104,
-          "bookTotalPages": null,
-          "latestProgress": "Page 75 - 116",
-          "isFinished": false,
-          "lastReadDate": "2026-11-28",
-          "reflections": []
         },
         {
           "key": "cunning folk",
@@ -910,7 +890,7 @@
         {
           "key": "andha ullu",
           "title": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
+          "author": "Sadegh Hedayat",
           "logsCount": 3,
           "directPagesLogged": 42,
           "equivalentPagesLogged": 0,
@@ -940,7 +920,7 @@
         {
           "key": "dead in the water",
           "title": "Dead in the Water",
-          "author": "Matthew Campbell 🚢",
+          "author": "Matthew Campbell",
           "logsCount": 2,
           "directPagesLogged": 41,
           "equivalentPagesLogged": 0,
@@ -978,7 +958,7 @@
           "books": [
             {
               "title": "Andha Ullu",
-              "author": "Sadegh Hedayat 🦉",
+              "author": "Sadegh Hedayat",
               "progress": {
                 "raw": "25-40",
                 "type": "pages",
@@ -992,7 +972,7 @@
             },
             {
               "title": "Dead in the Water",
-              "author": "Matthew Campbell 🚢",
+              "author": "Matthew Campbell",
               "progress": {
                 "raw": "20-40",
                 "type": "pages",
@@ -1024,7 +1004,7 @@
           "books": [
             {
               "title": "Andha Ullu",
-              "author": "Sadegh Hedayat 🦉",
+              "author": "Sadegh Hedayat",
               "progress": {
                 "raw": "10-25",
                 "type": "pages",
@@ -1038,7 +1018,7 @@
             },
             {
               "title": "Dead in the Water",
-              "author": "Matthew Campbell 🚢",
+              "author": "Matthew Campbell",
               "progress": {
                 "raw": "1-20",
                 "type": "pages",
@@ -1070,7 +1050,7 @@
           "books": [
             {
               "title": "Andha Ullu",
-              "author": "Sadegh Hedayat 🦉",
+              "author": "Sadegh Hedayat",
               "progress": {
                 "raw": "1-10",
                 "type": "pages",
@@ -1084,7 +1064,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "180-191 Finished 🎉",
                 "type": "pages",
@@ -1116,7 +1096,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "230-250 Finished 🎉",
                 "type": "pages",
@@ -1130,7 +1110,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "170-180",
                 "type": "pages",
@@ -1162,7 +1142,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "220-230",
                 "type": "pages",
@@ -1176,7 +1156,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "160-170",
                 "type": "pages",
@@ -1208,7 +1188,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "210-220",
                 "type": "pages",
@@ -1222,7 +1202,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "150-160",
                 "type": "pages",
@@ -1254,7 +1234,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "200-210",
                 "type": "pages",
@@ -1268,7 +1248,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "140-150",
                 "type": "pages",
@@ -1300,7 +1280,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "185-200",
                 "type": "pages",
@@ -1314,7 +1294,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "130-140",
                 "type": "pages",
@@ -1346,7 +1326,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "175-185",
                 "type": "pages",
@@ -1360,7 +1340,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "120-130",
                 "type": "pages",
@@ -1392,7 +1372,7 @@
           "books": [
             {
               "title": "Deewar mein ek Khidki Rahti Thi",
-              "author": "Vinod K Shukl 🪟",
+              "author": "Vinod K Shukl",
               "progress": {
                 "raw": "160-175",
                 "type": "pages",
@@ -1406,7 +1386,7 @@
             },
             {
               "title": "On the Road",
-              "author": "Jack Kerouac 🚛",
+              "author": "Jack Kerouac",
               "progress": {
                 "raw": "105-120",
                 "type": "pages",
@@ -1995,7 +1975,7 @@
         {
           "key": "library at mount char",
           "title": "The Library at Mount Char",
-          "author": "Scott Hawkins (Re-read)",
+          "author": "Scott Hawkins",
           "logsCount": 4,
           "directPagesLogged": 323,
           "equivalentPagesLogged": 0,
@@ -2177,7 +2157,7 @@
             },
             {
               "title": "The Library at Mount Char",
-              "author": "Scott Hawkins (Re-read)",
+              "author": "Scott Hawkins",
               "progress": {
                 "raw": "217-323",
                 "type": "pages",
@@ -2209,7 +2189,7 @@
           "books": [
             {
               "title": "The Library at Mount Char",
-              "author": "Scott Hawkins (Re-read)",
+              "author": "Scott Hawkins",
               "progress": {
                 "raw": "197-216",
                 "type": "pages",
@@ -2255,7 +2235,7 @@
           "books": [
             {
               "title": "The Library at Mount Char",
-              "author": "Scott Hawkins (Re-read)",
+              "author": "Scott Hawkins",
               "progress": {
                 "raw": "96-196",
                 "type": "pages",
@@ -2301,7 +2281,7 @@
           "books": [
             {
               "title": "The Library at Mount Char",
-              "author": "Scott Hawkins (Re-read)",
+              "author": "Scott Hawkins",
               "progress": {
                 "raw": "1-95",
                 "type": "pages",
@@ -2652,7 +2632,7 @@
       "directPagesLogged": 290,
       "equivalentPagesLogged": 650,
       "totalPagesLogged": 940,
-      "booksCount": 7,
+      "booksCount": 6,
       "booksCompleted": 3,
       "currentBook": {
         "key": "when breath becomes air",
@@ -2729,7 +2709,27 @@
           ]
         },
         {
-          "key": "gentlemen from moscow",
+          "key": "perfume the story of a murderer",
+          "title": "Perfume: The story of a murderer",
+          "author": "Patrick Suskind",
+          "logsCount": 2,
+          "directPagesLogged": 0,
+          "equivalentPagesLogged": 263,
+          "totalPagesLogged": 263,
+          "bookTotalPages": 263,
+          "latestProgress": "66-100% (fin.)",
+          "isFinished": true,
+          "lastReadDate": "2026-11-25",
+          "reflections": [
+            {
+              "dayNumber": 6,
+              "date": "2026-11-25",
+              "text": "booktok delivered with this one, kept me hooked throughout"
+            }
+          ]
+        },
+        {
+          "key": "gentleman in moscow",
           "title": "A gentlemen from moscow",
           "author": "Amor Towles",
           "logsCount": 2,
@@ -2765,40 +2765,6 @@
               "dayNumber": 1,
               "date": "2026-11-20",
               "text": "needs to be a mandatory reading for surviving adulthood"
-            }
-          ]
-        },
-        {
-          "key": "perfume the story of a murderer",
-          "title": "Perfume: The story of a murderer",
-          "author": "Patrick Suskind",
-          "logsCount": 1,
-          "directPagesLogged": 0,
-          "equivalentPagesLogged": 174,
-          "totalPagesLogged": 174,
-          "bookTotalPages": 263,
-          "latestProgress": "0-66%",
-          "isFinished": false,
-          "lastReadDate": "2026-11-24",
-          "reflections": []
-        },
-        {
-          "key": "perfume a story of a murderer",
-          "title": "Perfume:a story of a murderer",
-          "author": "Patrick suskind",
-          "logsCount": 1,
-          "directPagesLogged": 0,
-          "equivalentPagesLogged": 89,
-          "totalPagesLogged": 89,
-          "bookTotalPages": 263,
-          "latestProgress": "66-100% (fin.)",
-          "isFinished": true,
-          "lastReadDate": "2026-11-25",
-          "reflections": [
-            {
-              "dayNumber": 6,
-              "date": "2026-11-25",
-              "text": "booktok delivered with this one, kept me hooked throughout"
             }
           ]
         }
@@ -6380,7 +6346,7 @@
       "booksCount": 2,
       "booksCompleted": 1,
       "currentBook": {
-        "key": "taipel story",
+        "key": "taipei story",
         "title": "Taipel Story",
         "author": "R.F. Kuang",
         "logsCount": 8,
@@ -6395,7 +6361,7 @@
       },
       "books": [
         {
-          "key": "taipel story",
+          "key": "taipei story",
           "title": "Taipel Story",
           "author": "R.F. Kuang",
           "logsCount": 8,
@@ -9867,7 +9833,7 @@
       "booksCount": 5,
       "booksCompleted": 1,
       "currentBook": {
-        "key": "belonging",
+        "key": "belonging a journey of love",
         "title": "Belonging",
         "author": "Sonia Gandhi",
         "logsCount": 5,
@@ -9903,7 +9869,7 @@
       },
       "books": [
         {
-          "key": "belonging",
+          "key": "belonging a journey of love",
           "title": "Belonging",
           "author": "Sonia Gandhi",
           "logsCount": 5,
@@ -18073,16 +18039,16 @@
       "directPagesLogged": 323,
       "equivalentPagesLogged": 0,
       "totalPagesLogged": 323,
-      "booksCount": 4,
+      "booksCount": 3,
       "booksCompleted": 0,
       "currentBook": {
         "key": "malegalalli madumagalu",
         "title": "malegalalli madumagalu",
         "author": "kuvempu",
-        "logsCount": 6,
-        "directPagesLogged": 295,
+        "logsCount": 7,
+        "directPagesLogged": 323,
         "equivalentPagesLogged": 0,
-        "totalPagesLogged": 295,
+        "totalPagesLogged": 323,
         "bookTotalPages": null,
         "latestProgress": "Page 280 to 320",
         "isFinished": false,
@@ -18094,10 +18060,10 @@
           "key": "malegalalli madumagalu",
           "title": "malegalalli madumagalu",
           "author": "kuvempu",
-          "logsCount": 6,
-          "directPagesLogged": 295,
+          "logsCount": 7,
+          "directPagesLogged": 323,
           "equivalentPagesLogged": 0,
-          "totalPagesLogged": 295,
+          "totalPagesLogged": 323,
           "bookTotalPages": null,
           "latestProgress": "Page 280 to 320",
           "isFinished": false,
@@ -18130,20 +18096,6 @@
           "latestProgress": null,
           "isFinished": false,
           "lastReadDate": "2026-11-22",
-          "reflections": []
-        },
-        {
-          "key": "malagalalli madumagalu",
-          "title": "malagalalli madumagalu",
-          "author": "",
-          "logsCount": 1,
-          "directPagesLogged": 28,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 28,
-          "bookTotalPages": null,
-          "latestProgress": "Pages 53 to 80",
-          "isFinished": false,
-          "lastReadDate": "2026-11-25",
           "reflections": []
         }
       ],
@@ -19306,7 +19258,7 @@
       "booksCount": 2,
       "booksCompleted": 0,
       "currentBook": {
-        "key": "belonging",
+        "key": "belonging a journey of love",
         "title": "Belonging",
         "author": "Sonia Gandhi",
         "logsCount": 7,
@@ -19321,7 +19273,7 @@
       },
       "books": [
         {
-          "key": "belonging",
+          "key": "belonging a journey of love",
           "title": "Belonging",
           "author": "Sonia Gandhi",
           "logsCount": 7,
@@ -21319,21 +21271,26 @@
       "directPagesLogged": 57,
       "equivalentPagesLogged": 0,
       "totalPagesLogged": 57,
-      "booksCount": 2,
+      "booksCount": 1,
       "booksCompleted": 0,
       "currentBook": {
         "key": "fahrenheit 451",
         "title": "Fahrenheit 451",
         "author": "Ray Bradbury",
-        "logsCount": 5,
-        "directPagesLogged": 54,
+        "logsCount": 6,
+        "directPagesLogged": 57,
         "equivalentPagesLogged": 0,
-        "totalPagesLogged": 54,
+        "totalPagesLogged": 57,
         "bookTotalPages": null,
         "latestProgress": "42-50",
         "isFinished": false,
         "lastReadDate": "2026-11-27",
         "reflections": [
+          {
+            "dayNumber": 3,
+            "date": "2026-11-22",
+            "text": "Honestly Monday blues (or late sunday blues idk) is hitting very hard and not able to focus, the book is yet to hook me in"
+          },
           {
             "dayNumber": 4,
             "date": "2026-11-25",
@@ -21351,15 +21308,20 @@
           "key": "fahrenheit 451",
           "title": "Fahrenheit 451",
           "author": "Ray Bradbury",
-          "logsCount": 5,
-          "directPagesLogged": 54,
+          "logsCount": 6,
+          "directPagesLogged": 57,
           "equivalentPagesLogged": 0,
-          "totalPagesLogged": 54,
+          "totalPagesLogged": 57,
           "bookTotalPages": null,
           "latestProgress": "42-50",
           "isFinished": false,
           "lastReadDate": "2026-11-27",
           "reflections": [
+            {
+              "dayNumber": 3,
+              "date": "2026-11-22",
+              "text": "Honestly Monday blues (or late sunday blues idk) is hitting very hard and not able to focus, the book is yet to hook me in"
+            },
             {
               "dayNumber": 4,
               "date": "2026-11-25",
@@ -21369,26 +21331,6 @@
               "dayNumber": 6,
               "date": "2026-11-27",
               "text": "Forgot to update yesterday night. And no, I don't wanna have 4 walls of screen surrounding me."
-            }
-          ]
-        },
-        {
-          "key": "fahrenheit 45q",
-          "title": "Fahrenheit 45q",
-          "author": "Ray Bradbury",
-          "logsCount": 1,
-          "directPagesLogged": 3,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 3,
-          "bookTotalPages": null,
-          "latestProgress": "32-34",
-          "isFinished": false,
-          "lastReadDate": "2026-11-22",
-          "reflections": [
-            {
-              "dayNumber": 3,
-              "date": "2026-11-22",
-              "text": "Honestly Monday blues (or late sunday blues idk) is hitting very hard and not able to focus, the book is yet to hook me in"
             }
           ]
         }
@@ -24184,81 +24126,10 @@
   ],
   "books": [
     {
-      "key": "bandit queens",
-      "title": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "readersCount": 3,
-      "readers": [
-        {
-          "id": "deepti-kumar",
-          "name": "Deepti Kumar",
-          "isFinished": true,
-          "logsCount": 2,
-          "latestProgress": "Page 117 - 342 (Completed)"
-        },
-        {
-          "id": "shreya-chakravorty",
-          "name": "Shreya Chakravorty",
-          "isFinished": false,
-          "logsCount": 3,
-          "latestProgress": "18-19"
-        },
-        {
-          "id": "vedika-100",
-          "name": "Vedika",
-          "isFinished": false,
-          "logsCount": 3,
-          "latestProgress": "15-32"
-        }
-      ],
-      "checkInsCount": 8,
-      "totalPagesLogged": 293,
-      "completionsCount": 1,
-      "reflections": []
-    },
-    {
-      "key": "east of eden",
-      "title": "East of Eden",
-      "author": "John Steinbeck",
-      "readersCount": 2,
-      "readers": [
-        {
-          "id": "91-82798-08281",
-          "name": "TanYa ShroFF 🦋",
-          "isFinished": false,
-          "logsCount": 10,
-          "latestProgress": "151-160"
-        },
-        {
-          "id": "likhitha",
-          "name": "Likhitha",
-          "isFinished": false,
-          "logsCount": 10,
-          "latestProgress": "257 - 302"
-        }
-      ],
-      "checkInsCount": 20,
-      "totalPagesLogged": 451,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "91-82798-08281-east of eden-3-2026-11-22",
-          "readerId": "91-82798-08281",
-          "readerName": "TanYa ShroFF 🦋",
-          "bookKey": "east of eden",
-          "bookTitle": "East of Eden",
-          "author": "John Steinbeck",
-          "dayNumber": 3,
-          "date": "2026-11-22",
-          "text": "“…to a monster the norm must seem monstrous, since everyone is normal to himself.” (Pg. 58, Internet Archive)"
-        }
-      ]
-    },
-    {
       "key": "belonging a journey of love",
       "title": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
-      "readersCount": 2,
+      "readersCount": 4,
       "readers": [
         {
           "id": "91-99678-35094",
@@ -24268,15 +24139,29 @@
           "latestProgress": "241- 247"
         },
         {
+          "id": "91-98995-82074",
+          "name": "Tanya Khatri",
+          "isFinished": false,
+          "logsCount": 5,
+          "latestProgress": "61-114"
+        },
+        {
           "id": "girish",
           "name": "Girish",
           "isFinished": false,
           "logsCount": 8,
           "latestProgress": "pages 110-130"
+        },
+        {
+          "id": "venkat-utl",
+          "name": "Venkat Utl",
+          "isFinished": false,
+          "logsCount": 7,
+          "latestProgress": "60 to 70"
         }
       ],
-      "checkInsCount": 18,
-      "totalPagesLogged": 314,
+      "checkInsCount": 30,
+      "totalPagesLogged": 468,
       "completionsCount": 0,
       "reflections": [
         {
@@ -24289,6 +24174,17 @@
           "dayNumber": 10,
           "date": "2026-11-29",
           "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
+        },
+        {
+          "id": "91-98995-82074-belonging a journey of love-10-2026-11-29",
+          "readerId": "91-98995-82074",
+          "readerName": "Tanya Khatri",
+          "bookKey": "belonging a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
+          "author": "Sonia Gandhi",
+          "dayNumber": 10,
+          "date": "2026-11-29",
+          "text": "The Gandhis are quite something, hehe."
         },
         {
           "id": "girish-belonging a journey of love-10-2026-11-29",
@@ -24333,17 +24229,77 @@
           "dayNumber": 8,
           "date": "2026-11-27",
           "text": "Smiling at the thought of how simple life was in the 60s, even in the Prime Minister’s house, back in the days. Sonia’s narration continues to capture my curiosity."
+        }
+      ]
+    },
+    {
+      "key": "bandit queens",
+      "title": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "readersCount": 3,
+      "readers": [
+        {
+          "id": "deepti-kumar",
+          "name": "Deepti Kumar",
+          "isFinished": true,
+          "logsCount": 4,
+          "latestProgress": "Page 117 - 342 (Completed)"
         },
         {
-          "id": "91-99678-35094-belonging a journey of love-7-2026-11-26",
-          "readerId": "91-99678-35094",
-          "readerName": "Sharayu Gangurde",
-          "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging: A Journey of Love",
-          "author": "Sonia Gandhi",
-          "dayNumber": 7,
-          "date": "2026-11-26",
-          "text": "A gentle blend of family memories and the politics ensued between the years '70-'76."
+          "id": "shreya-chakravorty",
+          "name": "Shreya Chakravorty",
+          "isFinished": false,
+          "logsCount": 3,
+          "latestProgress": "18-19"
+        },
+        {
+          "id": "vedika-100",
+          "name": "Vedika",
+          "isFinished": false,
+          "logsCount": 3,
+          "latestProgress": "15-32"
+        }
+      ],
+      "checkInsCount": 10,
+      "totalPagesLogged": 397,
+      "completionsCount": 1,
+      "reflections": []
+    },
+    {
+      "key": "east of eden",
+      "title": "East of Eden",
+      "author": "John Steinbeck",
+      "readersCount": 2,
+      "readers": [
+        {
+          "id": "91-82798-08281",
+          "name": "TanYa ShroFF 🦋",
+          "isFinished": false,
+          "logsCount": 10,
+          "latestProgress": "151-160"
+        },
+        {
+          "id": "likhitha",
+          "name": "Likhitha",
+          "isFinished": false,
+          "logsCount": 10,
+          "latestProgress": "257 - 302"
+        }
+      ],
+      "checkInsCount": 20,
+      "totalPagesLogged": 451,
+      "completionsCount": 0,
+      "reflections": [
+        {
+          "id": "91-82798-08281-east of eden-3-2026-11-22",
+          "readerId": "91-82798-08281",
+          "readerName": "TanYa ShroFF 🦋",
+          "bookKey": "east of eden",
+          "bookTitle": "East of Eden",
+          "author": "John Steinbeck",
+          "dayNumber": 3,
+          "date": "2026-11-22",
+          "text": "“…to a monster the norm must seem monstrous, since everyone is normal to himself.” (Pg. 58, Internet Archive)"
         }
       ]
     },
@@ -24434,73 +24390,51 @@
       ]
     },
     {
-      "key": "belonging",
-      "title": "Belonging",
-      "author": "Sonia Gandhi",
+      "key": "taipei story",
+      "title": "Taipei Story",
+      "author": "R.F Kuang",
       "readersCount": 2,
       "readers": [
         {
-          "id": "91-98995-82074",
-          "name": "Tanya Khatri",
-          "isFinished": false,
-          "logsCount": 5,
-          "latestProgress": "61-114"
+          "id": "abhi",
+          "name": "Abhi",
+          "isFinished": true,
+          "logsCount": 4,
+          "latestProgress": "211-318 (Finished)"
         },
         {
-          "id": "venkat-utl",
-          "name": "Venkat Utl",
-          "isFinished": false,
-          "logsCount": 7,
-          "latestProgress": "60 to 70"
+          "id": "91-97108-76954",
+          "name": "Nikita Raghavan",
+          "isFinished": true,
+          "logsCount": 8,
+          "latestProgress": "81% - 100%"
         }
       ],
       "checkInsCount": 12,
-      "totalPagesLogged": 154,
-      "completionsCount": 0,
+      "totalPagesLogged": 606,
+      "completionsCount": 2,
       "reflections": [
         {
-          "id": "91-98995-82074-belonging-10-2026-11-29",
-          "readerId": "91-98995-82074",
-          "readerName": "Tanya Khatri",
-          "bookKey": "belonging",
-          "bookTitle": "Belonging",
-          "author": "Sonia Gandhi",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "The Gandhis are quite something, hehe."
-        },
-        {
-          "id": "91-98995-82074-belonging-7-2026-11-26",
-          "readerId": "91-98995-82074",
-          "readerName": "Tanya Khatri",
-          "bookKey": "belonging",
-          "bookTitle": "Belonging",
-          "author": "Sonia Gandhi",
+          "id": "abhi-taipei story-7-2026-11-26",
+          "readerId": "abhi",
+          "readerName": "Abhi",
+          "bookKey": "taipei story",
+          "bookTitle": "Taipei Story",
+          "author": "R.F Kuang",
           "dayNumber": 7,
           "date": "2026-11-26",
-          "text": "Brain isn't braining the way it should with a good book like this."
+          "text": "5/5 stars."
         },
         {
-          "id": "91-98995-82074-belonging-6-2026-11-25",
-          "readerId": "91-98995-82074",
-          "readerName": "Tanya Khatri",
-          "bookKey": "belonging",
-          "bookTitle": "Belonging",
-          "author": "Sonia Gandhi",
-          "dayNumber": 6,
-          "date": "2026-11-25",
-          "text": "Need more reflection on why I'm being so slow."
-        },
-        {
-          "id": "91-98995-82074-belonging-5-2026-11-24",
-          "readerId": "91-98995-82074",
-          "readerName": "Tanya Khatri",
-          "bookKey": "belonging",
-          "bookTitle": "Belonging",
-          "author": "Sonia Gandhi",
-          "dayNumber": 5,
-          "date": "2026-11-24",
-          "text": "I'm too sleepy otherwise I wouldn't have put it down."
+          "id": "abhi-taipei story-3-2026-11-22",
+          "readerId": "abhi",
+          "readerName": "Abhi",
+          "bookKey": "taipei story",
+          "bookTitle": "Taipei Story",
+          "author": "R.F Kuang",
+          "dayNumber": 3,
+          "date": "2026-11-22",
+          "text": "My thanks to the other person who's reading this here, which let me know this book was out. Kuang is great when writing about cultural alienation and languages. Loving this book so far."
         }
       ]
     },
@@ -25679,25 +25613,6 @@
       ]
     },
     {
-      "key": "taipel story",
-      "title": "Taipel Story",
-      "author": "R.F. Kuang",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-97108-76954",
-          "name": "Nikita Raghavan",
-          "isFinished": true,
-          "logsCount": 8,
-          "latestProgress": "81% - 100%"
-        }
-      ],
-      "checkInsCount": 8,
-      "totalPagesLogged": 288,
-      "completionsCount": 1,
-      "reflections": []
-    },
-    {
       "key": "power of your subconscious mind",
       "title": "The Power of your Subconscious Mind",
       "author": "",
@@ -25837,6 +25752,25 @@
       ]
     },
     {
+      "key": "malegalalli madumagalu",
+      "title": "malegalalli madumagalu",
+      "author": "kuvempu",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "91-97415-11105",
+          "name": "rohini ar",
+          "isFinished": false,
+          "logsCount": 7,
+          "latestProgress": "Page 280 to 320"
+        }
+      ],
+      "checkInsCount": 7,
+      "totalPagesLogged": 323,
+      "completionsCount": 0,
+      "reflections": []
+    },
+    {
       "key": "our share of night",
       "title": "Our Share of Night",
       "author": "Marianna Enriquez",
@@ -25959,23 +25893,57 @@
       ]
     },
     {
-      "key": "malegalalli madumagalu",
-      "title": "malegalalli madumagalu",
-      "author": "kuvempu",
+      "key": "fahrenheit 451",
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
       "readersCount": 1,
       "readers": [
         {
-          "id": "91-97415-11105",
-          "name": "rohini ar",
+          "id": "91-7418-585-920",
+          "name": "Salai Kowshikan",
           "isFinished": false,
           "logsCount": 6,
-          "latestProgress": "Page 280 to 320"
+          "latestProgress": "42-50"
         }
       ],
       "checkInsCount": 6,
-      "totalPagesLogged": 295,
+      "totalPagesLogged": 57,
       "completionsCount": 0,
-      "reflections": []
+      "reflections": [
+        {
+          "id": "91-7418-585-920-fahrenheit 451-6-2026-11-27",
+          "readerId": "91-7418-585-920",
+          "readerName": "Salai Kowshikan",
+          "bookKey": "fahrenheit 451",
+          "bookTitle": "Fahrenheit 451",
+          "author": "Ray Bradbury",
+          "dayNumber": 6,
+          "date": "2026-11-27",
+          "text": "Forgot to update yesterday night. And no, I don't wanna have 4 walls of screen surrounding me."
+        },
+        {
+          "id": "91-7418-585-920-fahrenheit 451-4-2026-11-25",
+          "readerId": "91-7418-585-920",
+          "readerName": "Salai Kowshikan",
+          "bookKey": "fahrenheit 451",
+          "bookTitle": "Fahrenheit 451",
+          "author": "Ray Bradbury",
+          "dayNumber": 4,
+          "date": "2026-11-25",
+          "text": "I understand you Montag, you are not at all happy. The story is still not to the point where I want to binge it."
+        },
+        {
+          "id": "91-7418-585-920-fahrenheit 451-3-2026-11-22",
+          "readerId": "91-7418-585-920",
+          "readerName": "Salai Kowshikan",
+          "bookKey": "fahrenheit 451",
+          "bookTitle": "Fahrenheit 451",
+          "author": "Ray Bradbury",
+          "dayNumber": 3,
+          "date": "2026-11-22",
+          "text": "Honestly Monday blues (or late sunday blues idk) is hitting very hard and not able to focus, the book is yet to hook me in"
+        }
+      ]
     },
     {
       "key": "meendum jeeno",
@@ -26124,48 +26092,6 @@
       "totalPagesLogged": 171,
       "completionsCount": 0,
       "reflections": []
-    },
-    {
-      "key": "fahrenheit 451",
-      "title": "Fahrenheit 451",
-      "author": "Ray Bradbury",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-7418-585-920",
-          "name": "Salai Kowshikan",
-          "isFinished": false,
-          "logsCount": 5,
-          "latestProgress": "42-50"
-        }
-      ],
-      "checkInsCount": 5,
-      "totalPagesLogged": 54,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "91-7418-585-920-fahrenheit 451-6-2026-11-27",
-          "readerId": "91-7418-585-920",
-          "readerName": "Salai Kowshikan",
-          "bookKey": "fahrenheit 451",
-          "bookTitle": "Fahrenheit 451",
-          "author": "Ray Bradbury",
-          "dayNumber": 6,
-          "date": "2026-11-27",
-          "text": "Forgot to update yesterday night. And no, I don't wanna have 4 walls of screen surrounding me."
-        },
-        {
-          "id": "91-7418-585-920-fahrenheit 451-4-2026-11-25",
-          "readerId": "91-7418-585-920",
-          "readerName": "Salai Kowshikan",
-          "bookKey": "fahrenheit 451",
-          "bookTitle": "Fahrenheit 451",
-          "author": "Ray Bradbury",
-          "dayNumber": 4,
-          "date": "2026-11-25",
-          "text": "I understand you Montag, you are not at all happy. The story is still not to the point where I want to binge it."
-        }
-      ]
     },
     {
       "key": "eye of goliath",
@@ -26454,48 +26380,6 @@
       "reflections": []
     },
     {
-      "key": "taipei story",
-      "title": "Taipei Story",
-      "author": "R.F Kuang",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "abhi",
-          "name": "Abhi",
-          "isFinished": true,
-          "logsCount": 4,
-          "latestProgress": "211-318 (Finished)"
-        }
-      ],
-      "checkInsCount": 4,
-      "totalPagesLogged": 318,
-      "completionsCount": 1,
-      "reflections": [
-        {
-          "id": "abhi-taipei story-7-2026-11-26",
-          "readerId": "abhi",
-          "readerName": "Abhi",
-          "bookKey": "taipei story",
-          "bookTitle": "Taipei Story",
-          "author": "R.F Kuang",
-          "dayNumber": 7,
-          "date": "2026-11-26",
-          "text": "5/5 stars."
-        },
-        {
-          "id": "abhi-taipei story-3-2026-11-22",
-          "readerId": "abhi",
-          "readerName": "Abhi",
-          "bookKey": "taipei story",
-          "bookTitle": "Taipei Story",
-          "author": "R.F Kuang",
-          "dayNumber": 3,
-          "date": "2026-11-22",
-          "text": "My thanks to the other person who's reading this here, which let me know this book was out. Kuang is great when writing about cultural alienation and languages. Loving this book so far."
-        }
-      ]
-    },
-    {
       "key": "housemaid",
       "title": "The Housemaid",
       "author": "Freida McFadden",
@@ -26529,7 +26413,7 @@
     {
       "key": "library at mount char",
       "title": "The Library at Mount Char",
-      "author": "Scott Hawkins (Re-read)",
+      "author": "Scott Hawkins",
       "readersCount": 1,
       "readers": [
         {
@@ -26550,7 +26434,7 @@
           "readerName": "Abhi",
           "bookKey": "library at mount char",
           "bookTitle": "The Library at Mount Char",
-          "author": "Scott Hawkins (Re-read)",
+          "author": "Scott Hawkins",
           "dayNumber": 10,
           "date": "2026-11-29",
           "text": "\" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
@@ -26561,7 +26445,7 @@
           "readerName": "Abhi",
           "bookKey": "library at mount char",
           "bookTitle": "The Library at Mount Char",
-          "author": "Scott Hawkins (Re-read)",
+          "author": "Scott Hawkins",
           "dayNumber": 7,
           "date": "2026-11-26",
           "text": "Man I read this like 10 years ago. It's one of the best fantasy books i have ever read and is a cult classic but never became a best seller because the author was a computer engineer who suddenly wrote this out of nowhere and thus, he didn't have the relevant contacts in book publishing or advertisement to boost sales. The fact that it's a mix of a thriller, cosmic horror, low fantasy and dark comedy also made it hard to categorise, further denting sales. Quite sad really."
@@ -26621,7 +26505,7 @@
     {
       "key": "andha ullu",
       "title": "Andha Ullu",
-      "author": "Sadegh Hedayat 🦉",
+      "author": "Sadegh Hedayat",
       "readersCount": 1,
       "readers": [
         {
@@ -26642,7 +26526,7 @@
           "readerName": "Ari",
           "bookKey": "andha ullu",
           "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
+          "author": "Sadegh Hedayat",
           "dayNumber": 11,
           "date": "2026-11-30",
           "text": "A morbid tale of being"
@@ -26653,7 +26537,7 @@
           "readerName": "Ari",
           "bookKey": "andha ullu",
           "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
+          "author": "Sadegh Hedayat",
           "dayNumber": 10,
           "date": "2026-11-29",
           "text": "A morbid tale of being"
@@ -26664,7 +26548,7 @@
           "readerName": "Ari",
           "bookKey": "andha ullu",
           "bookTitle": "Andha Ullu",
-          "author": "Sadegh Hedayat 🦉",
+          "author": "Sadegh Hedayat",
           "dayNumber": 9,
           "date": "2026-11-28",
           "text": "A morbid tale of being"
@@ -27005,7 +26889,7 @@
       "reflections": []
     },
     {
-      "key": "gentlemen from moscow",
+      "key": "gentleman in moscow",
       "title": "A gentlemen from moscow",
       "author": "Amor Towles",
       "readersCount": 1,
@@ -27023,10 +26907,10 @@
       "completionsCount": 0,
       "reflections": [
         {
-          "id": "91-96405-78072-gentlemen from moscow-9-2026-11-28",
+          "id": "91-96405-78072-gentleman in moscow-9-2026-11-28",
           "readerId": "91-96405-78072",
           "readerName": "Adil Shaik",
-          "bookKey": "gentlemen from moscow",
+          "bookKey": "gentleman in moscow",
           "bookTitle": "A gentlemen from moscow",
           "author": "Amor Towles",
           "dayNumber": 9,
@@ -27219,7 +27103,7 @@
     {
       "key": "dead in the water",
       "title": "Dead in the Water",
-      "author": "Matthew Campbell 🚢",
+      "author": "Matthew Campbell",
       "readersCount": 1,
       "readers": [
         {
@@ -27240,7 +27124,7 @@
           "readerName": "Ari",
           "bookKey": "dead in the water",
           "bookTitle": "Dead in the Water",
-          "author": "Matthew Campbell 🚢",
+          "author": "Matthew Campbell",
           "dayNumber": 11,
           "date": "2026-11-30",
           "text": "Deep dive into one of the most secretive businesses"
@@ -27251,7 +27135,7 @@
           "readerName": "Ari",
           "bookKey": "dead in the water",
           "bookTitle": "Dead in the Water",
-          "author": "Matthew Campbell 🚢",
+          "author": "Matthew Campbell",
           "dayNumber": 10,
           "date": "2026-11-29",
           "text": "Deep dive into one of the most secretive businesses"
@@ -27412,6 +27296,37 @@
       ]
     },
     {
+      "key": "perfume the story of a murderer",
+      "title": "Perfume: The story of a murderer",
+      "author": "Patrick Suskind",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "91-96405-78072",
+          "name": "Adil Shaik",
+          "isFinished": true,
+          "logsCount": 2,
+          "latestProgress": "66-100% (fin.)"
+        }
+      ],
+      "checkInsCount": 2,
+      "totalPagesLogged": 263,
+      "completionsCount": 1,
+      "reflections": [
+        {
+          "id": "91-96405-78072-perfume the story of a murderer-6-2026-11-25",
+          "readerId": "91-96405-78072",
+          "readerName": "Adil Shaik",
+          "bookKey": "perfume the story of a murderer",
+          "bookTitle": "Perfume: The story of a murderer",
+          "author": "Patrick Suskind",
+          "dayNumber": 6,
+          "date": "2026-11-25",
+          "text": "booktok delivered with this one, kept me hooked throughout"
+        }
+      ]
+    },
+    {
       "key": "piranesi",
       "title": "Piranesi",
       "author": "Susanna Clarke",
@@ -27558,25 +27473,6 @@
       "checkInsCount": 2,
       "totalPagesLogged": 68,
       "completionsCount": 1,
-      "reflections": []
-    },
-    {
-      "key": "bandit queen",
-      "title": "The Bandit Queen",
-      "author": "Parini Shroff",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "deepti-kumar",
-          "name": "Deepti Kumar",
-          "isFinished": false,
-          "logsCount": 2,
-          "latestProgress": "Page 75 - 116"
-        }
-      ],
-      "checkInsCount": 2,
-      "totalPagesLogged": 104,
-      "completionsCount": 0,
       "reflections": []
     },
     {
@@ -27894,37 +27790,6 @@
       ]
     },
     {
-      "key": "fahrenheit 45q",
-      "title": "Fahrenheit 45q",
-      "author": "Ray Bradbury",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-7418-585-920",
-          "name": "Salai Kowshikan",
-          "isFinished": false,
-          "logsCount": 1,
-          "latestProgress": "32-34"
-        }
-      ],
-      "checkInsCount": 1,
-      "totalPagesLogged": 3,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "91-7418-585-920-fahrenheit 45q-3-2026-11-22",
-          "readerId": "91-7418-585-920",
-          "readerName": "Salai Kowshikan",
-          "bookKey": "fahrenheit 45q",
-          "bookTitle": "Fahrenheit 45q",
-          "author": "Ray Bradbury",
-          "dayNumber": 3,
-          "date": "2026-11-22",
-          "text": "Honestly Monday blues (or late sunday blues idk) is hitting very hard and not able to focus, the book is yet to hook me in"
-        }
-      ]
-    },
-    {
       "key": "harrison bergeron",
       "title": "Harrison Bergeron",
       "author": "Kurt Vonnegut",
@@ -28028,25 +27893,6 @@
       ],
       "checkInsCount": 1,
       "totalPagesLogged": 0,
-      "completionsCount": 0,
-      "reflections": []
-    },
-    {
-      "key": "malagalalli madumagalu",
-      "title": "malagalalli madumagalu",
-      "author": "",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-97415-11105",
-          "name": "rohini ar",
-          "isFinished": false,
-          "logsCount": 1,
-          "latestProgress": "Pages 53 to 80"
-        }
-      ],
-      "checkInsCount": 1,
-      "totalPagesLogged": 28,
       "completionsCount": 0,
       "reflections": []
     },
@@ -28171,56 +28017,6 @@
           "dayNumber": 9,
           "date": "2026-11-29",
           "text": "previously on my DNF list, I restarted since I watched the first ep of the show based on this book and suddenly things became much more interesting"
-        }
-      ]
-    },
-    {
-      "key": "perfume the story of a murderer",
-      "title": "Perfume: The story of a murderer",
-      "author": "Patrick Suskind",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-96405-78072",
-          "name": "Adil Shaik",
-          "isFinished": false,
-          "logsCount": 1,
-          "latestProgress": "0-66%"
-        }
-      ],
-      "checkInsCount": 1,
-      "totalPagesLogged": 174,
-      "completionsCount": 0,
-      "reflections": []
-    },
-    {
-      "key": "perfume a story of a murderer",
-      "title": "Perfume:a story of a murderer",
-      "author": "Patrick suskind",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-96405-78072",
-          "name": "Adil Shaik",
-          "isFinished": true,
-          "logsCount": 1,
-          "latestProgress": "66-100% (fin.)"
-        }
-      ],
-      "checkInsCount": 1,
-      "totalPagesLogged": 89,
-      "completionsCount": 1,
-      "reflections": [
-        {
-          "id": "91-96405-78072-perfume a story of a murderer-6-2026-11-25",
-          "readerId": "91-96405-78072",
-          "readerName": "Adil Shaik",
-          "bookKey": "perfume a story of a murderer",
-          "bookTitle": "Perfume:a story of a murderer",
-          "author": "Patrick suskind",
-          "dayNumber": 6,
-          "date": "2026-11-25",
-          "text": "booktok delivered with this one, kept me hooked throughout"
         }
       ]
     },
@@ -28563,7 +28359,7 @@
       "readerName": "Ari",
       "bookKey": "andha ullu",
       "bookTitle": "Andha Ullu",
-      "author": "Sadegh Hedayat 🦉",
+      "author": "Sadegh Hedayat",
       "dayNumber": 11,
       "date": "2026-11-30",
       "text": "A morbid tale of being"
@@ -28574,7 +28370,7 @@
       "readerName": "Ari",
       "bookKey": "dead in the water",
       "bookTitle": "Dead in the Water",
-      "author": "Matthew Campbell 🚢",
+      "author": "Matthew Campbell",
       "dayNumber": 11,
       "date": "2026-11-30",
       "text": "Deep dive into one of the most secretive businesses"
@@ -28602,11 +28398,11 @@
       "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
     },
     {
-      "id": "91-98995-82074-belonging-10-2026-11-29",
+      "id": "91-98995-82074-belonging a journey of love-10-2026-11-29",
       "readerId": "91-98995-82074",
       "readerName": "Tanya Khatri",
-      "bookKey": "belonging",
-      "bookTitle": "Belonging",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 10,
       "date": "2026-11-29",
@@ -28618,7 +28414,7 @@
       "readerName": "Abhi",
       "bookKey": "library at mount char",
       "bookTitle": "The Library at Mount Char",
-      "author": "Scott Hawkins (Re-read)",
+      "author": "Scott Hawkins",
       "dayNumber": 10,
       "date": "2026-11-29",
       "text": "\" The only real escape from hell is to conquer it.\" Huh kinda vibes in with transhumanist philosophies like Abolitionism or the Hedonistic Imperative, which aim to end suffering by conquering the biological drives in us, ie, by rewiring the brain's reward and pain pathways, that cause us to suffer. Noice"
@@ -28723,10 +28519,10 @@
       "text": "Was ok ok, 3.5/5 stars. A bit disappointed cause the preceding 5 novels were great or atleast much better."
     },
     {
-      "id": "91-96405-78072-gentlemen from moscow-9-2026-11-28",
+      "id": "91-96405-78072-gentleman in moscow-9-2026-11-28",
       "readerId": "91-96405-78072",
       "readerName": "Adil Shaik",
-      "bookKey": "gentlemen from moscow",
+      "bookKey": "gentleman in moscow",
       "bookTitle": "A gentlemen from moscow",
       "author": "Amor Towles",
       "dayNumber": 9,
@@ -28998,11 +28794,11 @@
       "text": "A gentle blend of family memories and the politics ensued between the years '70-'76."
     },
     {
-      "id": "91-98995-82074-belonging-7-2026-11-26",
+      "id": "91-98995-82074-belonging a journey of love-7-2026-11-26",
       "readerId": "91-98995-82074",
       "readerName": "Tanya Khatri",
-      "bookKey": "belonging",
-      "bookTitle": "Belonging",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 7,
       "date": "2026-11-26",
@@ -29047,7 +28843,7 @@
       "readerName": "Abhi",
       "bookKey": "library at mount char",
       "bookTitle": "The Library at Mount Char",
-      "author": "Scott Hawkins (Re-read)",
+      "author": "Scott Hawkins",
       "dayNumber": 7,
       "date": "2026-11-26",
       "text": "Man I read this like 10 years ago. It's one of the best fantasy books i have ever read and is a cult classic but never became a best seller because the author was a computer engineer who suddenly wrote this out of nowhere and thus, he didn't have the relevant contacts in book publishing or advertisement to boost sales. The fact that it's a mix of a thriller, cosmic horror, low fantasy and dark comedy also made it hard to categorise, further denting sales. Quite sad really."
@@ -29185,11 +28981,11 @@
       "text": "End of part two wherein she writes more candidly and fondly about her family remembering the awe that struck her as she visited Swaraj Bhawan and learnt more about the Indian freedom struggle. This was really good writing."
     },
     {
-      "id": "91-98995-82074-belonging-6-2026-11-25",
+      "id": "91-98995-82074-belonging a journey of love-6-2026-11-25",
       "readerId": "91-98995-82074",
       "readerName": "Tanya Khatri",
-      "bookKey": "belonging",
-      "bookTitle": "Belonging",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 6,
       "date": "2026-11-25",
@@ -29218,12 +29014,12 @@
       "text": "I like to re-read chapters from Cosmere books every now and then. Man, the more obscure applications of Cosmere magic systems are so interesting, tho I'm also worried that they might be losing the strict rules that actually made them interesting. Wanna read more about them but have to wait 2 more years before Mistborn Era 3 is released.😭😭😭 5 more before the next Stormlight book.🫠"
     },
     {
-      "id": "91-96405-78072-perfume a story of a murderer-6-2026-11-25",
+      "id": "91-96405-78072-perfume the story of a murderer-6-2026-11-25",
       "readerId": "91-96405-78072",
       "readerName": "Adil Shaik",
-      "bookKey": "perfume a story of a murderer",
-      "bookTitle": "Perfume:a story of a murderer",
-      "author": "Patrick suskind",
+      "bookKey": "perfume the story of a murderer",
+      "bookTitle": "Perfume: The story of a murderer",
+      "author": "Patrick Suskind",
       "dayNumber": 6,
       "date": "2026-11-25",
       "text": "booktok delivered with this one, kept me hooked throughout"
@@ -29317,11 +29113,11 @@
       "text": "As beings with higher than average intelligence on earth, we sure know how to complicate stuff by not telling the truth 😭"
     },
     {
-      "id": "91-98995-82074-belonging-5-2026-11-24",
+      "id": "91-98995-82074-belonging a journey of love-5-2026-11-24",
       "readerId": "91-98995-82074",
       "readerName": "Tanya Khatri",
-      "bookKey": "belonging",
-      "bookTitle": "Belonging",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 5,
       "date": "2026-11-24",
@@ -29691,11 +29487,11 @@
       "text": "Book starts with how they met. Surprisingly, quite an engaging read. Liked the language of the narration."
     },
     {
-      "id": "91-7418-585-920-fahrenheit 45q-3-2026-11-22",
+      "id": "91-7418-585-920-fahrenheit 451-3-2026-11-22",
       "readerId": "91-7418-585-920",
       "readerName": "Salai Kowshikan",
-      "bookKey": "fahrenheit 45q",
-      "bookTitle": "Fahrenheit 45q",
+      "bookKey": "fahrenheit 451",
+      "bookTitle": "Fahrenheit 451",
       "author": "Ray Bradbury",
       "dayNumber": 3,
       "date": "2026-11-22",

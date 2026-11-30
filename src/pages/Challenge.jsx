@@ -1626,78 +1626,86 @@ export default function Challenge() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-4">
-            {filteredBooks.map((book) => (
-              <div
-                key={book.key}
-                className="bg-white rounded-2xl p-5 border border-parchment-dark flex flex-col justify-between gap-3"
-              >
-                <div>
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="min-w-0">
-                      <h3 className="font-serif text-lg font-bold text-carbon leading-snug">
-                        {book.title}
-                      </h3>
-                      {book.author && (
-                        <p className="text-xs font-sans text-carbon-muted mt-0.5">
-                          by {book.author}
-                        </p>
-                      )}
-                    </div>
-                    <div className="flex flex-col items-end gap-1 shrink-0">
-                      <span className="text-xs font-sans font-bold px-2.5 py-0.5 rounded-full bg-lavender/60 text-brand-blue">
-                        {book.readersCount} reader
-                        {book.readersCount !== 1 ? "s" : ""}
-                      </span>
-                      {book.completionsCount > 0 && (
-                        <span className="text-[10px] font-sans font-bold px-2 py-0.5 rounded-full bg-lime text-carbon">
-                          {book.completionsCount} finished
-                        </span>
-                      )}
-                    </div>
-                  </div>
-
-                  {/* Reader chips */}
-                  <div className="flex flex-wrap gap-1.5 mt-3">
-                    {book.readers.map((rd) => (
-                      <button
-                        key={rd.id}
-                        type="button"
-                        onClick={() => setSelectedReader(rd.id)}
-                        className="inline-flex items-center gap-1 text-xs font-sans px-2.5 py-1 rounded-full bg-parchment hover:bg-brand-blue hover:text-white text-carbon transition"
-                      >
-                        <span>{rd.name}</span>
-                        {rd.isFinished && (
-                          <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+          {filteredBooks.length === 0 ? (
+            <div className="bg-white rounded-3xl p-12 text-center border border-parchment-dark">
+              <p className="text-sm font-sans text-carbon-muted">
+                No books matched your filter.
+              </p>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4">
+              {filteredBooks.map((book) => (
+                <div
+                  key={book.key}
+                  className="min-w-0 bg-white rounded-2xl p-4 sm:p-5 border border-parchment-dark flex flex-col justify-between gap-3"
+                >
+                  <div className="min-w-0">
+                    <div className="flex items-start justify-between gap-2.5">
+                      <div className="min-w-0 flex-1">
+                        <h3 className="font-serif text-base sm:text-lg font-bold text-carbon leading-snug break-words [overflow-wrap:anywhere]">
+                          {book.title}
+                        </h3>
+                        {book.author && (
+                          <p className="text-xs font-sans text-carbon-muted mt-0.5 truncate">
+                            by {book.author}
+                          </p>
                         )}
-                      </button>
-                    ))}
+                      </div>
+                      <div className="flex flex-col items-end gap-1 shrink-0">
+                        <span className="text-[11px] sm:text-xs font-sans font-bold px-2.5 py-0.5 rounded-full bg-lavender/60 text-brand-blue whitespace-nowrap">
+                          {book.readersCount} reader
+                          {book.readersCount !== 1 ? "s" : ""}
+                        </span>
+                        {book.completionsCount > 0 && (
+                          <span className="text-[10px] font-sans font-bold px-2 py-0.5 rounded-full bg-lime text-carbon whitespace-nowrap">
+                            {book.completionsCount} finished
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Reader chips */}
+                    <div className="flex flex-wrap gap-1.5 mt-3">
+                      {book.readers.map((rd) => (
+                        <button
+                          key={rd.id}
+                          type="button"
+                          onClick={() => setSelectedReader(rd.id)}
+                          className="inline-flex items-center gap-1 text-xs font-sans px-2.5 py-1 rounded-full bg-parchment hover:bg-brand-blue hover:text-white text-carbon transition max-w-full"
+                        >
+                          <span className="truncate">{rd.name}</span>
+                          {rd.isFinished && (
+                            <CheckCircle2 className="w-3 h-3 text-emerald-600 shrink-0" />
+                          )}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  {book.reflections?.[0] && (
+                    <p className="text-xs font-serif italic text-carbon/75 bg-parchment/50 rounded-xl px-3 py-2 border border-parchment-dark/60 break-words line-clamp-4">
+                      “{book.reflections[0].text}” —{" "}
+                      <span className="not-italic font-sans font-semibold">
+                        {book.reflections[0].readerName}
+                      </span>
+                    </p>
+                  )}
+
+                  <div className="flex items-center justify-between text-[11px] font-sans text-carbon-muted pt-2 border-t border-parchment-dark/60">
+                    <span>
+                      {book.checkInsCount} check-in
+                      {book.checkInsCount !== 1 ? "s" : ""}
+                    </span>
+                    {book.totalPagesLogged > 0 && (
+                      <span>
+                        {book.totalPagesLogged.toLocaleString()} pages logged
+                      </span>
+                    )}
                   </div>
                 </div>
-
-                {book.reflections?.[0] && (
-                  <p className="text-xs font-serif italic text-carbon/75 bg-parchment/50 rounded-xl px-3 py-2 border border-parchment-dark/60">
-                    “{book.reflections[0].text}” —{" "}
-                    <span className="not-italic font-sans font-semibold">
-                      {book.reflections[0].readerName}
-                    </span>
-                  </p>
-                )}
-
-                <div className="flex items-center justify-between text-[11px] font-sans text-carbon-muted pt-2 border-t border-parchment-dark/60">
-                  <span>
-                    {book.checkInsCount} check-in
-                    {book.checkInsCount !== 1 ? "s" : ""}
-                  </span>
-                  {book.totalPagesLogged > 0 && (
-                    <span>
-                      {book.totalPagesLogged.toLocaleString()} pages logged
-                    </span>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
         </div>
       )}
 
