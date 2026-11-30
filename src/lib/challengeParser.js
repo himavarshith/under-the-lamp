@@ -865,6 +865,23 @@ export function parseChallengeExport(
     if (digits.length >= 7 && v) digitAliases[digits] = v;
   }
 
+  const formatFirstName = (name) => {
+    const raw = name.trim();
+    if (/^\+?\d[\d\s\-()]{6,}$/.test(raw)) return raw;
+    const cleaned = raw
+      .replace(/[\p{Emoji_Presentation}\p{Extended_Pictographic}]/gu, "")
+      .replace(/\(.*?\)/g, "")
+      .replace(/^(?:dr|mr|mrs|ms|prof)\.?\s+/i, "")
+      .replace(/\s+(?:100|utl|pes)$/i, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    const first = cleaned.split(/\s+/)[0] || raw;
+    if (/^[A-Za-z]/.test(first)) {
+      return first.charAt(0).toUpperCase() + first.slice(1).toLowerCase();
+    }
+    return first;
+  };
+
   const resolveDisplayName = (rawSender) => {
     let resolved = rawSender.trim();
     if (aliases[rawSender]) {
@@ -875,7 +892,7 @@ export function parseChallengeExport(
         resolved = digitAliases[digits].trim();
       }
     }
-    return resolved.replace(/\s+100$/i, "").trim();
+    return formatFirstName(resolved);
   };
 
   const headerLines = rawText.split(/\r?\n/).slice(0, 10);
