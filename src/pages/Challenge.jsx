@@ -72,15 +72,15 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="bg-brand-blue text-white px-6 py-5 flex items-start justify-between gap-4">
+        <div className="bg-brand-blue text-white px-4 py-4 sm:px-6 sm:py-5 flex items-start justify-between gap-3">
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="font-display text-2xl font-extrabold uppercase tracking-wide truncate">
+              <h2 className="font-display text-xl sm:text-2xl font-extrabold uppercase tracking-wide truncate">
                 {reader.name}
               </h2>
               {reader.currentStreak >= 5 && (
-                <span className="inline-flex items-center gap-1 bg-lime text-carbon text-xs font-bold px-2.5 py-0.5 rounded-full">
-                  <Flame className="w-3.5 h-3.5" />
+                <span className="inline-flex items-center gap-1 bg-lime text-carbon text-[11px] sm:text-xs font-bold px-2.5 py-0.5 rounded-full">
+                  <Flame className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                   {reader.currentStreak}d streak
                 </span>
               )}
@@ -92,10 +92,10 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
             </p>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <button
               onClick={() => onTogglePin(reader.id)}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold transition ${
+              className={`flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-full text-[11px] sm:text-xs font-bold transition ${
                 isPinned
                   ? "bg-lime text-carbon"
                   : "bg-white/15 text-white hover:bg-white/25"
@@ -103,7 +103,10 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
               title="Pin as my reading profile"
             >
               <Pin className="w-3.5 h-3.5" />
-              {isPinned ? "Pinned as Me" : "This is Me"}
+              <span className="hidden sm:inline">
+                {isPinned ? "Pinned as Me" : "This is Me"}
+              </span>
+              <span className="sm:hidden">{isPinned ? "Me" : "Pin"}</span>
             </button>
             <button
               onClick={onClose}
@@ -116,7 +119,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
         </div>
 
         {/* Scrollable body */}
-        <div className="overflow-y-auto p-6 space-y-6">
+        <div className="overflow-y-auto p-4 sm:p-6 space-y-4 sm:space-y-6">
           {/* Quick stats */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {[
@@ -161,7 +164,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
           </div>
 
           {/* 100-Day Completion Grid */}
-          <div className="bg-white rounded-2xl p-5 border border-parchment-dark">
+          <div className="bg-white rounded-2xl p-3.5 sm:p-5 border border-parchment-dark">
             <div className="flex items-center justify-between gap-2 mb-3 flex-wrap">
               <h3 className="font-display text-sm font-bold uppercase tracking-wider text-carbon">
                 100-Day Journey Grid
@@ -181,7 +184,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
                 </span>
               </div>
             </div>
-            <div className="grid grid-cols-10 gap-1.5">
+            <div className="grid grid-cols-10 gap-1 sm:gap-1.5">
               {Array.from({ length: 100 }, (_, i) => i + 1).map((dayNum) => {
                 const isLogged = loggedSet.has(dayNum);
                 const isSkipped = !isLogged && dayNum < reader.maxDayNumber;
@@ -701,7 +704,7 @@ function LeaderboardTab({ readers, onSelectReader }) {
                 key={r.id}
                 type="button"
                 onClick={() => onSelectReader(r.id)}
-                className={`rounded-3xl p-6 border text-left hover:-translate-y-0.5 transition-all flex flex-col justify-between gap-4 ${styles}`}
+                className={`rounded-3xl p-4 sm:p-6 border text-left hover:-translate-y-0.5 transition-all flex flex-col justify-between gap-3 sm:gap-4 ${styles}`}
               >
                 <div className="flex items-start justify-between gap-2">
                   <span
@@ -747,19 +750,23 @@ function LeaderboardTab({ readers, onSelectReader }) {
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="border-b border-parchment-dark bg-parchment/50 text-[11px] font-sans uppercase tracking-wider text-carbon-muted">
-                <th className="py-3 px-4 w-16">Rank</th>
-                <th className="py-3 px-4">Reader</th>
-                <th className="py-3 px-4 text-right">Total Pages</th>
-                <th className="py-3 px-4 text-right hidden sm:table-cell">
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4 w-12 sm:w-16">
+                  Rank
+                </th>
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4">Reader</th>
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4 text-right">
+                  Pages
+                </th>
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden sm:table-cell">
                   Days
                 </th>
-                <th className="py-3 px-4 text-right hidden md:table-cell">
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden md:table-cell">
                   Streak
                 </th>
-                <th className="py-3 px-4 text-right hidden md:table-cell">
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden md:table-cell">
                   Books
                 </th>
-                <th className="py-3 px-4 text-right hidden sm:table-cell">
+                <th className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden sm:table-cell">
                   Finished
                 </th>
               </tr>
@@ -771,18 +778,24 @@ function LeaderboardTab({ readers, onSelectReader }) {
                   onClick={() => onSelectReader(r.id)}
                   className="hover:bg-parchment/50 cursor-pointer transition"
                 >
-                  <td className="py-3 px-4 font-display font-extrabold text-carbon-muted">
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 font-display font-extrabold text-carbon-muted text-xs sm:text-sm">
                     #{r.rank}
                   </td>
-                  <td className="py-3 px-4">
-                    <p className="font-semibold text-carbon">{r.name}</p>
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 min-w-0">
+                    <p className="font-semibold text-carbon truncate max-w-[170px] sm:max-w-none">
+                      {r.name}
+                    </p>
+                    <p className="text-[11px] text-carbon-muted sm:hidden">
+                      {r.daysLoggedCount}d · {r.longestStreak}d streak
+                      {r.booksCompleted > 0 && ` · ${r.booksCompleted} fin.`}
+                    </p>
                     {r.currentBook && (
-                      <p className="text-xs text-carbon-muted truncate max-w-[220px]">
+                      <p className="text-xs text-carbon-muted truncate max-w-[170px] sm:max-w-[220px]">
                         {r.currentBook.title}
                       </p>
                     )}
                   </td>
-                  <td className="py-3 px-4 text-right">
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 text-right whitespace-nowrap">
                     <span className="font-display font-bold text-carbon">
                       {r.totalPagesLogged.toLocaleString()}
                     </span>
@@ -792,16 +805,16 @@ function LeaderboardTab({ readers, onSelectReader }) {
                       </span>
                     )}
                   </td>
-                  <td className="py-3 px-4 text-right hidden sm:table-cell text-carbon-muted">
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden sm:table-cell text-carbon-muted">
                     {r.daysLoggedCount}
                   </td>
-                  <td className="py-3 px-4 text-right hidden md:table-cell text-carbon-muted">
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden md:table-cell text-carbon-muted">
                     {r.longestStreak}d
                   </td>
-                  <td className="py-3 px-4 text-right hidden md:table-cell text-carbon-muted">
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden md:table-cell text-carbon-muted">
                     {r.booksCount}
                   </td>
-                  <td className="py-3 px-4 text-right hidden sm:table-cell text-carbon-muted">
+                  <td className="py-2.5 px-3 sm:py-3 sm:px-4 text-right hidden sm:table-cell text-carbon-muted">
                     {r.booksCompleted}
                   </td>
                 </tr>
@@ -1009,9 +1022,9 @@ export default function Challenge() {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-10 space-y-8">
+    <div className="max-w-6xl mx-auto px-3 sm:px-4 py-6 sm:py-10 space-y-5 sm:space-y-8">
       {/* ── Hero Banner ── */}
-      <section className="bg-brand-blue rounded-3xl p-6 md:p-10 text-white relative overflow-hidden">
+      <section className="bg-brand-blue rounded-3xl p-5 sm:p-6 md:p-10 text-white relative overflow-hidden">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
             <div className="flex items-center gap-2 flex-wrap">
@@ -1020,14 +1033,14 @@ export default function Challenge() {
                 Day {meta.currentChallengeDay || 1} of {meta.totalDays || 100}
               </span>
               {meta.exportDate && (
-                <span className="inline-flex items-center gap-1.5 bg-white/15 text-white/90 text-xs font-sans px-3 py-1 rounded-full">
-                  <Calendar className="w-3.5 h-3.5" />
+                <span className="inline-flex items-center gap-1.5 bg-white/15 text-white/90 text-[11px] sm:text-xs font-sans px-3 py-1 rounded-full">
+                  <Calendar className="w-3.5 h-3.5 shrink-0" />
                   Synced {meta.exportDate}
                 </span>
               )}
             </div>
 
-            <h1 className="font-display text-3xl md:text-5xl font-extrabold uppercase tracking-wide leading-tight">
+            <h1 className="font-display text-2xl sm:text-3xl md:text-5xl font-extrabold uppercase tracking-wide leading-tight">
               100 Days of Reading
             </h1>
             <p className="text-white/80 text-sm md:text-base font-sans leading-relaxed">
@@ -1038,8 +1051,8 @@ export default function Challenge() {
 
             {/* 100-Day Progress Bar */}
             <div className="pt-2 max-w-lg">
-              <div className="flex items-center justify-between text-xs font-sans text-white/75 mb-1.5">
-                <span>Started {formatFullDate(meta.challengeStartDate)}</span>
+              <div className="flex items-center justify-between gap-2 flex-wrap text-[11px] sm:text-xs font-sans text-white/75 mb-1.5">
+                <span>Started {formatShortDate(meta.challengeStartDate)}</span>
                 <span className="font-bold text-lime">
                   {meta.currentChallengeDay || 1}% complete
                 </span>
@@ -1121,7 +1134,7 @@ export default function Challenge() {
       </section>
 
       {/* ── KPI Summary Cards ── */}
-      <section className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+      <section className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
         {[
           {
             icon: Users,
@@ -1157,25 +1170,28 @@ export default function Challenge() {
             label: "Books Finished",
             value: stats.totalCompletions || 0,
             sub: "Completed so far",
+            spanFullOnMobile: true,
           },
-        ].map(({ icon: Icon, label, value, sub }) => (
+        ].map(({ icon: Icon, label, value, sub, spanFullOnMobile }) => (
           <div
             key={label}
-            className="bg-white rounded-2xl p-5 border border-parchment-dark flex flex-col justify-between"
+            className={`bg-white rounded-2xl p-3.5 sm:p-5 border border-parchment-dark flex flex-col justify-between ${
+              spanFullOnMobile ? "col-span-2 sm:col-span-1" : ""
+            }`}
           >
-            <div className="flex items-center justify-between mb-3">
-              <span className="text-[11px] font-sans uppercase tracking-wider text-carbon-muted font-semibold">
+            <div className="flex items-center justify-between gap-2 mb-2 sm:mb-3">
+              <span className="text-[10px] sm:text-[11px] font-sans uppercase tracking-wider text-carbon-muted font-semibold">
                 {label}
               </span>
-              <div className="w-8 h-8 rounded-lg bg-lavender/60 flex items-center justify-center">
-                <Icon className="w-4 h-4 text-brand-blue" />
+              <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-lavender/60 flex items-center justify-center shrink-0">
+                <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-blue" />
               </div>
             </div>
             <div>
               <p className="font-display text-2xl md:text-3xl font-extrabold text-carbon">
                 {value}
               </p>
-              <p className="text-[11px] font-sans text-carbon-muted mt-0.5">
+              <p className="text-[11px] font-sans text-carbon-muted mt-0.5 leading-snug">
                 {sub}
               </p>
             </div>
@@ -1184,19 +1200,19 @@ export default function Challenge() {
       </section>
 
       {/* ── Sub-navigation Tabs ── */}
-      <div className="flex gap-1.5 bg-white border border-parchment-dark rounded-2xl p-1.5 overflow-x-auto">
+      <div className="flex flex-wrap sm:flex-nowrap gap-1.5 bg-white border border-parchment-dark rounded-2xl p-1.5">
         {subTabs.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
             type="button"
             onClick={() => setActiveTab(id)}
-            className={`flex-1 min-w-[130px] flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm transition whitespace-nowrap ${
+            className={`flex-auto sm:flex-1 flex items-center justify-center gap-1.5 sm:gap-2 py-2 sm:py-2.5 px-3 sm:px-4 rounded-xl text-xs sm:text-sm transition whitespace-nowrap ${
               activeTab === id
                 ? "bg-carbon text-lime font-display font-bold uppercase tracking-wide"
                 : "text-carbon-muted hover:text-carbon hover:bg-parchment/60 font-sans font-medium"
             }`}
           >
-            <Icon className="w-4 h-4 shrink-0" />
+            <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             {label}
           </button>
         ))}

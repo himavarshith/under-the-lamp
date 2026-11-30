@@ -1380,19 +1380,19 @@ export default function Admin() {
       </div>
 
       {/* Tabs */}
-      <div className="flex gap-1 mb-8 bg-parchment-dark rounded-xl p-1">
+      <div className="flex flex-wrap sm:flex-nowrap gap-1 mb-8 bg-parchment-dark rounded-xl p-1">
         {tabs.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
             onClick={() => setActiveTab(id)}
-            className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-medium transition
+            className={`flex-1 min-w-[45%] sm:min-w-0 flex items-center justify-center gap-1.5 sm:gap-2 py-2 sm:py-2.5 px-2 rounded-lg text-xs sm:text-sm font-medium transition
               ${
                 activeTab === id
                   ? "bg-white text-carbon shadow-sm font-display font-bold uppercase"
                   : "text-carbon-muted hover:text-carbon font-sans"
               }`}
           >
-            <Icon className="w-4 h-4" />
+            <Icon className="w-4 h-4 shrink-0" />
             {label}
           </button>
         ))}
