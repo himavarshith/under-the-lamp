@@ -11,7 +11,10 @@ import {
   Sparkles,
   BookOpen,
 } from "lucide-react";
-import { parseChallengeExport } from "../lib/challengeParser";
+import {
+  mergeChallengeData,
+  parseChallengeExport,
+} from "../lib/challengeParser";
 import defaultBookGenres from "../data/bookGenres.json";
 import {
   CHALLENGE_TABLE_SQL,
@@ -62,6 +65,8 @@ export default function ChallengeAdminTab() {
   );
   const [lookingUpPages, setLookingUpPages] = useState(false);
   const [currentSnapshot, setCurrentSnapshot] = useState(null);
+  const [rawParsed, setRawParsed] = useState(null);
+  const [mergeMode, setMergeMode] = useState("auto"); // 'auto' | 'merge' | 'replace'
   const [preview, setPreview] = useState(null);
   const [saving, setSaving] = useState(false);
   const [statusMsg, setStatusMsg] = useState(null);
@@ -86,8 +91,10 @@ export default function ChallengeAdminTab() {
     text,
     nextAliases = aliases,
     nextPageCounts = bookPageCounts,
+    nextMergeMode = mergeMode,
   ) => {
     if (!text.trim()) {
+      setRawParsed(null);
       setPreview(null);
       return;
     }
@@ -97,7 +104,22 @@ export default function ChallengeAdminTab() {
       nextPageCounts,
       defaultBookGenres,
     );
-    setPreview(parsed);
+    setRawParsed(parsed);
+    const shouldMerge =
+      currentSnapshot?.data &&
+      (nextMergeMode === "merge" ||
+        (nextMergeMode === "auto" && parsed.meta.isPartialExport));
+    setPreview(
+      shouldMerge
+        ? mergeChallengeData(
+            currentSnapshot.data,
+            parsed,
+            nextAliases,
+            nextPageCounts,
+            defaultBookGenres,
+          )
+        : parsed,
+    );
   };
 
   const handleFileUpload = async (file) => {
@@ -322,11 +344,48 @@ export default function ChallengeAdminTab() {
         {preview && (
           <div className="pt-4 border-t border-parchment-dark space-y-4">
             <div className="flex items-center justify-between flex-wrap gap-3">
-              <div className="flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-brand-blue" />
-                <span className="font-display text-sm uppercase font-bold">
-                  Preview Ready — {preview.meta.exportDate}
-                </span>
+              <div className="space-y-1">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="w-4 h-4 text-brand-blue" />
+                  <span className="font-display text-sm uppercase font-bold">
+                    Preview Ready — {preview.meta.exportDate}
+                  </span>
+                </div>
+                {rawParsed?.meta?.isPartialExport && (
+                  <div className="flex items-center gap-2 text-xs font-sans text-carbon-muted flex-wrap">
+                    <span>
+                      Export starts {rawParsed.meta.earliestActivityDate}:
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMergeMode("merge");
+                        runParse(rawText, aliases, bookPageCounts, "merge");
+                      }}
+                      className={`px-2 py-0.5 rounded font-semibold ${
+                        mergeMode !== "replace"
+                          ? "bg-brand-blue text-white"
+                          : "bg-parchment text-carbon-muted"
+                      }`}
+                    >
+                      Merge with history
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMergeMode("replace");
+                        runParse(rawText, aliases, bookPageCounts, "replace");
+                      }}
+                      className={`px-2 py-0.5 rounded font-semibold ${
+                        mergeMode === "replace"
+                          ? "bg-brand-blue text-white"
+                          : "bg-parchment text-carbon-muted"
+                      }`}
+                    >
+                      Replace all
+                    </button>
+                  </div>
+                )}
               </div>
 
               <button

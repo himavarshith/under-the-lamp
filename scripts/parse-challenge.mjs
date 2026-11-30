@@ -1,13 +1,19 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseChallengeExport } from "../src/lib/challengeParser.js";
+import {
+  mergeChallengeData,
+  parseChallengeExport,
+} from "../src/lib/challengeParser.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
 
+const args = process.argv.slice(2);
+const forceReplace = args.includes("--replace");
+const forceMerge = args.includes("--merge");
 const inputPath =
-  process.argv[2] || "c:\\Users\\HimaV\\Downloads\\chat.md";
+  args.find((a) => !a.startsWith("--")) || "c:\\Users\\HimaV\\Downloads\\chat.md";
 const outPath = path.join(rootDir, "src", "data", "challengeData.json");
 const aliasesPath = path.join(rootDir, "src", "data", "defaultAliases.json");
 const pageCountsPath = path.join(rootDir, "src", "data", "bookPageCounts.json");
@@ -29,12 +35,31 @@ const bookGenres = fs.existsSync(genresPath)
   : {};
 
 const rawText = fs.readFileSync(inputPath, "utf8");
-const parsed = parseChallengeExport(
+let parsed = parseChallengeExport(
   rawText,
   defaultAliases,
   bookPageCounts,
   bookGenres,
 );
+
+const shouldMerge =
+  !forceReplace &&
+  (forceMerge || parsed.meta.isPartialExport) &&
+  fs.existsSync(outPath);
+
+if (shouldMerge) {
+  const existing = JSON.parse(fs.readFileSync(outPath, "utf8"));
+  console.log(
+    `Detected partial export (from ${parsed.meta.earliestActivityDate}). Merging with existing history...`,
+  );
+  parsed = mergeChallengeData(
+    existing,
+    parsed,
+    defaultAliases,
+    bookPageCounts,
+    bookGenres,
+  );
+}
 
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, JSON.stringify(parsed, null, 2), "utf8");

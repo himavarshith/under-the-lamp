@@ -829,36 +829,7 @@ function inferBookGenre(key, title, author, bookGenres = {}) {
   return "Literary & Contemporary Fiction";
 }
 
-export function parseChallengeExport(
-  rawText,
-  aliases = {},
-  bookPageCounts = {},
-  bookGenres = {},
-) {
-  const normalizedPageCounts = {};
-  for (const [k, v] of Object.entries(bookPageCounts || {})) {
-    const normKey = normalizeBookKey(k);
-    const totalPages = typeof v === "number" ? v : v?.totalPages;
-    if (normKey && totalPages > 0) {
-      normalizedPageCounts[normKey] = {
-        totalPages: Number(totalPages),
-        source: typeof v === "object" && v?.source ? v.source : "Goodreads",
-      };
-    }
-  }
-
-  const lookupBookPages = (title) => {
-    const key = normalizeBookKey(title);
-    if (!key) return null;
-    if (normalizedPageCounts[key]) return normalizedPageCounts[key];
-    // Handle minor spelling/article variants in title
-    for (const [pk, pv] of Object.entries(normalizedPageCounts)) {
-      if (key === pk || (key.length > 6 && pk.includes(key))) {
-        return pv;
-      }
-    }
-    return null;
-  };
+function makeNameHelpers(aliases = {}) {
   const digitAliases = {};
   for (const [k, v] of Object.entries(aliases || {})) {
     const digits = k.replace(/\D/g, "");
@@ -895,157 +866,107 @@ export function parseChallengeExport(
     return formatFirstName(resolved);
   };
 
-  const headerLines = rawText.split(/\r?\n/).slice(0, 10);
-  let groupName = "100 Days of Reading ‘26-‘27 by UTL";
-  let exportDate = null;
+  return { resolveDisplayName };
+}
 
-  for (const l of headerLines) {
-    const g = l.match(/^#\s*WhatsApp Chat Export:\s*(.+)$/i);
-    if (g) groupName = g[1].trim();
-    const e = l.match(/^Export date:\s*(.+)$/i);
-    if (e) exportDate = e[1].trim();
-  }
-
-  const messages = tokenizeMessages(rawText);
-  const readerMap = new Map();
-  const seenBlockKeys = new Set();
-  const unparsedMessages = [];
-  const dailyMap = new Map();
-  const timeOfDayBuckets = {
-    morning: 0, // 5-11
-    afternoon: 0, // 12-16
-    evening: 0, // 17-20
-    night: 0, // 21-4
-  };
-
-  let latestMessageDate = CHALLENGE_START_ISO;
-
-  for (const msg of messages) {
-    if (msg.dateIso > latestMessageDate) latestMessageDate = msg.dateIso;
-
-    const body = stripQuotedReply(msg.lines);
-    if (!body || isRuleOrTemplateMessage(body)) continue;
-
-    const blocks = splitIntoDayBlocks(body);
-    if (!blocks.length) {
-      // Flag messages that look like someone tried to log progress without "Day N"
-      if (
-        /(progress|pages)\s*[:\-]/i.test(body) &&
-        body.length < 600
-      ) {
-        unparsedMessages.push({
-          sender: msg.sender,
-          dateIso: msg.dateIso,
-          time: msg.time,
-          preview: body.slice(0, 220),
-        });
-      }
-      continue;
-    }
-
-    const rawSender = msg.sender;
-    const displayName = resolveDisplayName(rawSender);
-    const isPhone = /^\+?\d[\d\s\-()]{6,}$/.test(displayName);
-
-    if (!readerMap.has(rawSender)) {
-      readerMap.set(rawSender, {
-        id: rawSender
-          .toLowerCase()
-          .replace(/[^a-z0-9]+/g, "-")
-          .replace(/^-|-$/g, ""),
-        rawName: rawSender,
-        name: displayName,
-        isPhone,
-        checkIns: [],
-        loggedDaysSet: new Set(),
-        booksMap: new Map(),
-      });
-    }
-    const reader = readerMap.get(rawSender);
-
-    // Track time-of-day bucket once per message
-    if (msg.hour !== null) {
-      if (msg.hour >= 5 && msg.hour <= 11) timeOfDayBuckets.morning++;
-      else if (msg.hour >= 12 && msg.hour <= 16) timeOfDayBuckets.afternoon++;
-      else if (msg.hour >= 17 && msg.hour <= 20) timeOfDayBuckets.evening++;
-      else timeOfDayBuckets.night++;
-    }
-
-    for (const blockText of blocks) {
-      const parsed = parseDayBlock(blockText, msg.dateIso);
-      if (!parsed) continue;
-
-      const { dayInfo, entryDate, books, generalReflection } = parsed;
-      const blockSig = `${rawSender}|${dayInfo.primaryDay}|${entryDate}|${books
-        .map((b) => `${normalizeBookKey(b.title)}:${b.progress?.raw || ""}`)
-        .join(",")}`;
-      if (seenBlockKeys.has(blockSig)) continue;
-      seenBlockKeys.add(blockSig);
-
-      for (const d of dayInfo.allDays) {
-        reader.loggedDaysSet.add(d);
-      }
-
-      let checkInDirectPages = 0;
-      for (const b of books) {
-        if (b.progress?.type === "pages" && b.progress?.pagesCount) {
-          checkInDirectPages += b.progress.pagesCount;
-        }
-      }
-
-      const actDate = entryDate || msg.dateIso;
-      const checkIn = {
-        id: `${reader.id}-${dayInfo.primaryDay}-${entryDate}-${reader.checkIns.length}`,
-        seq: reader.checkIns.length,
-        dayNumber: dayInfo.primaryDay,
-        allDays: dayInfo.allDays,
-        date: entryDate,
-        postedDate: msg.dateIso,
-        actDate,
-        time: msg.time,
-        books,
-        generalReflection,
-        directPagesCount: checkInDirectPages,
-        equivalentPagesCount: 0,
-        pagesCount: checkInDirectPages,
+function makeBookPageLookup(bookPageCounts = {}) {
+  const normalizedPageCounts = {};
+  for (const [k, v] of Object.entries(bookPageCounts || {})) {
+    const normKey = normalizeBookKey(k);
+    const totalPages = typeof v === "number" ? v : v?.totalPages;
+    if (normKey && totalPages > 0) {
+      normalizedPageCounts[normKey] = {
+        totalPages: Number(totalPages),
+        source: typeof v === "object" && v?.source ? v.source : "Goodreads",
       };
-      reader.checkIns.push(checkIn);
-
-      // Daily activity aggregation (pages added after %->page conversion below)
-      if (!dailyMap.has(actDate)) {
-        dailyMap.set(actDate, {
-          date: actDate,
-          checkIns: 0,
-          readersSet: new Set(),
-          pagesLogged: 0,
-        });
-      }
-      const dayBucket = dailyMap.get(actDate);
-      dayBucket.checkIns++;
-      dayBucket.readersSet.add(rawSender);
     }
   }
 
-  // Second pass: resolve sequential % deltas, Goodreads page equivalents, and build aggregates
+  return (title) => {
+    const key = normalizeBookKey(title);
+    if (!key) return null;
+    if (normalizedPageCounts[key]) return normalizedPageCounts[key];
+    for (const [pk, pv] of Object.entries(normalizedPageCounts)) {
+      if (key === pk || (key.length > 6 && pk.includes(key))) {
+        return pv;
+      }
+    }
+    return null;
+  };
+}
+
+function aggregateChallengeSnapshot(
+  rawReaders,
+  metaInput,
+  { aliases = {}, bookPageCounts = {}, bookGenres = {}, unparsedMessages = [] } = {},
+) {
+  const { resolveDisplayName } = makeNameHelpers(aliases);
+  const lookupBookPages = makeBookPageLookup(bookPageCounts);
+
+  const dailyMap = new Map();
+  const timeOfDayBuckets = { morning: 0, afternoon: 0, evening: 0, night: 0 };
   const globalBooksMap = new Map();
   const missingPageCountBooksMap = new Map();
   const reflections = [];
   const readers = [];
+  let latestMessageDate = metaInput.latestActivityDate || CHALLENGE_START_ISO;
 
-  for (const r of readerMap.values()) {
-    if (!r.checkIns.length) continue;
+  for (const rawReader of rawReaders) {
+    if (!rawReader.checkIns?.length) continue;
+
+    const rawSender = rawReader.rawName;
+    const displayName = resolveDisplayName(rawSender);
+    const isPhone = /^\+?\d[\d\s\-()]{6,}$/.test(displayName);
+    const readerId =
+      rawReader.id ||
+      rawSender
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+
+    const checkIns = rawReader.checkIns.map((c, idx) => ({
+      ...c,
+      seq: c.seq ?? idx,
+      actDate: c.actDate || c.date || c.postedDate,
+      directPagesCount:
+        c.directPagesCount ??
+        (c.books || []).reduce(
+          (sum, b) =>
+            sum + (b.progress?.type === "pages" ? b.progress.pagesCount || 0 : 0),
+          0,
+        ),
+    }));
 
     // Sort chronologically first so sequential % logs compute deltas accurately
-    r.checkIns.sort(
+    checkIns.sort(
       (a, b) =>
         a.dayNumber - b.dayNumber ||
         a.date.localeCompare(b.date) ||
         a.seq - b.seq,
     );
 
+    const loggedDaysSet = new Set();
+    const booksMap = new Map();
     const lastPctEndByBook = new Map();
 
-    for (const checkIn of r.checkIns) {
+    for (const checkIn of checkIns) {
+      for (const d of checkIn.allDays || [checkIn.dayNumber]) {
+        loggedDaysSet.add(d);
+      }
+
+      const postDate = checkIn.postedDate || checkIn.date;
+      if (postDate && postDate > latestMessageDate) {
+        latestMessageDate = postDate;
+      }
+
+      const hr = parseTimeToHour(checkIn.time);
+      if (hr !== null) {
+        if (hr >= 5 && hr <= 11) timeOfDayBuckets.morning++;
+        else if (hr >= 12 && hr <= 16) timeOfDayBuckets.afternoon++;
+        else if (hr >= 17 && hr <= 20) timeOfDayBuckets.evening++;
+        else timeOfDayBuckets.night++;
+      }
+
       let eqPagesForCheckIn = 0;
 
       for (const b of checkIn.books) {
@@ -1069,7 +990,6 @@ export function parseChallengeExport(
               pctDelta = Math.max(0, b.progress.end - prev);
               lastPctEndByBook.set(key, Math.max(prev, b.progress.end));
             } else {
-              // First check-in for this book: credit if starting near 0% (<=20%), else treat as baseline
               pctDelta = b.progress.end <= 20 ? b.progress.end : 0;
               lastPctEndByBook.set(key, b.progress.end);
             }
@@ -1106,9 +1026,8 @@ export function parseChallengeExport(
 
         eqPagesForCheckIn += bookEqPages;
 
-        // Per-reader book aggregation
-        if (!r.booksMap.has(key)) {
-          r.booksMap.set(key, {
+        if (!booksMap.has(key)) {
+          booksMap.set(key, {
             key,
             title: b.title,
             author: b.author,
@@ -1125,12 +1044,12 @@ export function parseChallengeExport(
             reflections: [],
           });
         }
-        const rb = r.booksMap.get(key);
+        const rb = booksMap.get(key);
         rb.logsCount++;
         if (b.progress?.type === "pages") rb.printLogsCount++;
         if (b.progress?.type === "percent") rb.percentLogsCount++;
         if (!rb.author && b.author) rb.author = b.author;
-        if (b.title.length > rb.title.length && !rb.title.includes("(")) {
+        if (b.title.length > rb.title.length && !b.title.includes("(")) {
           rb.title = b.title;
         }
         const directPages =
@@ -1154,51 +1073,63 @@ export function parseChallengeExport(
 
       checkIn.equivalentPagesCount = eqPagesForCheckIn;
       checkIn.pagesCount = checkIn.directPagesCount + eqPagesForCheckIn;
-      const dayBucket = dailyMap.get(checkIn.actDate);
-      if (dayBucket) dayBucket.pagesLogged += checkIn.pagesCount;
+
+      const actDate = checkIn.actDate;
+      if (!dailyMap.has(actDate)) {
+        dailyMap.set(actDate, {
+          date: actDate,
+          checkIns: 0,
+          readersSet: new Set(),
+          pagesLogged: 0,
+        });
+      }
+      const dayBucket = dailyMap.get(actDate);
+      dayBucket.checkIns++;
+      dayBucket.readersSet.add(readerId);
+      dayBucket.pagesLogged += checkIn.pagesCount;
     }
 
     // Sort check-ins newest first for display
-    r.checkIns.sort(
+    checkIns.sort(
       (a, b) =>
         b.dayNumber - a.dayNumber ||
         b.date.localeCompare(a.date) ||
         b.seq - a.seq,
     );
 
-    const loggedDays = [...r.loggedDaysSet].sort((a, b) => a - b);
+    const loggedDays = [...loggedDaysSet].sort((a, b) => a - b);
     const { currentStreak, longestStreak } = computeStreaks(loggedDays);
-    const books = [...r.booksMap.values()].sort(
+    const books = [...booksMap.values()].sort(
       (a, b) => b.logsCount - a.logsCount,
     );
-    const directPagesLogged = r.checkIns.reduce(
+    const directPagesLogged = checkIns.reduce(
       (sum, c) => sum + c.directPagesCount,
       0,
     );
-    const equivalentPagesLogged = r.checkIns.reduce(
+    const equivalentPagesLogged = checkIns.reduce(
       (sum, c) => sum + c.equivalentPagesCount,
       0,
     );
     const totalPagesLogged = directPagesLogged + equivalentPagesLogged;
     const booksCompleted = books.filter((b) => b.isFinished).length;
-    const lastActivityDate = r.checkIns.reduce(
-      (max, c) => (c.postedDate > max ? c.postedDate : max),
+    const lastActivityDate = checkIns.reduce(
+      (max, c) => ((c.postedDate || c.date) > max ? c.postedDate || c.date : max),
       "",
     );
 
     readers.push({
-      id: r.id,
-      rawName: r.rawName,
-      name: r.name,
-      isPhone: r.isPhone,
+      id: readerId,
+      rawName: rawSender,
+      name: displayName,
+      isPhone,
       lastActivityDate,
-      isActive: false, // computed below once latestMessageDate is finalized
+      isActive: false,
       daysLoggedCount: loggedDays.length,
       maxDayNumber: loggedDays[loggedDays.length - 1] || 0,
       loggedDays,
       currentStreak,
       longestStreak,
-      totalCheckIns: r.checkIns.length,
+      totalCheckIns: checkIns.length,
       directPagesLogged,
       equivalentPagesLogged,
       totalPagesLogged,
@@ -1206,7 +1137,7 @@ export function parseChallengeExport(
       booksCompleted,
       currentBook: books[0] || null,
       books,
-      checkIns: r.checkIns,
+      checkIns,
     });
 
     for (const b of books) {
@@ -1235,18 +1166,18 @@ export function parseChallengeExport(
       gb.percentLogsCount += b.percentLogsCount || 0;
       gb.totalPagesLogged += b.totalPagesLogged;
       if (b.isFinished) gb.completionsCount++;
-      gb.readersMap.set(r.id, {
-        id: r.id,
-        name: r.name,
+      gb.readersMap.set(readerId, {
+        id: readerId,
+        name: displayName,
         isFinished: b.isFinished,
         logsCount: b.logsCount,
         latestProgress: b.latestProgress,
       });
       for (const refl of b.reflections) {
         const item = {
-          id: `${r.id}-${b.key}-${refl.dayNumber}-${refl.date}`,
-          readerId: r.id,
-          readerName: r.name,
+          id: `${readerId}-${b.key}-${refl.dayNumber}-${refl.date}`,
+          readerId,
+          readerName: displayName,
           bookKey: b.key,
           bookTitle: gb.title,
           author: gb.author,
@@ -1291,7 +1222,6 @@ export function parseChallengeExport(
         a.title.localeCompare(b.title),
     );
 
-  // Genre & Format Insights
   const genreMap = new Map();
   let printBooks = 0;
   let digitalBooks = 0;
@@ -1381,7 +1311,6 @@ export function parseChallengeExport(
       b.date.localeCompare(a.date) || b.dayNumber - a.dayNumber,
   );
 
-  // Deduplicate identical reflections by the same reader on the same book
   const seenReflFeed = new Set();
   const uniqueReflections = [];
   for (const item of reflections) {
@@ -1401,7 +1330,6 @@ export function parseChallengeExport(
       pagesLogged: d.pagesLogged,
     }));
 
-  // Author leaderboard
   const authorMap = new Map();
   for (const b of books) {
     if (!b.author) continue;
@@ -1463,11 +1391,13 @@ export function parseChallengeExport(
 
   return {
     meta: {
-      groupName,
-      exportDate: exportDate || latestMessageDate,
+      groupName: metaInput.groupName || "100 Days of Reading ‘26-‘27 by UTL",
+      exportDate: metaInput.exportDate || latestMessageDate,
       challengeStartDate: CHALLENGE_START_ISO,
       totalDays: CHALLENGE_TOTAL_DAYS,
       currentChallengeDay,
+      earliestActivityDate: metaInput.earliestActivityDate || CHALLENGE_START_ISO,
+      isPartialExport: Boolean(metaInput.isPartialExport),
       latestActivityDate: latestMessageDate,
       activeCutoffDate: activeCutoffIso,
       generatedAt: new Date().toISOString(),
@@ -1494,4 +1424,199 @@ export function parseChallengeExport(
     unparsedMessages,
     missingPageCountBooks: [...missingPageCountBooksMap.values()],
   };
+}
+
+export function parseChallengeExport(
+  rawText,
+  aliases = {},
+  bookPageCounts = {},
+  bookGenres = {},
+) {
+  const headerLines = rawText.split(/\r?\n/).slice(0, 10);
+  let groupName = "100 Days of Reading ‘26-‘27 by UTL";
+  let exportDate = null;
+
+  for (const l of headerLines) {
+    const g = l.match(/^#\s*WhatsApp Chat Export:\s*(.+)$/i);
+    if (g) groupName = g[1].trim();
+    const e = l.match(/^Export date:\s*(.+)$/i);
+    if (e) exportDate = e[1].trim();
+  }
+
+  const messages = tokenizeMessages(rawText);
+  const readerMap = new Map();
+  const seenBlockKeys = new Set();
+  const unparsedMessages = [];
+
+  let latestMessageDate = CHALLENGE_START_ISO;
+  let earliestMessageDate = null;
+
+  for (const msg of messages) {
+    if (msg.dateIso > latestMessageDate) latestMessageDate = msg.dateIso;
+    if (!earliestMessageDate || msg.dateIso < earliestMessageDate) {
+      earliestMessageDate = msg.dateIso;
+    }
+
+    const body = stripQuotedReply(msg.lines);
+    if (!body || isRuleOrTemplateMessage(body)) continue;
+
+    const blocks = splitIntoDayBlocks(body);
+    if (!blocks.length) {
+      if (/(progress|pages)\s*[:\-]/i.test(body) && body.length < 600) {
+        unparsedMessages.push({
+          sender: msg.sender,
+          dateIso: msg.dateIso,
+          time: msg.time,
+          preview: body.slice(0, 220),
+        });
+      }
+      continue;
+    }
+
+    const rawSender = msg.sender;
+    if (!readerMap.has(rawSender)) {
+      readerMap.set(rawSender, {
+        id: rawSender
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, ""),
+        rawName: rawSender,
+        checkIns: [],
+      });
+    }
+    const reader = readerMap.get(rawSender);
+
+    for (const blockText of blocks) {
+      const parsed = parseDayBlock(blockText, msg.dateIso);
+      if (!parsed) continue;
+
+      const { dayInfo, entryDate, books, generalReflection } = parsed;
+      const blockSig = `${rawSender}|${dayInfo.primaryDay}|${entryDate}|${books
+        .map((b) => `${normalizeBookKey(b.title)}:${b.progress?.raw || ""}`)
+        .join(",")}`;
+      if (seenBlockKeys.has(blockSig)) continue;
+      seenBlockKeys.add(blockSig);
+
+      let checkInDirectPages = 0;
+      for (const b of books) {
+        if (b.progress?.type === "pages" && b.progress?.pagesCount) {
+          checkInDirectPages += b.progress.pagesCount;
+        }
+      }
+
+      const actDate = entryDate || msg.dateIso;
+      reader.checkIns.push({
+        id: `${reader.id}-${dayInfo.primaryDay}-${entryDate}-${reader.checkIns.length}`,
+        seq: reader.checkIns.length,
+        dayNumber: dayInfo.primaryDay,
+        allDays: dayInfo.allDays,
+        date: entryDate,
+        postedDate: msg.dateIso,
+        actDate,
+        time: msg.time,
+        books,
+        generalReflection,
+        directPagesCount: checkInDirectPages,
+        equivalentPagesCount: 0,
+        pagesCount: checkInDirectPages,
+      });
+    }
+  }
+
+  const isPartialExport = Boolean(
+    earliestMessageDate && earliestMessageDate > "2026-11-21",
+  );
+
+  return aggregateChallengeSnapshot(
+    [...readerMap.values()],
+    {
+      groupName,
+      exportDate,
+      earliestActivityDate: earliestMessageDate || CHALLENGE_START_ISO,
+      latestActivityDate: latestMessageDate,
+      isPartialExport,
+    },
+    { aliases, bookPageCounts, bookGenres, unparsedMessages },
+  );
+}
+
+export function mergeChallengeData(
+  baseData,
+  incomingData,
+  aliases = {},
+  bookPageCounts = {},
+  bookGenres = {},
+) {
+  if (!baseData?.readers?.length) return incomingData;
+  if (!incomingData?.readers?.length) return baseData;
+
+  const readerMap = new Map();
+
+  const checkInKey = (c) => {
+    const booksSig = (c.books || [])
+      .map((b) => `${normalizeBookKey(b.title)}:${b.progress?.raw || ""}`)
+      .join(",");
+    return `${c.dayNumber}|${c.date}|${booksSig}`;
+  };
+
+  for (const r of baseData.readers) {
+    const key = r.rawName || r.id;
+    const map = new Map();
+    for (const c of r.checkIns || []) {
+      map.set(checkInKey(c), structuredClone ? structuredClone(c) : JSON.parse(JSON.stringify(c)));
+    }
+    readerMap.set(key, {
+      id: r.id,
+      rawName: r.rawName || r.name,
+      checkInsByKey: map,
+    });
+  }
+
+  for (const r of incomingData.readers) {
+    const key = r.rawName || r.id;
+    if (!readerMap.has(key)) {
+      readerMap.set(key, {
+        id: r.id,
+        rawName: r.rawName || r.name,
+        checkInsByKey: new Map(),
+      });
+    }
+    const target = readerMap.get(key);
+    for (const c of r.checkIns || []) {
+      target.checkInsByKey.set(
+        checkInKey(c),
+        structuredClone ? structuredClone(c) : JSON.parse(JSON.stringify(c)),
+      );
+    }
+  }
+
+  const mergedRawReaders = [...readerMap.values()].map((r) => ({
+    id: r.id,
+    rawName: r.rawName,
+    checkIns: [...r.checkInsByKey.values()],
+  }));
+
+  const latestActivityDate =
+    (incomingData.meta?.latestActivityDate || "") >
+    (baseData.meta?.latestActivityDate || "")
+      ? incomingData.meta.latestActivityDate
+      : baseData.meta?.latestActivityDate;
+
+  return aggregateChallengeSnapshot(
+    mergedRawReaders,
+    {
+      groupName: incomingData.meta?.groupName || baseData.meta?.groupName,
+      exportDate: incomingData.meta?.exportDate || baseData.meta?.exportDate,
+      earliestActivityDate:
+        baseData.meta?.earliestActivityDate || CHALLENGE_START_ISO,
+      latestActivityDate,
+      isPartialExport: false,
+    },
+    {
+      aliases,
+      bookPageCounts,
+      bookGenres,
+      unparsedMessages: incomingData.unparsedMessages || [],
+    },
+  );
 }
