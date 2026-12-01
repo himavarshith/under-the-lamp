@@ -24,3 +24,8 @@ npm-debug.log*
 supabase/.branches/
 supabase/.temp/
 .vercel
+
+# WhatsApp bridge auth session & env
+whatsapp-bridge/.auth/
+whatsapp-bridge/.env
+whatsapp-bridge/.lid-map.json
