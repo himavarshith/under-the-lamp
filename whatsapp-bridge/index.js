@@ -75,6 +75,7 @@ const SEED_LID_MAP = {
   "224566727155861@lid": "Girish",
   "101279690965140@lid": "Karthick",
   "240277868560627@lid": "Rhea Miranda",
+  "239942676521047@lid": "+91 98408 29100",
 };
 
 const jidToSenderMap = new Map(Object.entries(SEED_LID_MAP));
