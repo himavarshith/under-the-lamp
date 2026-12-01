@@ -340,7 +340,7 @@ function DailyActivityChart({ dailyActivity }) {
   );
 
   return (
-    <div className="bg-white rounded-3xl p-6 border border-parchment-dark">
+    <div className="bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark">
       <div className="flex items-center justify-between gap-3 flex-wrap mb-5">
         <div>
           <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-carbon">
@@ -1205,22 +1205,37 @@ export default function Challenge() {
       </section>
 
       {/* ── Sub-navigation Tabs ── */}
-      <div className="flex flex-wrap sm:flex-nowrap gap-1.5 bg-white border border-parchment-dark rounded-2xl p-1.5">
-        {subTabs.map(({ id, label, icon: Icon }) => (
-          <button
-            key={id}
-            type="button"
-            onClick={() => setActiveTab(id)}
-            className={`flex-auto sm:flex-1 flex items-center justify-center gap-1.5 sm:gap-2 py-2 sm:py-2.5 px-3 sm:px-4 rounded-xl text-xs sm:text-sm transition whitespace-nowrap ${
-              activeTab === id
-                ? "bg-carbon text-lime font-display font-bold uppercase tracking-wide"
-                : "text-carbon-muted hover:text-carbon hover:bg-parchment/60 font-sans font-medium"
-            }`}
-          >
-            <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
-            {label}
-          </button>
-        ))}
+      <div className="space-y-2">
+        <p className="text-[11px] font-display font-bold uppercase tracking-wider text-carbon-muted px-1 sm:hidden">
+          Explore Sections
+        </p>
+        <div className="grid grid-cols-2 gap-2 sm:flex sm:gap-1.5 sm:bg-white sm:border sm:border-parchment-dark sm:rounded-2xl sm:p-1.5">
+          {subTabs.map(({ id, label, icon: Icon }, idx) => {
+            const isActive = activeTab === id;
+            const isLastOdd = idx === subTabs.length - 1 && subTabs.length % 2 === 1;
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setActiveTab(id)}
+                className={`flex items-center justify-center gap-2 py-3 px-3.5 sm:py-2.5 sm:px-4 rounded-xl text-sm transition whitespace-nowrap sm:flex-1 ${
+                  isLastOdd ? "col-span-2 sm:col-span-1" : ""
+                } ${
+                  isActive
+                    ? "bg-carbon text-lime border border-carbon shadow-sm font-display font-bold uppercase tracking-wide"
+                    : "bg-white sm:bg-parchment/50 text-carbon border border-parchment-dark sm:border-transparent hover:bg-lavender/40 hover:text-brand-blue font-sans font-semibold shadow-xs sm:shadow-none"
+                }`}
+              >
+                <Icon
+                  className={`w-4 h-4 shrink-0 ${
+                    isActive ? "text-lime" : "text-brand-blue"
+                  }`}
+                />
+                <span>{label}</span>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* ── TAB 1: GROUP INSIGHTS ── */}
@@ -1228,9 +1243,9 @@ export default function Challenge() {
         <div className="space-y-6">
           <DailyActivityChart dailyActivity={challengeData.dailyActivity} />
 
-          <div className="grid lg:grid-cols-3 gap-6">
+          <div className="grid lg:grid-cols-3 gap-4 sm:gap-6">
             {/* Popular Books */}
-            <div className="bg-white rounded-3xl p-6 border border-parchment-dark">
+            <div className="min-w-0 bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark">
               <div className="flex items-center justify-between mb-4">
                 <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-carbon">
                   Trending Books
@@ -1273,7 +1288,7 @@ export default function Challenge() {
             </div>
 
             {/* Top Authors */}
-            <div className="bg-white rounded-3xl p-6 border border-parchment-dark">
+            <div className="min-w-0 bg-white rounded-3xl p-4 sm:p-6 border border-parchment-dark">
               <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-carbon mb-4">
                 Most-Read Authors
               </h3>
@@ -1306,7 +1321,7 @@ export default function Challenge() {
             </div>
 
             {/* Reading Rhythm (Time of Day) */}
-            <div className="bg-lavender/40 rounded-3xl p-6 border border-lavender-dark/40 flex flex-col justify-between">
+            <div className="min-w-0 bg-lavender/40 rounded-3xl p-4 sm:p-6 border border-lavender-dark/40 flex flex-col justify-between">
               <div>
                 <h3 className="font-display text-lg font-extrabold uppercase tracking-wide text-brand-blue mb-1">
                   When the Group Logs
