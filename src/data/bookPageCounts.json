@@ -130,5 +130,17 @@
     "author": "Alain de Botton",
     "totalPages": 240,
     "source": "Goodreads"
+  },
+  "never split the difference": {
+    "title": "Never Split the Difference",
+    "author": "Chris Voss",
+    "totalPages": 274,
+    "source": "Goodreads"
+  },
+  "suicidal empathy": {
+    "title": "Suicidal Empathy",
+    "author": "Gad Saad",
+    "totalPages": 256,
+    "source": "Goodreads"
   }
 }
