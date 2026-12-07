@@ -1042,6 +1042,8 @@ function aggregateChallengeSnapshot(
             latestProgress: null,
             isFinished: false,
             lastReadDate: checkIn.date,
+            lastReadDayNumber: checkIn.dayNumber,
+            lastReadSeq: checkIn.seq,
             reflections: [],
           });
         }
@@ -1063,6 +1065,10 @@ function aggregateChallengeSnapshot(
           if (b.progress.isFinished) rb.isFinished = true;
         }
         if (checkIn.date > rb.lastReadDate) rb.lastReadDate = checkIn.date;
+        if (checkIn.dayNumber > rb.lastReadDayNumber) {
+          rb.lastReadDayNumber = checkIn.dayNumber;
+        }
+        if (checkIn.seq > rb.lastReadSeq) rb.lastReadSeq = checkIn.seq;
         if (b.reflection) {
           rb.reflections.push({
             dayNumber: checkIn.dayNumber,
@@ -1101,7 +1107,12 @@ function aggregateChallengeSnapshot(
     const loggedDays = [...loggedDaysSet].sort((a, b) => a - b);
     const { currentStreak, longestStreak } = computeStreaks(loggedDays);
     const books = [...booksMap.values()].sort(
-      (a, b) => b.logsCount - a.logsCount,
+      (a, b) =>
+        b.lastReadDate.localeCompare(a.lastReadDate) ||
+        b.lastReadDayNumber - a.lastReadDayNumber ||
+        (a.isFinished === b.isFinished ? 0 : a.isFinished ? 1 : -1) ||
+        b.lastReadSeq - a.lastReadSeq ||
+        b.logsCount - a.logsCount,
     );
     const directPagesLogged = checkIns.reduce(
       (sum, c) => sum + c.directPagesCount,
