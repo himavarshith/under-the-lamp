@@ -56,11 +56,21 @@ function parseFlexibleDate(raw, fallbackIso) {
     ? Number(fallbackIso.slice(0, 4))
     : 2026;
 
-  // Strip common prefix like "Date:"
+  // Strip common prefix like "Date:" / "Dates:"
   const cleaned = raw
-    .replace(/^date\s*[:\-–]?\s*/i, "")
+    .replace(/^dates?\s*[:\-–]?\s*/i, "")
     .replace(/\s+/g, " ")
     .trim();
+
+  // If it's a date range like "23rd Nov to 5th Dec", prefer the end date
+  const rangeSplit = cleaned.split(/\s+(?:to|and|&|[-–])\s+/i);
+  if (rangeSplit.length > 1) {
+    const lastPart = rangeSplit[rangeSplit.length - 1].trim();
+    if (/[A-Za-z]{3}|[\/.]/.test(lastPart)) {
+      const endIso = parseFlexibleDate(lastPart, null);
+      if (endIso) return endIso;
+    }
+  }
 
   // DD/MM/YYYY or DD/MM/YY or DD.MM.YYYY or DD-MM-YYYY (with optional spaces around /)
   const dmy = cleaned.match(
@@ -576,7 +586,8 @@ function parseDayBlock(blockText, fallbackDateIso) {
 
   const commitBook = () => {
     if (currentBook && currentBook.title) {
-      books.push(currentBook);
+      const { _rawMulti, ...cleanBook } = currentBook;
+      books.push(cleanBook);
     }
     currentBook = null;
     expectingBookTitle = false;
@@ -633,11 +644,12 @@ function parseDayBlock(blockText, fallbackDateIso) {
 
     // 2b. Book / Article / Newsletter line with inline title
     const bookMatch = stripped.match(
-      /^(?:books?(?:\s*\d+)?|article|newsletter|reading|manga|audiobook)\s*[:\-–]\s*(.+)$/i,
+      /^(books?(?:\s*\d+)?|article|newsletter|reading|manga|audiobook)\s*[:\-–]\s*(.+)$/i,
     );
     if (bookMatch) {
       commitBook();
-      const parsed = splitTitleAndAuthor(bookMatch[1]);
+      const isPluralBooks = /^books\b/i.test(bookMatch[1]);
+      const parsed = splitTitleAndAuthor(bookMatch[2]);
       currentBook = {
         title: parsed.title,
         author: parsed.author,
@@ -645,6 +657,8 @@ function parseDayBlock(blockText, fallbackDateIso) {
           ? parseProgressText(parsed.inlineProgress)
           : null,
         reflection: null,
+        _rawMulti:
+          isPluralBooks && bookMatch[2].includes(",") ? bookMatch[2] : null,
       };
       expectingBookTitle = false;
       capturingReflectionTarget = null;
@@ -690,6 +704,30 @@ function parseDayBlock(blockText, fallbackDateIso) {
     );
     if (progMatch) {
       ensureBook();
+      if (currentBook._rawMulti && progMatch[1].includes(",")) {
+        const bookParts = currentBook._rawMulti
+          .split(/\s*,\s*/)
+          .map((s) => s.trim())
+          .filter(Boolean);
+        const progParts = progMatch[1]
+          .split(/\s*,\s*/)
+          .map((s) => s.trim())
+          .filter(Boolean);
+        if (bookParts.length > 1 && bookParts.length === progParts.length) {
+          for (let bi = 0; bi < bookParts.length; bi++) {
+            const pBook = splitTitleAndAuthor(bookParts[bi]);
+            books.push({
+              title: pBook.title,
+              author: pBook.author,
+              progress: parseProgressText(progParts[bi]),
+              reflection: null,
+            });
+          }
+          currentBook = null;
+          capturingReflectionTarget = null;
+          continue;
+        }
+      }
       currentBook.progress = parseProgressText(progMatch[1]);
       capturingReflectionTarget = null;
       continue;

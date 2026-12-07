@@ -9,7 +9,7 @@
     "isPartialExport": false,
     "latestActivityDate": "2026-12-07",
     "activeCutoffDate": "2026-12-04",
-    "generatedAt": "2026-12-07T08:32:59.950Z",
+    "generatedAt": "2026-12-07T08:39:21.851Z",
     "bookPageCounts": {
       "cunning folk": {
         "title": "Cunning Folk",
@@ -184,19 +184,19 @@
   "stats": {
     "activeReaders": 42,
     "totalParticipants": 70,
-    "totalCheckIns": 780,
-    "totalDirectPagesLogged": 21622,
+    "totalCheckIns": 784,
+    "totalDirectPagesLogged": 21854,
     "totalEquivalentPagesLogged": 3952,
-    "totalPagesLogged": 25574,
-    "totalUniqueBooks": 166,
+    "totalPagesLogged": 25806,
+    "totalUniqueBooks": 167,
     "totalCompletions": 60,
-    "multiBookReaders": 44,
+    "multiBookReaders": 45,
     "sharedBooksCount": 17,
     "timeOfDayBuckets": {
       "morning": 161,
-      "afternoon": 99,
+      "afternoon": 101,
       "evening": 91,
-      "night": 429
+      "night": 431
     }
   },
   "dailyActivity": [
@@ -220,9 +220,9 @@
     },
     {
       "date": "2026-11-23",
-      "checkIns": 56,
-      "uniqueReaders": 52,
-      "pagesLogged": 2235
+      "checkIns": 55,
+      "uniqueReaders": 51,
+      "pagesLogged": 2164
     },
     {
       "date": "2026-11-24",
@@ -292,21 +292,27 @@
     },
     {
       "date": "2026-12-05",
-      "checkIns": 36,
-      "uniqueReaders": 35,
-      "pagesLogged": 1346
+      "checkIns": 38,
+      "uniqueReaders": 37,
+      "pagesLogged": 1617
     },
     {
       "date": "2026-12-06",
-      "checkIns": 31,
-      "uniqueReaders": 31,
-      "pagesLogged": 900
+      "checkIns": 33,
+      "uniqueReaders": 33,
+      "pagesLogged": 932
     },
     {
       "date": "2026-12-07",
       "checkIns": 2,
       "uniqueReaders": 2,
       "pagesLogged": 122
+    },
+    {
+      "date": "2026-12-13",
+      "checkIns": 1,
+      "uniqueReaders": 1,
+      "pagesLogged": 0
     }
   ],
   "topAuthors": [
@@ -344,7 +350,7 @@
       "name": "Pierce Brown",
       "readersCount": 2,
       "booksCount": 3,
-      "checkInsCount": 23
+      "checkInsCount": 24
     },
     {
       "name": "Allen Levi",
@@ -375,16 +381,16 @@
     "genreBreakdown": [
       {
         "genre": "Literary & Contemporary Fiction",
-        "booksCount": 51,
+        "booksCount": 52,
         "readersCount": 42,
-        "checkInsCount": 338,
-        "pagesLogged": 9745
+        "checkInsCount": 340,
+        "pagesLogged": 9977
       },
       {
         "genre": "Sci-Fi & Fantasy",
         "booksCount": 33,
         "readersCount": 23,
-        "checkInsCount": 201,
+        "checkInsCount": 204,
         "pagesLogged": 6431
       },
       {
@@ -424,10 +430,10 @@
       }
     ],
     "formatBreakdown": {
-      "printBooks": 141,
+      "printBooks": 142,
       "digitalBooks": 18,
       "hybridBooks": 7,
-      "printLogs": 781,
+      "printLogs": 783,
       "percentLogs": 93
     },
     "mostLoggedBooks": [
@@ -13065,7 +13071,7 @@
       ],
       "currentStreak": 17,
       "longestStreak": 17,
-      "totalCheckIns": 13,
+      "totalCheckIns": 14,
       "directPagesLogged": 490,
       "equivalentPagesLogged": 0,
       "totalPagesLogged": 490,
@@ -13112,7 +13118,7 @@
           "key": "iron gold",
           "title": "Iron Gold",
           "author": "Pierce Brown",
-          "logsCount": 12,
+          "logsCount": 13,
           "directPagesLogged": 468,
           "equivalentPagesLogged": 0,
           "totalPagesLogged": 468,
@@ -13121,7 +13127,7 @@
           "bookTotalPages": null,
           "latestProgress": "Completed.",
           "isFinished": true,
-          "lastReadDate": "2026-12-01",
+          "lastReadDate": "2026-12-05",
           "lastReadDayNumber": 16,
           "lastReadSeq": 6,
           "reflections": [
@@ -13165,6 +13171,40 @@
           "directPagesCount": 22,
           "equivalentPagesCount": 0,
           "pagesCount": 22
+        },
+        {
+          "id": "91-99164-93656-16-2026-12-05-1",
+          "seq": 1,
+          "dayNumber": 16,
+          "allDays": [
+            14,
+            15,
+            16
+          ],
+          "date": "2026-12-05",
+          "postedDate": "2026-12-05",
+          "actDate": "2026-12-05",
+          "time": "2:40 PM",
+          "books": [
+            {
+              "title": "Iron Gold",
+              "author": "Pierce Brown",
+              "progress": {
+                "raw": "Completed.",
+                "type": "finished",
+                "start": null,
+                "end": null,
+                "delta": 0,
+                "pagesCount": 0,
+                "isFinished": true
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 0,
+          "pagesCount": 0
         },
         {
           "id": "91-99164-93656-16-2012-05-03-1",
@@ -13586,7 +13626,7 @@
       ],
       "currentStreak": 17,
       "longestStreak": 17,
-      "totalCheckIns": 13,
+      "totalCheckIns": 15,
       "directPagesLogged": 452,
       "equivalentPagesLogged": 0,
       "totalPagesLogged": 452,
@@ -13596,7 +13636,7 @@
         "key": "roadside picnic",
         "title": "roadside picnic",
         "author": "Arkady strugatsky",
-        "logsCount": 2,
+        "logsCount": 4,
         "directPagesLogged": 0,
         "equivalentPagesLogged": 0,
         "totalPagesLogged": 0,
@@ -13605,7 +13645,7 @@
         "bookTotalPages": null,
         "latestProgress": null,
         "isFinished": false,
-        "lastReadDate": "2026-12-04",
+        "lastReadDate": "2026-12-13",
         "lastReadDayNumber": 17,
         "lastReadSeq": 1,
         "reflections": []
@@ -13615,7 +13655,7 @@
           "key": "roadside picnic",
           "title": "roadside picnic",
           "author": "Arkady strugatsky",
-          "logsCount": 2,
+          "logsCount": 4,
           "directPagesLogged": 0,
           "equivalentPagesLogged": 0,
           "totalPagesLogged": 0,
@@ -13624,7 +13664,7 @@
           "bookTotalPages": null,
           "latestProgress": null,
           "isFinished": false,
-          "lastReadDate": "2026-12-04",
+          "lastReadDate": "2026-12-13",
           "lastReadDayNumber": 17,
           "lastReadSeq": 1,
           "reflections": []
@@ -13668,6 +13708,32 @@
       ],
       "checkIns": [
         {
+          "id": "arpit-100-17-2026-12-06-1",
+          "seq": 1,
+          "dayNumber": 17,
+          "allDays": [
+            15,
+            16,
+            17
+          ],
+          "date": "2026-12-06",
+          "postedDate": "2026-12-06",
+          "actDate": "2026-12-06",
+          "time": "12:05 PM",
+          "books": [
+            {
+              "title": "roadside picnic",
+              "author": "Arkady strugatsky",
+              "progress": null,
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 0,
+          "pagesCount": 0
+        },
+        {
           "id": "arpit-100-17-2026-12-04-1",
           "seq": 1,
           "dayNumber": 17,
@@ -13680,6 +13746,32 @@
           "postedDate": "2026-12-06",
           "actDate": "2026-12-04",
           "time": "12:05 PM",
+          "books": [
+            {
+              "title": "roadside picnic",
+              "author": "Arkady strugatsky",
+              "progress": null,
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 0,
+          "pagesCount": 0
+        },
+        {
+          "id": "arpit-100-14-2026-12-13-0",
+          "seq": 0,
+          "dayNumber": 14,
+          "allDays": [
+            12,
+            13,
+            14
+          ],
+          "date": "2026-12-13",
+          "postedDate": "2026-12-03",
+          "actDate": "2026-12-13",
+          "time": "11:29 PM",
           "books": [
             {
               "title": "roadside picnic",
@@ -14735,6 +14827,194 @@
           "pagesCount": 24,
           "postedDate": "2026-11-20",
           "directPagesCount": 24,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        }
+      ]
+    },
+    {
+      "id": "91-90081-79359",
+      "rawName": "+91 90081 79359",
+      "name": "Meghana",
+      "isPhone": false,
+      "lastActivityDate": "2026-12-06",
+      "isActive": true,
+      "daysLoggedCount": 17,
+      "maxDayNumber": 17,
+      "loggedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "currentStreak": 17,
+      "longestStreak": 17,
+      "totalCheckIns": 2,
+      "directPagesLogged": 391,
+      "equivalentPagesLogged": 0,
+      "totalPagesLogged": 391,
+      "booksCount": 2,
+      "booksCompleted": 0,
+      "currentBook": {
+        "key": "wedding people",
+        "title": "The wedding people",
+        "author": "",
+        "logsCount": 2,
+        "directPagesLogged": 191,
+        "equivalentPagesLogged": 0,
+        "totalPagesLogged": 191,
+        "printLogsCount": 2,
+        "percentLogsCount": 0,
+        "bookTotalPages": null,
+        "latestProgress": "130 - 200",
+        "isFinished": false,
+        "lastReadDate": "2026-12-05",
+        "lastReadDayNumber": 17,
+        "lastReadSeq": 0,
+        "reflections": []
+      },
+      "books": [
+        {
+          "key": "wedding people",
+          "title": "The wedding people",
+          "author": "",
+          "logsCount": 2,
+          "directPagesLogged": 191,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 191,
+          "printLogsCount": 2,
+          "percentLogsCount": 0,
+          "bookTotalPages": null,
+          "latestProgress": "130 - 200",
+          "isFinished": false,
+          "lastReadDate": "2026-12-05",
+          "lastReadDayNumber": 17,
+          "lastReadSeq": 0,
+          "reflections": []
+        },
+        {
+          "key": "love story",
+          "title": "The Love Story",
+          "author": "",
+          "logsCount": 1,
+          "directPagesLogged": 200,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 200,
+          "printLogsCount": 1,
+          "percentLogsCount": 0,
+          "bookTotalPages": null,
+          "latestProgress": "1 - 200",
+          "isFinished": false,
+          "lastReadDate": "2026-12-05",
+          "lastReadDayNumber": 17,
+          "lastReadSeq": 0,
+          "reflections": []
+        }
+      ],
+      "checkIns": [
+        {
+          "id": "91-90081-79359-17-2026-12-05-0",
+          "seq": 0,
+          "dayNumber": 17,
+          "allDays": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "date": "2026-12-05",
+          "postedDate": "2026-12-06",
+          "actDate": "2026-12-05",
+          "time": "6:18 PM",
+          "books": [
+            {
+              "title": "Wedding people",
+              "author": "",
+              "progress": {
+                "raw": "130 - 200",
+                "type": "pages",
+                "start": 130,
+                "end": 200,
+                "delta": 71,
+                "pagesCount": 71,
+                "isFinished": false
+              },
+              "reflection": null
+            },
+            {
+              "title": "The Love Story",
+              "author": "",
+              "progress": {
+                "raw": "1 - 200",
+                "type": "pages",
+                "start": 1,
+                "end": 200,
+                "delta": 200,
+                "pagesCount": 200,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 271,
+          "equivalentPagesCount": 0,
+          "pagesCount": 271
+        },
+        {
+          "id": "91-90081-79359-3-2026-11-22-0",
+          "seq": 0,
+          "date": "2026-11-22",
+          "time": "1:27 PM",
+          "books": [
+            {
+              "title": "The wedding people",
+              "author": "",
+              "progress": {
+                "end": 120,
+                "raw": "1 - 120",
+                "type": "pages",
+                "delta": 120,
+                "start": 1,
+                "isFinished": false,
+                "pagesCount": 120
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-22",
+          "allDays": [
+            1,
+            2,
+            3
+          ],
+          "dayNumber": 3,
+          "pagesCount": 120,
+          "postedDate": "2026-11-24",
+          "directPagesCount": 120,
           "generalReflection": null,
           "equivalentPagesCount": 0
         }
@@ -18515,162 +18795,6 @@
           "pagesCount": 22,
           "postedDate": "2026-11-21",
           "directPagesCount": 22,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        }
-      ]
-    },
-    {
-      "id": "91-90081-79359",
-      "rawName": "+91 90081 79359",
-      "name": "Meghana",
-      "isPhone": false,
-      "lastActivityDate": "2026-12-06",
-      "isActive": true,
-      "daysLoggedCount": 17,
-      "maxDayNumber": 17,
-      "loggedDays": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
-      ],
-      "currentStreak": 17,
-      "longestStreak": 17,
-      "totalCheckIns": 2,
-      "directPagesLogged": 191,
-      "equivalentPagesLogged": 0,
-      "totalPagesLogged": 191,
-      "booksCount": 1,
-      "booksCompleted": 0,
-      "currentBook": {
-        "key": "wedding people",
-        "title": "The wedding people",
-        "author": "The Love Story",
-        "logsCount": 2,
-        "directPagesLogged": 191,
-        "equivalentPagesLogged": 0,
-        "totalPagesLogged": 191,
-        "printLogsCount": 2,
-        "percentLogsCount": 0,
-        "bookTotalPages": null,
-        "latestProgress": "130 - 200, 1 - 200",
-        "isFinished": false,
-        "lastReadDate": "2026-11-23",
-        "lastReadDayNumber": 17,
-        "lastReadSeq": 0,
-        "reflections": []
-      },
-      "books": [
-        {
-          "key": "wedding people",
-          "title": "The wedding people",
-          "author": "The Love Story",
-          "logsCount": 2,
-          "directPagesLogged": 191,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 191,
-          "printLogsCount": 2,
-          "percentLogsCount": 0,
-          "bookTotalPages": null,
-          "latestProgress": "130 - 200, 1 - 200",
-          "isFinished": false,
-          "lastReadDate": "2026-11-23",
-          "lastReadDayNumber": 17,
-          "lastReadSeq": 0,
-          "reflections": []
-        }
-      ],
-      "checkIns": [
-        {
-          "id": "91-90081-79359-17-2026-11-23-0",
-          "seq": 0,
-          "dayNumber": 17,
-          "allDays": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17
-          ],
-          "date": "2026-11-23",
-          "postedDate": "2026-12-06",
-          "actDate": "2026-11-23",
-          "time": "6:18 PM",
-          "books": [
-            {
-              "title": "Wedding people",
-              "author": "The Love Story",
-              "progress": {
-                "raw": "130 - 200, 1 - 200",
-                "type": "pages",
-                "start": 130,
-                "end": 200,
-                "delta": 71,
-                "pagesCount": 71,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 71,
-          "equivalentPagesCount": 0,
-          "pagesCount": 71
-        },
-        {
-          "id": "91-90081-79359-3-2026-11-22-0",
-          "seq": 0,
-          "date": "2026-11-22",
-          "time": "1:27 PM",
-          "books": [
-            {
-              "title": "The wedding people",
-              "author": "",
-              "progress": {
-                "end": 120,
-                "raw": "1 - 120",
-                "type": "pages",
-                "delta": 120,
-                "start": 1,
-                "isFinished": false,
-                "pagesCount": 120
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-22",
-          "allDays": [
-            1,
-            2,
-            3
-          ],
-          "dayNumber": 3,
-          "pagesCount": 120,
-          "postedDate": "2026-11-24",
-          "directPagesCount": 120,
           "generalReflection": null,
           "equivalentPagesCount": 0
         }
@@ -28066,26 +28190,26 @@
       ],
       "currentStreak": 11,
       "longestStreak": 11,
-      "totalCheckIns": 16,
-      "directPagesLogged": 458,
+      "totalCheckIns": 17,
+      "directPagesLogged": 490,
       "equivalentPagesLogged": 0,
-      "totalPagesLogged": 458,
+      "totalPagesLogged": 490,
       "booksCount": 3,
       "booksCompleted": 2,
       "currentBook": {
         "key": "pachinko",
         "title": "Pachinko",
         "author": "Min Jin Lee",
-        "logsCount": 6,
-        "directPagesLogged": 204,
+        "logsCount": 7,
+        "directPagesLogged": 236,
         "equivalentPagesLogged": 0,
-        "totalPagesLogged": 204,
-        "printLogsCount": 6,
+        "totalPagesLogged": 236,
+        "printLogsCount": 7,
         "percentLogsCount": 0,
         "bookTotalPages": null,
         "latestProgress": "128-159",
         "isFinished": false,
-        "lastReadDate": "2026-12-05",
+        "lastReadDate": "2026-12-06",
         "lastReadDayNumber": 16,
         "lastReadSeq": 2,
         "reflections": [
@@ -28121,16 +28245,16 @@
           "key": "pachinko",
           "title": "Pachinko",
           "author": "Min Jin Lee",
-          "logsCount": 6,
-          "directPagesLogged": 204,
+          "logsCount": 7,
+          "directPagesLogged": 236,
           "equivalentPagesLogged": 0,
-          "totalPagesLogged": 204,
-          "printLogsCount": 6,
+          "totalPagesLogged": 236,
+          "printLogsCount": 7,
           "percentLogsCount": 0,
           "bookTotalPages": null,
           "latestProgress": "128-159",
           "isFinished": false,
-          "lastReadDate": "2026-12-05",
+          "lastReadDate": "2026-12-06",
           "lastReadDayNumber": 16,
           "lastReadSeq": 2,
           "reflections": [
@@ -28256,6 +28380,39 @@
         }
       ],
       "checkIns": [
+        {
+          "id": "91-98403-78225-16-2026-12-06-2",
+          "seq": 2,
+          "dayNumber": 16,
+          "allDays": [
+            15,
+            16
+          ],
+          "date": "2026-12-06",
+          "postedDate": "2026-12-06",
+          "actDate": "2026-12-06",
+          "time": "11:13 PM",
+          "books": [
+            {
+              "title": "Pachinko",
+              "author": "Min Jin Lee",
+              "progress": {
+                "raw": "128-159",
+                "type": "pages",
+                "start": 128,
+                "end": 159,
+                "delta": 32,
+                "pagesCount": 32,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 32,
+          "equivalentPagesCount": 0,
+          "pagesCount": 32
+        },
         {
           "id": "91-98403-78225-16-2026-12-05-2",
           "seq": 2,
@@ -37201,7 +37358,7 @@
           "name": "Meghana",
           "isFinished": false,
           "logsCount": 2,
-          "latestProgress": "130 - 200, 1 - 200"
+          "latestProgress": "130 - 200"
         }
       ],
       "checkInsCount": 10,
@@ -38024,6 +38181,40 @@
       "reflections": []
     },
     {
+      "key": "iron gold",
+      "title": "Iron Gold",
+      "author": "Pierce Brown",
+      "genre": "Sci-Fi & Fantasy",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "91-99164-93656",
+          "name": "Chirag",
+          "isFinished": true,
+          "logsCount": 13,
+          "latestProgress": "Completed."
+        }
+      ],
+      "checkInsCount": 13,
+      "printLogsCount": 11,
+      "percentLogsCount": 0,
+      "totalPagesLogged": 468,
+      "completionsCount": 1,
+      "reflections": [
+        {
+          "id": "91-99164-93656-iron gold-1-2026-11-20",
+          "readerId": "91-99164-93656",
+          "readerName": "Chirag",
+          "bookKey": "iron gold",
+          "bookTitle": "Iron Gold",
+          "author": "Pierce Brown",
+          "dayNumber": 1,
+          "date": "2026-11-20",
+          "text": "Slow burn at the begining but a good segue to what’s to come."
+        }
+      ]
+    },
+    {
       "key": "sunrise on the reaping",
       "title": "Sunrise on the reaping",
       "author": "Suzanne Collins",
@@ -38066,40 +38257,6 @@
       "totalPagesLogged": 288,
       "completionsCount": 1,
       "reflections": []
-    },
-    {
-      "key": "iron gold",
-      "title": "Iron Gold",
-      "author": "Pierce Brown",
-      "genre": "Sci-Fi & Fantasy",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-99164-93656",
-          "name": "Chirag",
-          "isFinished": true,
-          "logsCount": 12,
-          "latestProgress": "Completed."
-        }
-      ],
-      "checkInsCount": 12,
-      "printLogsCount": 11,
-      "percentLogsCount": 0,
-      "totalPagesLogged": 468,
-      "completionsCount": 1,
-      "reflections": [
-        {
-          "id": "91-99164-93656-iron gold-1-2026-11-20",
-          "readerId": "91-99164-93656",
-          "readerName": "Chirag",
-          "bookKey": "iron gold",
-          "bookTitle": "Iron Gold",
-          "author": "Pierce Brown",
-          "dayNumber": 1,
-          "date": "2026-11-20",
-          "text": "Slow burn at the begining but a good segue to what’s to come."
-        }
-      ]
     },
     {
       "key": "room of ones own",
@@ -39638,6 +39795,84 @@
       ]
     },
     {
+      "key": "pachinko",
+      "title": "Pachinko",
+      "author": "Min Jin Lee",
+      "genre": "Literary & Contemporary Fiction",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "91-98403-78225",
+          "name": "Trishna",
+          "isFinished": false,
+          "logsCount": 7,
+          "latestProgress": "128-159"
+        }
+      ],
+      "checkInsCount": 7,
+      "printLogsCount": 7,
+      "percentLogsCount": 0,
+      "totalPagesLogged": 236,
+      "completionsCount": 0,
+      "reflections": [
+        {
+          "id": "91-98403-78225-pachinko-15-2026-12-04",
+          "readerId": "91-98403-78225",
+          "readerName": "Trishna",
+          "bookKey": "pachinko",
+          "bookTitle": "Pachinko",
+          "author": "Min Jin Lee",
+          "dayNumber": 15,
+          "date": "2026-12-04",
+          "text": "Circumstances can change at anytime"
+        },
+        {
+          "id": "91-98403-78225-pachinko-14-2026-12-03",
+          "readerId": "91-98403-78225",
+          "readerName": "Trishna",
+          "bookKey": "pachinko",
+          "bookTitle": "Pachinko",
+          "author": "Min Jin Lee",
+          "dayNumber": 14,
+          "date": "2026-12-03",
+          "text": "Circumstances can change at anytime"
+        },
+        {
+          "id": "91-98403-78225-pachinko-12-2026-12-01",
+          "readerId": "91-98403-78225",
+          "readerName": "Trishna",
+          "bookKey": "pachinko",
+          "bookTitle": "Pachinko",
+          "author": "Min Jin Lee",
+          "dayNumber": 12,
+          "date": "2026-12-01",
+          "text": "Understanding the art of deception is a life skill"
+        },
+        {
+          "id": "91-98403-78225-pachinko-13-2026-12-01",
+          "readerId": "91-98403-78225",
+          "readerName": "Trishna",
+          "bookKey": "pachinko",
+          "bookTitle": "Pachinko",
+          "author": "Min Jin Lee",
+          "dayNumber": 13,
+          "date": "2026-12-01",
+          "text": "existential crisis"
+        },
+        {
+          "id": "91-98403-78225-pachinko-11-2026-11-30",
+          "readerId": "91-98403-78225",
+          "readerName": "Trishna",
+          "bookKey": "pachinko",
+          "bookTitle": "Pachinko",
+          "author": "Min Jin Lee",
+          "dayNumber": 11,
+          "date": "2026-11-30",
+          "text": "The 1930s may have been luxurious for some but the working class truly felt the heat of wars and a broken economy after the Great Depression"
+        }
+      ]
+    },
+    {
       "key": "satantago",
       "title": "Satantago",
       "author": "László Krasznahorkai",
@@ -39858,84 +40093,6 @@
       "totalPagesLogged": 60,
       "completionsCount": 0,
       "reflections": []
-    },
-    {
-      "key": "pachinko",
-      "title": "Pachinko",
-      "author": "Min Jin Lee",
-      "genre": "Literary & Contemporary Fiction",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "91-98403-78225",
-          "name": "Trishna",
-          "isFinished": false,
-          "logsCount": 6,
-          "latestProgress": "128-159"
-        }
-      ],
-      "checkInsCount": 6,
-      "printLogsCount": 6,
-      "percentLogsCount": 0,
-      "totalPagesLogged": 204,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "91-98403-78225-pachinko-15-2026-12-04",
-          "readerId": "91-98403-78225",
-          "readerName": "Trishna",
-          "bookKey": "pachinko",
-          "bookTitle": "Pachinko",
-          "author": "Min Jin Lee",
-          "dayNumber": 15,
-          "date": "2026-12-04",
-          "text": "Circumstances can change at anytime"
-        },
-        {
-          "id": "91-98403-78225-pachinko-14-2026-12-03",
-          "readerId": "91-98403-78225",
-          "readerName": "Trishna",
-          "bookKey": "pachinko",
-          "bookTitle": "Pachinko",
-          "author": "Min Jin Lee",
-          "dayNumber": 14,
-          "date": "2026-12-03",
-          "text": "Circumstances can change at anytime"
-        },
-        {
-          "id": "91-98403-78225-pachinko-12-2026-12-01",
-          "readerId": "91-98403-78225",
-          "readerName": "Trishna",
-          "bookKey": "pachinko",
-          "bookTitle": "Pachinko",
-          "author": "Min Jin Lee",
-          "dayNumber": 12,
-          "date": "2026-12-01",
-          "text": "Understanding the art of deception is a life skill"
-        },
-        {
-          "id": "91-98403-78225-pachinko-13-2026-12-01",
-          "readerId": "91-98403-78225",
-          "readerName": "Trishna",
-          "bookKey": "pachinko",
-          "bookTitle": "Pachinko",
-          "author": "Min Jin Lee",
-          "dayNumber": 13,
-          "date": "2026-12-01",
-          "text": "existential crisis"
-        },
-        {
-          "id": "91-98403-78225-pachinko-11-2026-11-30",
-          "readerId": "91-98403-78225",
-          "readerName": "Trishna",
-          "bookKey": "pachinko",
-          "bookTitle": "Pachinko",
-          "author": "Min Jin Lee",
-          "dayNumber": 11,
-          "date": "2026-11-30",
-          "text": "The 1930s may have been luxurious for some but the working class truly felt the heat of wars and a broken economy after the Great Depression"
-        }
-      ]
     },
     {
       "key": "bookshop woman",
@@ -40448,6 +40605,28 @@
       "printLogsCount": 4,
       "percentLogsCount": 0,
       "totalPagesLogged": 147,
+      "completionsCount": 0,
+      "reflections": []
+    },
+    {
+      "key": "roadside picnic",
+      "title": "roadside picnic",
+      "author": "Arkady strugatsky",
+      "genre": "Sci-Fi & Fantasy",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "arpit-100",
+          "name": "Arpit",
+          "isFinished": false,
+          "logsCount": 4,
+          "latestProgress": null
+        }
+      ],
+      "checkInsCount": 4,
+      "printLogsCount": 0,
+      "percentLogsCount": 0,
+      "totalPagesLogged": 0,
       "completionsCount": 0,
       "reflections": []
     },
@@ -41508,28 +41687,6 @@
       "printLogsCount": 2,
       "percentLogsCount": 0,
       "totalPagesLogged": 14,
-      "completionsCount": 0,
-      "reflections": []
-    },
-    {
-      "key": "roadside picnic",
-      "title": "roadside picnic",
-      "author": "Arkady strugatsky",
-      "genre": "Sci-Fi & Fantasy",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "arpit-100",
-          "name": "Arpit",
-          "isFinished": false,
-          "logsCount": 2,
-          "latestProgress": null
-        }
-      ],
-      "checkInsCount": 2,
-      "printLogsCount": 0,
-      "percentLogsCount": 0,
-      "totalPagesLogged": 0,
       "completionsCount": 0,
       "reflections": []
     },
@@ -42687,6 +42844,28 @@
       "printLogsCount": 1,
       "percentLogsCount": 0,
       "totalPagesLogged": 20,
+      "completionsCount": 0,
+      "reflections": []
+    },
+    {
+      "key": "love story",
+      "title": "The Love Story",
+      "author": "",
+      "genre": "Literary & Contemporary Fiction",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "91-90081-79359",
+          "name": "Meghana",
+          "isFinished": false,
+          "logsCount": 1,
+          "latestProgress": "1 - 200"
+        }
+      ],
+      "checkInsCount": 1,
+      "printLogsCount": 1,
+      "percentLogsCount": 0,
+      "totalPagesLogged": 200,
       "completionsCount": 0,
       "reflections": []
     },
