@@ -142,5 +142,29 @@
     "author": "Gad Saad",
     "totalPages": 256,
     "source": "Goodreads"
+  },
+  "cat o nine tales": {
+    "title": "Cat O' Nine Tales",
+    "author": "Jeffrey Archer",
+    "totalPages": 292,
+    "source": "Goodreads"
+  },
+  "empire of the vampire": {
+    "title": "Empire of the Vampire",
+    "author": "Jay Kristoff",
+    "totalPages": 752,
+    "source": "Goodreads"
+  },
+  "crying in h mart": {
+    "title": "Crying in H Mart",
+    "author": "Michelle Zauner",
+    "totalPages": 256,
+    "source": "Goodreads"
+  },
+  "making money": {
+    "title": "Making Money",
+    "author": "Terry Pratchett",
+    "totalPages": 428,
+    "source": "Goodreads"
   }
 }

@@ -235,21 +235,21 @@ function isRuleOrTemplateMessage(body) {
 // "Day 5", "Day: 8", "Day 3 & 4", "Day 1,2,3", "Day 2-3", "Day1 and Day2", "Day - 10"
 function parseDayHeader(line) {
   const clean = line.replace(/[*_`~]/g, "").trim();
-  // Match leading "Day" followed by numbers separated by &, and, comma, dash
+  // Match leading "Day" / "Days" followed by numbers separated by &, and, comma, dash
   const m = clean.match(
-    /^day\s*[:\-–#]?\s*(\d{1,3})(?:\s*(?:,|&|and|-|–)\s*(?:day\s*[:\-–#]?\s*)?(\d{1,3}))*(?:\s*(?:,|&|and|-|–)\s*(?:day\s*[:\-–#]?\s*)?(\d{1,3}))?/i,
+    /^days?\s*[:\-–#]?\s*(\d{1,3})(?:\s*(?:,|&|and|-|–)\s*(?:days?\s*[:\-–#]?\s*)?(\d{1,3}))*(?:\s*(?:,|&|and|-|–)\s*(?:days?\s*[:\-–#]?\s*)?(\d{1,3}))?/i,
   );
   if (!m) return null;
 
   // Extract all numbers before any parenthetical note
   const headPart = clean.split(/[(\n]/)[0];
   // Check if it's a range like "Day 2-3" vs "Day - 10"
-  const rangeMatch = headPart.match(/^day\s*[:#]?\s*(\d{1,3})\s*[-–]\s*(\d{1,3})\b/i);
+  const rangeMatch = headPart.match(/^days?\s*[:#]?\s*(\d{1,3})\s*[-–]\s*(\d{1,3})\b/i);
   const nums = [];
   if (rangeMatch) {
     const a = Number(rangeMatch[1]);
     const b = Number(rangeMatch[2]);
-    if (b >= a && b - a <= 10) {
+    if (b >= a && b - a <= 30) {
       for (let d = a; d <= b; d++) nums.push(d);
     } else {
       nums.push(a);
@@ -279,7 +279,7 @@ function splitIntoDayBlocks(body) {
   const dayStartIndices = [];
   for (let i = 0; i < lines.length; i++) {
     const t = lines[i].replace(/[*_`]/g, "").trim();
-    if (/^day\s*[:\-–#]?\s*\d{1,3}\b/i.test(t)) {
+    if (/^days?\s*[:\-–#]?\s*\d{1,3}\b/i.test(t)) {
       dayStartIndices.push(i);
     }
   }
@@ -519,6 +519,7 @@ const CANONICAL_BOOK_KEYS = {
   "perfume a story of a murderer": "perfume the story of a murderer",
   "perfume story of a murderer": "perfume the story of a murderer",
   "gentlemen from moscow": "gentleman in moscow",
+  "suicidal empathy dying to be kind": "suicidal empathy",
 };
 
 function normalizeBookKey(title) {
@@ -605,8 +606,8 @@ function parseDayBlock(blockText, fallbackDateIso) {
       continue;
     }
 
-    // 1. Date line (with or without colon, e.g. "Date: 23/11/2026" or "Date 23/11/26")
-    if (/^date(?:\s*[:\-–]|\s+(?=\d|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
+    // 1. Date line (with or without colon, e.g. "Date: 23/11/2026", "Dates: 3/12", or "Date 23/11/26")
+    if (/^dates?(?:\s*[:\-–]|\s+(?=\d|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
       entryDate = parseFlexibleDate(stripped, fallbackDateIso);
       capturingReflectionTarget = null;
       continue;
@@ -623,7 +624,7 @@ function parseDayBlock(blockText, fallbackDateIso) {
     }
 
     // 2. Book / Article / Newsletter label with title on next line, e.g. "Book 1:"
-    if (/^(?:book(?:\s*\d+)?|article|newsletter|reading|manga|audiobook)\s*[:\-–]?\s*$/i.test(stripped)) {
+    if (/^(?:books?(?:\s*\d+)?|article|newsletter|reading|manga|audiobook)\s*[:\-–]?\s*$/i.test(stripped)) {
       commitBook();
       expectingBookTitle = true;
       capturingReflectionTarget = null;
@@ -632,7 +633,7 @@ function parseDayBlock(blockText, fallbackDateIso) {
 
     // 2b. Book / Article / Newsletter line with inline title
     const bookMatch = stripped.match(
-      /^(?:book(?:\s*\d+)?|article|newsletter|reading|manga|audiobook)\s*[:\-–]\s*(.+)$/i,
+      /^(?:books?(?:\s*\d+)?|article|newsletter|reading|manga|audiobook)\s*[:\-–]\s*(.+)$/i,
     );
     if (bookMatch) {
       commitBook();
