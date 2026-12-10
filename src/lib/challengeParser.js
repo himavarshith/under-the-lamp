@@ -1542,6 +1542,19 @@ function applyCheckInCorrections(readerId, checkIn) {
       };
     }
   }
+  // Ratna (+91 99676 97694) finished Anxious People on Day 8 (2026-11-27) at page 390
+  if (
+    readerId === "91-99676-97694" &&
+    checkIn.dayNumber === 8 &&
+    checkIn.date === "2026-11-27"
+  ) {
+    const books = (checkIn.books || []).map((b) =>
+      normalizeBookKey(b.title) === "anxious people" && b.progress
+        ? { ...b, progress: { ...b.progress, isFinished: true } }
+        : b,
+    );
+    return { ...checkIn, books };
+  }
   return checkIn;
 }
 

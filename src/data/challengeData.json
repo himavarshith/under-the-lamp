@@ -9,7 +9,7 @@
     "isPartialExport": false,
     "latestActivityDate": "2026-12-10",
     "activeCutoffDate": "2026-12-07",
-    "generatedAt": "2026-12-10T13:17:29.760Z"
+    "generatedAt": "2026-12-10T13:22:34.284Z"
   },
   "stats": {
     "activeReaders": 43,
@@ -19,7 +19,7 @@
     "totalEquivalentPagesLogged": 5085,
     "totalPagesLogged": 29269,
     "totalUniqueBooks": 183,
-    "totalCompletions": 81,
+    "totalCompletions": 82,
     "multiBookReaders": 48,
     "sharedBooksCount": 19,
     "timeOfDayBuckets": {
@@ -9774,7 +9774,7 @@
       "equivalentPagesLogged": 0,
       "totalPagesLogged": 812,
       "booksCount": 4,
-      "booksCompleted": 1,
+      "booksCompleted": 2,
       "currentBook": {
         "key": "mistakes i made at work",
         "title": "Mistakes I Made at Work",
@@ -9942,7 +9942,7 @@
           "percentLogsCount": 0,
           "bookTotalPages": null,
           "latestProgress": "253 to 390",
-          "isFinished": false,
+          "isFinished": true,
           "lastReadDate": "2026-11-27",
           "lastReadDayNumber": 8,
           "lastReadSeq": 7,
@@ -10539,7 +10539,7 @@
                 "end": 390,
                 "delta": 138,
                 "pagesCount": 138,
-                "isFinished": false
+                "isFinished": true
               },
               "reflection": "Borrowing this from someone else's reflection on Reddit - \"I would read Frederik Backman's grocery list.\" Hard agree, I love how he combines equal parts deep insight and just the right amount of whimsy in his writing. Highly recommend."
             }
@@ -43758,7 +43758,7 @@
         {
           "id": "91-99676-97694",
           "name": "Ratna",
-          "isFinished": false,
+          "isFinished": true,
           "logsCount": 8,
           "latestProgress": "253 to 390"
         }
@@ -43767,7 +43767,7 @@
       "printLogsCount": 8,
       "percentLogsCount": 0,
       "totalPagesLogged": 309,
-      "completionsCount": 0,
+      "completionsCount": 1,
       "reflections": [
         {
           "id": "91-99676-97694-anxious people-8-2026-11-27",
@@ -48243,17 +48243,6 @@
       "text": "I would actually recommend this book, but maybe I should have taken some more time reading it"
     },
     {
-      "id": "girish-bandit queens-20-2026-12-09",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "bandit queens",
-      "bookTitle": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "dayNumber": 20,
-      "date": "2026-12-09",
-      "text": "Although the language is not convincing for the characters I’m liking the story - the way it is progressing."
-    },
-    {
       "id": "pratyush-neogi-there are no giant crabs in this novel a novel of giant crabs-20-2026-12-09",
       "readerId": "pratyush-neogi",
       "readerName": "Pratyush",
@@ -48263,6 +48252,17 @@
       "dayNumber": 20,
       "date": "2026-12-09",
       "text": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
+    },
+    {
+      "id": "girish-bandit queens-20-2026-12-09",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "bandit queens",
+      "bookTitle": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "dayNumber": 20,
+      "date": "2026-12-09",
+      "text": "Although the language is not convincing for the characters I’m liking the story - the way it is progressing."
     },
     {
       "id": "91-99683-05380-room of ones own-18-2026-12-09",
@@ -48606,6 +48606,17 @@
       "text": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
     },
     {
+      "id": "pratyush-neogi-our share of night-15-2026-12-04",
+      "readerId": "pratyush-neogi",
+      "readerName": "Pratyush",
+      "bookKey": "our share of night",
+      "bookTitle": "Our Share of Night",
+      "author": "Marianna Enriquez",
+      "dayNumber": 15,
+      "date": "2026-12-04",
+      "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
+    },
+    {
       "id": "91-99678-35094-belonging a journey of love-15-2026-12-04",
       "readerId": "91-99678-35094",
       "readerName": "Sharayu",
@@ -48626,17 +48637,6 @@
       "dayNumber": 15,
       "date": "2026-12-04",
       "text": "Started this in order to finish before the lit fest and the Meetup."
-    },
-    {
-      "id": "pratyush-neogi-our share of night-15-2026-12-04",
-      "readerId": "pratyush-neogi",
-      "readerName": "Pratyush",
-      "bookKey": "our share of night",
-      "bookTitle": "Our Share of Night",
-      "author": "Marianna Enriquez",
-      "dayNumber": 15,
-      "date": "2026-12-04",
-      "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
     },
     {
       "id": "91-98403-78225-pachinko-15-2026-12-04",
