@@ -9,21 +9,21 @@
     "isPartialExport": false,
     "latestActivityDate": "2026-12-10",
     "activeCutoffDate": "2026-12-07",
-    "generatedAt": "2026-12-10T05:57:55.290Z"
+    "generatedAt": "2026-12-10T06:14:06.654Z"
   },
   "stats": {
     "activeReaders": 43,
     "totalParticipants": 70,
-    "totalCheckIns": 899,
-    "totalDirectPagesLogged": 24102,
+    "totalCheckIns": 900,
+    "totalDirectPagesLogged": 24104,
     "totalEquivalentPagesLogged": 5085,
-    "totalPagesLogged": 29187,
+    "totalPagesLogged": 29189,
     "totalUniqueBooks": 183,
-    "totalCompletions": 67,
+    "totalCompletions": 68,
     "multiBookReaders": 48,
     "sharedBooksCount": 19,
     "timeOfDayBuckets": {
-      "morning": 201,
+      "morning": 202,
       "afternoon": 103,
       "evening": 105,
       "night": 490
@@ -44,9 +44,9 @@
     },
     {
       "date": "2026-11-22",
-      "checkIns": 54,
+      "checkIns": 55,
       "uniqueReaders": 52,
-      "pagesLogged": 1596
+      "pagesLogged": 1598
     },
     {
       "date": "2026-11-23",
@@ -266,8 +266,8 @@
         "genre": "Mystery & Thriller",
         "booksCount": 17,
         "readersCount": 17,
-        "checkInsCount": 130,
-        "pagesLogged": 3616
+        "checkInsCount": 131,
+        "pagesLogged": 3618
       },
       {
         "genre": "Horror & Gothic",
@@ -281,13 +281,13 @@
       "printBooks": 152,
       "digitalBooks": 21,
       "hybridBooks": 10,
-      "printLogs": 887,
+      "printLogs": 888,
       "percentLogs": 111
     },
     "mostLoggedBooks": [
       {
         "key": "belonging a journey of love",
-        "title": "Belonging, a journey of love",
+        "title": "Belonging: A Journey of Love",
         "author": "Sonia Gandhi",
         "genre": "Literary & Contemporary Fiction",
         "checkInsCount": 52,
@@ -349,7 +349,7 @@
       },
       {
         "key": "belonging a journey of love",
-        "title": "Belonging, a journey of love",
+        "title": "Belonging: A Journey of Love",
         "author": "Sonia Gandhi",
         "completionsCount": 1
       },
@@ -5378,12 +5378,12 @@
       ],
       "currentStreak": 20,
       "longestStreak": 20,
-      "totalCheckIns": 20,
-      "directPagesLogged": 625,
+      "totalCheckIns": 21,
+      "directPagesLogged": 627,
       "equivalentPagesLogged": 912,
-      "totalPagesLogged": 1537,
+      "totalPagesLogged": 1539,
       "booksCount": 6,
-      "booksCompleted": 3,
+      "booksCompleted": 4,
       "currentBook": {
         "key": "empire of the vampire",
         "title": "Empire of the vampire",
@@ -5509,18 +5509,18 @@
           "key": "and then there were none",
           "title": "And Then There Were None",
           "author": "Agatha Christie",
-          "logsCount": 2,
-          "directPagesLogged": 110,
+          "logsCount": 3,
+          "directPagesLogged": 112,
           "equivalentPagesLogged": 0,
-          "totalPagesLogged": 110,
-          "printLogsCount": 2,
+          "totalPagesLogged": 112,
+          "printLogsCount": 3,
           "percentLogsCount": 0,
           "bookTotalPages": null,
-          "latestProgress": "161 - 240",
-          "isFinished": false,
-          "lastReadDate": "2026-11-21",
-          "lastReadDayNumber": 2,
-          "lastReadSeq": 1,
+          "latestProgress": "241 - 242 (Completed)",
+          "isFinished": true,
+          "lastReadDate": "2026-11-22",
+          "lastReadDayNumber": 3,
+          "lastReadSeq": 2,
           "reflections": [
             {
               "dayNumber": 2,
@@ -6232,6 +6232,38 @@
           "directPagesCount": 0,
           "generalReflection": null,
           "equivalentPagesCount": 26
+        },
+        {
+          "id": "deepti-kumar-3-2026-11-22-attwn",
+          "seq": 2,
+          "dayNumber": 3,
+          "allDays": [
+            3
+          ],
+          "date": "2026-11-22",
+          "postedDate": "2026-11-22",
+          "actDate": "2026-11-22",
+          "time": "9:40 AM",
+          "books": [
+            {
+              "title": "And Then There Were None",
+              "author": "Agatha Christie",
+              "progress": {
+                "type": "pages",
+                "start": 241,
+                "end": 242,
+                "delta": 2,
+                "pagesCount": 2,
+                "raw": "241 - 242 (Completed)",
+                "isFinished": true
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 2,
+          "equivalentPagesCount": 0,
+          "pagesCount": 2
         },
         {
           "id": "deepti-kumar-2-2026-11-21-1",
@@ -41496,11 +41528,18 @@
     },
     {
       "key": "belonging a journey of love",
-      "title": "Belonging, a journey of love",
+      "title": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "genre": "Literary & Contemporary Fiction",
       "readersCount": 4,
       "readers": [
+        {
+          "id": "91-99678-35094",
+          "name": "Sharayu",
+          "isFinished": false,
+          "logsCount": 16,
+          "latestProgress": "346- 380"
+        },
         {
           "id": "girish",
           "name": "Girish",
@@ -41514,13 +41553,6 @@
           "isFinished": true,
           "logsCount": 9,
           "latestProgress": "16 pages (Finished)"
-        },
-        {
-          "id": "91-99678-35094",
-          "name": "Sharayu",
-          "isFinished": false,
-          "logsCount": 16,
-          "latestProgress": "346- 380"
         },
         {
           "id": "venkat-utl",
@@ -41541,7 +41573,7 @@
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 15,
           "date": "2026-12-04",
@@ -41552,7 +41584,7 @@
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 12,
           "date": "2026-12-01",
@@ -41563,18 +41595,29 @@
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 11,
           "date": "2026-11-30",
           "text": "Sonia, the homemaker putting forth her observations about elections, operation bluestar, sanjay's death and Mrs. Gandhi's assassination. Chills while reading those moments being recreated in her book."
         },
         {
+          "id": "91-99678-35094-belonging a journey of love-10-2026-11-29",
+          "readerId": "91-99678-35094",
+          "readerName": "Sharayu",
+          "bookKey": "belonging a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
+          "author": "Sonia Gandhi",
+          "dayNumber": 10,
+          "date": "2026-11-29",
+          "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
+        },
+        {
           "id": "girish-belonging a journey of love-10-2026-11-29",
           "readerId": "girish",
           "readerName": "Girish",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 10,
           "date": "2026-11-29",
@@ -41585,22 +41628,11 @@
           "readerId": "91-98995-82074",
           "readerName": "Tanya",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 10,
           "date": "2026-11-29",
           "text": "The Gandhis are quite something, hehe."
-        },
-        {
-          "id": "91-99678-35094-belonging a journey of love-10-2026-11-29",
-          "readerId": "91-99678-35094",
-          "readerName": "Sharayu",
-          "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
-          "author": "Sonia Gandhi",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
         }
       ]
     },
@@ -41722,18 +41754,18 @@
       "readersCount": 2,
       "readers": [
         {
-          "id": "91-861-964-6847",
-          "name": "Pratishtha",
-          "isFinished": false,
-          "logsCount": 19,
-          "latestProgress": "185-192"
-        },
-        {
           "id": "91-97108-76954",
           "name": "Nikita",
           "isFinished": false,
           "logsCount": 4,
           "latestProgress": "40% - 64%"
+        },
+        {
+          "id": "91-861-964-6847",
+          "name": "Pratishtha",
+          "isFinished": false,
+          "logsCount": 19,
+          "latestProgress": "185-192"
         }
       ],
       "checkInsCount": 23,
@@ -45776,6 +45808,40 @@
       "reflections": []
     },
     {
+      "key": "and then there were none",
+      "title": "And Then There Were None",
+      "author": "Agatha Christie",
+      "genre": "Mystery & Thriller",
+      "readersCount": 1,
+      "readers": [
+        {
+          "id": "deepti-kumar",
+          "name": "Deepti",
+          "isFinished": true,
+          "logsCount": 3,
+          "latestProgress": "241 - 242 (Completed)"
+        }
+      ],
+      "checkInsCount": 3,
+      "printLogsCount": 3,
+      "percentLogsCount": 0,
+      "totalPagesLogged": 112,
+      "completionsCount": 1,
+      "reflections": [
+        {
+          "id": "deepti-kumar-and then there were none-2-2026-11-21",
+          "readerId": "deepti-kumar",
+          "readerName": "Deepti",
+          "bookKey": "and then there were none",
+          "bookTitle": "And Then There Were None",
+          "author": "Agatha Christie",
+          "dayNumber": 2,
+          "date": "2026-11-21",
+          "text": "I was kinda hoping the same as the characters cause that would've been very cool"
+        }
+      ]
+    },
+    {
       "key": "atlas of the heart",
       "title": "Atlas of the heart",
       "author": "Brené Brown",
@@ -46310,40 +46376,6 @@
       "totalPagesLogged": 0,
       "completionsCount": 0,
       "reflections": []
-    },
-    {
-      "key": "and then there were none",
-      "title": "And Then There Were None",
-      "author": "Agatha Christie",
-      "genre": "Mystery & Thriller",
-      "readersCount": 1,
-      "readers": [
-        {
-          "id": "deepti-kumar",
-          "name": "Deepti",
-          "isFinished": false,
-          "logsCount": 2,
-          "latestProgress": "161 - 240"
-        }
-      ],
-      "checkInsCount": 2,
-      "printLogsCount": 2,
-      "percentLogsCount": 0,
-      "totalPagesLogged": 110,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "deepti-kumar-and then there were none-2-2026-11-21",
-          "readerId": "deepti-kumar",
-          "readerName": "Deepti",
-          "bookKey": "and then there were none",
-          "bookTitle": "And Then There Were None",
-          "author": "Agatha Christie",
-          "dayNumber": 2,
-          "date": "2026-11-21",
-          "text": "I was kinda hoping the same as the characters cause that would've been very cool"
-        }
-      ]
     },
     {
       "key": "before the coffee gets cold",
@@ -48573,6 +48605,17 @@
       "text": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
     },
     {
+      "id": "91-99678-35094-belonging a journey of love-15-2026-12-04",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 15,
+      "date": "2026-12-04",
+      "text": "We now venture into hardcore politics which everybody seemed to wonder took so long in the book to be described as they clearly failed to resonate with the ordinariness present in her life. Only someone who is comfortable in the mundane domesticity could write it all and still make it sound so very normal."
+    },
+    {
       "id": "girish-bandit queens-15-2026-12-04",
       "readerId": "girish",
       "readerName": "Girish",
@@ -48582,17 +48625,6 @@
       "dayNumber": 15,
       "date": "2026-12-04",
       "text": "Started this in order to finish before the lit fest and the Meetup."
-    },
-    {
-      "id": "91-99678-35094-belonging a journey of love-15-2026-12-04",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 15,
-      "date": "2026-12-04",
-      "text": "We now venture into hardcore politics which everybody seemed to wonder took so long in the book to be described as they clearly failed to resonate with the ordinariness present in her life. Only someone who is comfortable in the mundane domesticity could write it all and still make it sound so very normal."
     },
     {
       "id": "91-98403-78225-pachinko-15-2026-12-04",
@@ -48929,7 +48961,7 @@
       "readerId": "91-99678-35094",
       "readerName": "Sharayu",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 12,
       "date": "2026-12-01",
@@ -49035,6 +49067,17 @@
       "text": "Very invested in the fiction book now. Multi character POVs across years is well done."
     },
     {
+      "id": "91-99678-35094-belonging a journey of love-11-2026-11-30",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 11,
+      "date": "2026-11-30",
+      "text": "Sonia, the homemaker putting forth her observations about elections, operation bluestar, sanjay's death and Mrs. Gandhi's assassination. Chills while reading those moments being recreated in her book."
+    },
+    {
       "id": "girish-einstein his life and universe-11-2026-11-30",
       "readerId": "girish",
       "readerName": "Girish",
@@ -49044,17 +49087,6 @@
       "dayNumber": 11,
       "date": "2026-11-30",
       "text": "One of the reasons why research took so much time was that they had to wait years for an eclipse to occur in order to prove the effect of gravity on light."
-    },
-    {
-      "id": "91-99678-35094-belonging a journey of love-11-2026-11-30",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 11,
-      "date": "2026-11-30",
-      "text": "Sonia, the homemaker putting forth her observations about elections, operation bluestar, sanjay's death and Mrs. Gandhi's assassination. Chills while reading those moments being recreated in her book."
     },
     {
       "id": "91-98403-78225-pachinko-11-2026-11-30",
@@ -49123,11 +49155,22 @@
       "text": "All this mentioning of middle eastern cooking in A Woman is no Man made me order shawarma today."
     },
     {
+      "id": "91-99678-35094-belonging a journey of love-10-2026-11-29",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 10,
+      "date": "2026-11-29",
+      "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
+    },
+    {
       "id": "girish-belonging a journey of love-10-2026-11-29",
       "readerId": "girish",
       "readerName": "Girish",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 10,
       "date": "2026-11-29",
@@ -49138,22 +49181,11 @@
       "readerId": "91-98995-82074",
       "readerName": "Tanya",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 10,
       "date": "2026-11-29",
       "text": "The Gandhis are quite something, hehe."
-    },
-    {
-      "id": "91-99678-35094-belonging a journey of love-10-2026-11-29",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 10,
-      "date": "2026-11-29",
-      "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
     },
     {
       "id": "91-98403-78225-nobodys girl-10-2026-11-29",
@@ -49270,7 +49302,7 @@
       "readerId": "girish",
       "readerName": "Girish",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 9,
       "date": "2026-11-28",
@@ -49314,7 +49346,7 @@
       "readerId": "91-98995-82074",
       "readerName": "Tanya",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 8,
       "date": "2026-11-28",
@@ -49398,11 +49430,22 @@
       "text": "What if intelligence leads to more loneliness rather than to fulfillment?"
     },
     {
+      "id": "91-99678-35094-belonging a journey of love-8-2026-11-27",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 8,
+      "date": "2026-11-27",
+      "text": "More insights into the political upheavals through her insider gaze. The writing really brings out her concerns for her family like any other ordinary homemaker would have."
+    },
+    {
       "id": "girish-belonging a journey of love-8-2026-11-27",
       "readerId": "girish",
       "readerName": "Girish",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 8,
       "date": "2026-11-27",
@@ -49429,17 +49472,6 @@
       "dayNumber": 8,
       "date": "2026-11-27",
       "text": "Hope has two faces: Rational and irrational"
-    },
-    {
-      "id": "91-99678-35094-belonging a journey of love-8-2026-11-27",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 8,
-      "date": "2026-11-27",
-      "text": "More insights into the political upheavals through her insider gaze. The writing really brings out her concerns for her family like any other ordinary homemaker would have."
     },
     {
       "id": "91-98403-78225-nobodys girl-8-2026-11-27",
@@ -49552,6 +49584,17 @@
       "text": "i now understand the Vidya’s costume"
     },
     {
+      "id": "91-99678-35094-belonging a journey of love-7-2026-11-26",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 7,
+      "date": "2026-11-26",
+      "text": "A gentle blend of family memories and the politics ensued between the years '70-'76."
+    },
+    {
       "id": "girish-einstein his life and universe-7-2026-11-26",
       "readerId": "girish",
       "readerName": "Girish",
@@ -49567,11 +49610,22 @@
       "readerId": "girish",
       "readerName": "Girish",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 7,
       "date": "2026-11-26",
       "text": "Two distinct cultures could come together only because of education and emotions."
+    },
+    {
+      "id": "91-98995-82074-belonging a journey of love-7-2026-11-26",
+      "readerId": "91-98995-82074",
+      "readerName": "Tanya",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 7,
+      "date": "2026-11-26",
+      "text": "Brain isn't braining the way it should with a good book like this."
     },
     {
       "id": "karthick-apprenticeship or the book of pleasures-7-2026-11-26",
@@ -49594,28 +49648,6 @@
       "dayNumber": 7,
       "date": "2026-11-26",
       "text": "respect offered by society comes with an expiry date"
-    },
-    {
-      "id": "91-98995-82074-belonging a journey of love-7-2026-11-26",
-      "readerId": "91-98995-82074",
-      "readerName": "Tanya",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 7,
-      "date": "2026-11-26",
-      "text": "Brain isn't braining the way it should with a good book like this."
-    },
-    {
-      "id": "91-99678-35094-belonging a journey of love-7-2026-11-26",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 7,
-      "date": "2026-11-26",
-      "text": "A gentle blend of family memories and the politics ensued between the years '70-'76."
     },
     {
       "id": "91-98403-78225-nobodys girl-7-2026-11-26",
@@ -49717,6 +49749,17 @@
       "text": "|| spoilers ||"
     },
     {
+      "id": "91-99678-35094-belonging a journey of love-6-2026-11-25",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 6,
+      "date": "2026-11-25",
+      "text": "End of part two wherein she writes more candidly and fondly about her family remembering the awe that struck her as she visited Swaraj Bhawan and learnt more about the Indian freedom struggle. This was really good writing."
+    },
+    {
       "id": "girish-einstein his life and universe-6-2026-11-25",
       "readerId": "girish",
       "readerName": "Girish",
@@ -49732,11 +49775,22 @@
       "readerId": "girish",
       "readerName": "Girish",
       "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "dayNumber": 6,
       "date": "2026-11-25",
       "text": "Stories and life lessons from childhood continues."
+    },
+    {
+      "id": "91-98995-82074-belonging a journey of love-6-2026-11-25",
+      "readerId": "91-98995-82074",
+      "readerName": "Tanya",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
+      "dayNumber": 6,
+      "date": "2026-11-25",
+      "text": "Need more reflection on why I'm being so slow."
     },
     {
       "id": "karthick-apprenticeship or the book of pleasures-6-2026-11-25",
@@ -49748,28 +49802,6 @@
       "dayNumber": 6,
       "date": "2026-11-25",
       "text": "It was yesterday Loris meandering were starting to make sense. Now again she is becoming a mystery"
-    },
-    {
-      "id": "91-98995-82074-belonging a journey of love-6-2026-11-25",
-      "readerId": "91-98995-82074",
-      "readerName": "Tanya",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 6,
-      "date": "2026-11-25",
-      "text": "Need more reflection on why I'm being so slow."
-    },
-    {
-      "id": "91-99678-35094-belonging a journey of love-6-2026-11-25",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "belonging a journey of love",
-      "bookTitle": "Belonging, a journey of love",
-      "author": "Sonia Gandhi",
-      "dayNumber": 6,
-      "date": "2026-11-25",
-      "text": "End of part two wherein she writes more candidly and fondly about her family remembering the awe that struck her as she visited Swaraj Bhawan and learnt more about the Indian freedom struggle. This was really good writing."
     },
     {
       "id": "91-82971-28899-fifth season-6-2026-11-25",
