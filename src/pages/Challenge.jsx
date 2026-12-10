@@ -218,9 +218,9 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
                   key={book.key}
                   className="flex items-start justify-between gap-3 p-3 rounded-xl bg-parchment/60 border border-parchment-dark/70"
                 >
-                  <div className="min-w-0">
+                  <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <p className="font-serif font-semibold text-carbon text-sm">
+                      <p className="font-serif font-semibold text-carbon text-sm break-words [overflow-wrap:anywhere]">
                         {book.title}
                       </p>
                       {book.isFinished && (
@@ -285,9 +285,9 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
                       </span>
                     )}
                   </div>
-                  <div className="mt-1.5 space-y-1.5">
+                  <div className="mt-1.5 space-y-1.5 min-w-0">
                     {entry.books.map((b, idx) => (
-                      <div key={idx} className="text-sm font-sans">
+                      <div key={idx} className="text-sm font-sans break-words [overflow-wrap:anywhere]">
                         <span className="font-medium text-carbon">
                           {b.title}
                         </span>
@@ -1621,10 +1621,10 @@ export default function Challenge() {
 
       {/* ── TAB 3: READERS ("WHAT YOU'VE READ") ── */}
       {activeTab === "readers" && (
-        <div className="space-y-5">
+        <div className="space-y-4 sm:space-y-5">
           {/* Controls */}
-          <div className="bg-white rounded-2xl p-4 border border-parchment-dark flex flex-col md:flex-row gap-3 md:items-center justify-between">
-            <div className="relative flex-1">
+          <div className="bg-white rounded-2xl p-3.5 sm:p-4 border border-parchment-dark flex flex-col md:flex-row gap-3 md:items-center justify-between">
+            <div className="relative flex-1 min-w-0">
               <Search className="w-4 h-4 text-carbon-muted absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
@@ -1635,31 +1635,33 @@ export default function Challenge() {
               />
             </div>
 
-            <div className="flex items-center gap-2 flex-wrap">
-              {[
-                { id: "all", label: `All (${readers.length})` },
-                { id: "active", label: `Active (${stats.activeReaders || 0})` },
-                { id: "multi", label: "2+ Books" },
-                { id: "finished", label: "Finished a Book" },
-              ].map((f) => (
-                <button
-                  key={f.id}
-                  type="button"
-                  onClick={() => setReaderFilter(f.id)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-sans font-medium transition ${
-                    readerFilter === f.id
-                      ? "bg-brand-blue text-white"
-                      : "bg-parchment text-carbon-muted hover:text-carbon"
-                  }`}
-                >
-                  {f.label}
-                </button>
-              ))}
+            <div className="flex flex-col sm:flex-row sm:items-center gap-2">
+              <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+                {[
+                  { id: "all", label: `All (${readers.length})` },
+                  { id: "active", label: `Active (${stats.activeReaders || 0})` },
+                  { id: "multi", label: "2+ Books" },
+                  { id: "finished", label: "Finished a Book" },
+                ].map((f) => (
+                  <button
+                    key={f.id}
+                    type="button"
+                    onClick={() => setReaderFilter(f.id)}
+                    className={`px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-sans font-medium transition ${
+                      readerFilter === f.id
+                        ? "bg-brand-blue text-white"
+                        : "bg-parchment text-carbon-muted hover:text-carbon"
+                    }`}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
 
               <select
                 value={readerSort}
                 onChange={(e) => setReaderSort(e.target.value)}
-                className="px-3 py-1.5 rounded-xl border border-parchment-dark text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                className="w-full sm:w-auto px-3 py-1.5 rounded-xl border border-parchment-dark text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
               >
                 <option value="days">Sort: Most Days</option>
                 <option value="pages">Sort: Most Pages</option>
@@ -1672,13 +1674,13 @@ export default function Challenge() {
 
           {/* Grid */}
           {filteredReaders.length === 0 ? (
-            <div className="bg-white rounded-3xl p-12 text-center border border-parchment-dark">
+            <div className="bg-white rounded-3xl p-8 sm:p-12 text-center border border-parchment-dark">
               <p className="text-sm font-sans text-carbon-muted">
                 No readers matched your filter.
               </p>
             </div>
           ) : (
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
               {filteredReaders.map((r) => {
                 const loggedSet = new Set(r.loggedDays || []);
                 const recentStart = Math.max(
@@ -1695,11 +1697,11 @@ export default function Challenge() {
                     key={r.id}
                     type="button"
                     onClick={() => setSelectedReader(r.id)}
-                    className="bg-white rounded-2xl p-5 border border-parchment-dark text-left hover:border-brand-blue hover:-translate-y-0.5 transition-all flex flex-col justify-between gap-4 group"
+                    className="w-full min-w-0 bg-white rounded-2xl p-4 sm:p-5 border border-parchment-dark text-left hover:border-brand-blue hover:-translate-y-0.5 transition-all flex flex-col justify-between gap-3.5 sm:gap-4 group"
                   >
-                    <div>
+                    <div className="w-full min-w-0">
                       <div className="flex items-start justify-between gap-2">
-                        <div className="flex items-center gap-2 min-w-0">
+                        <div className="flex items-center gap-2 min-w-0 flex-1">
                           <span
                             title={
                               r.isActive
@@ -1710,7 +1712,7 @@ export default function Challenge() {
                               r.isActive ? "bg-emerald-500" : "bg-parchment-dark"
                             }`}
                           />
-                          <h3 className="font-display text-lg font-extrabold text-carbon group-hover:text-brand-blue transition truncate">
+                          <h3 className="font-display text-base sm:text-lg font-extrabold text-carbon group-hover:text-brand-blue transition truncate">
                             {r.name}
                           </h3>
                         </div>
@@ -1727,7 +1729,7 @@ export default function Challenge() {
                       </p>
 
                       {r.currentBook && (
-                        <div className="mt-3 p-2.5 rounded-xl bg-parchment/70 border border-parchment-dark/60">
+                        <div className="mt-3 p-2.5 rounded-xl bg-parchment/70 border border-parchment-dark/60 min-w-0">
                           <p className="text-[10px] uppercase tracking-wider font-sans text-carbon-muted font-bold">
                             Latest Read
                           </p>
@@ -1739,13 +1741,13 @@ export default function Challenge() {
                     </div>
 
                     {/* Mini recent streak dots */}
-                    <div className="flex items-center justify-between gap-2 pt-2 border-t border-parchment-dark/60">
-                      <div className="flex items-center gap-1">
+                    <div className="w-full flex items-center justify-between gap-2 pt-2 border-t border-parchment-dark/60">
+                      <div className="flex items-center gap-1 flex-wrap min-w-0">
                         {recentRange.map((d) => (
                           <span
                             key={d}
                             title={`Day ${d}`}
-                            className={`w-2.5 h-2.5 rounded-sm ${
+                            className={`w-2.5 h-2.5 rounded-sm shrink-0 ${
                               loggedSet.has(d)
                                 ? "bg-brand-blue"
                                 : "bg-parchment-dark/70"
@@ -1753,7 +1755,7 @@ export default function Challenge() {
                           />
                         ))}
                       </div>
-                      <span className="text-[11px] font-sans font-semibold text-brand-blue flex items-center gap-0.5">
+                      <span className="text-[11px] font-sans font-semibold text-brand-blue flex items-center gap-0.5 shrink-0">
                         View log
                         <ArrowUpRight className="w-3.5 h-3.5" />
                       </span>
