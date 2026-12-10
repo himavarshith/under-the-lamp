@@ -9,7 +9,7 @@
     "isPartialExport": false,
     "latestActivityDate": "2026-12-10",
     "activeCutoffDate": "2026-12-07",
-    "generatedAt": "2026-12-10T07:52:40.385Z"
+    "generatedAt": "2026-12-10T13:17:29.760Z"
   },
   "stats": {
     "activeReaders": 43,
@@ -17041,6 +17041,905 @@
       ]
     },
     {
+      "id": "pratyush-neogi",
+      "rawName": "Pratyush Neogi",
+      "name": "Pratyush",
+      "isPhone": false,
+      "lastActivityDate": "2026-12-09",
+      "isActive": true,
+      "daysLoggedCount": 20,
+      "maxDayNumber": 20,
+      "loggedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "currentStreak": 20,
+      "longestStreak": 20,
+      "totalCheckIns": 20,
+      "directPagesLogged": 65,
+      "equivalentPagesLogged": 380,
+      "totalPagesLogged": 445,
+      "booksCount": 3,
+      "booksCompleted": 1,
+      "currentBook": {
+        "key": "there are no giant crabs in this novel a novel of giant crabs",
+        "title": "There are no Giant Crabs in this Novel-A Novel of Giant Crabs",
+        "author": "Jason Pargin (Book 5 of the John Dies at the End series)",
+        "logsCount": 1,
+        "directPagesLogged": 0,
+        "equivalentPagesLogged": 20,
+        "totalPagesLogged": 20,
+        "printLogsCount": 0,
+        "percentLogsCount": 1,
+        "bookTotalPages": 400,
+        "latestProgress": "0%-5%",
+        "isFinished": false,
+        "lastReadDate": "2026-12-09",
+        "lastReadDayNumber": 20,
+        "lastReadSeq": 2,
+        "reflections": [
+          {
+            "dayNumber": 20,
+            "date": "2026-12-09",
+            "text": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
+          }
+        ]
+      },
+      "books": [
+        {
+          "key": "there are no giant crabs in this novel a novel of giant crabs",
+          "title": "There are no Giant Crabs in this Novel-A Novel of Giant Crabs",
+          "author": "Jason Pargin (Book 5 of the John Dies at the End series)",
+          "logsCount": 1,
+          "directPagesLogged": 0,
+          "equivalentPagesLogged": 20,
+          "totalPagesLogged": 20,
+          "printLogsCount": 0,
+          "percentLogsCount": 1,
+          "bookTotalPages": 400,
+          "latestProgress": "0%-5%",
+          "isFinished": false,
+          "lastReadDate": "2026-12-09",
+          "lastReadDayNumber": 20,
+          "lastReadSeq": 2,
+          "reflections": [
+            {
+              "dayNumber": 20,
+              "date": "2026-12-09",
+              "text": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
+            }
+          ]
+        },
+        {
+          "key": "our share of night",
+          "title": "Our Share of Night",
+          "author": "Marianna Enriquez",
+          "logsCount": 17,
+          "directPagesLogged": 0,
+          "equivalentPagesLogged": 360,
+          "totalPagesLogged": 360,
+          "printLogsCount": 0,
+          "percentLogsCount": 17,
+          "bookTotalPages": 608,
+          "latestProgress": "95%-100%",
+          "isFinished": true,
+          "lastReadDate": "2026-12-09",
+          "lastReadDayNumber": 20,
+          "lastReadSeq": 4,
+          "reflections": [
+            {
+              "dayNumber": 1,
+              "date": "2026-11-20",
+              "text": "Not much to say. The second act of the book is considerably slower than the first and seems to drag at times. Still enjoying it, I'm just waiting for it to pick the pace back up again."
+            },
+            {
+              "dayNumber": 15,
+              "date": "2026-12-04",
+              "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
+            }
+          ]
+        },
+        {
+          "key": "beloved",
+          "title": "Beloved",
+          "author": "Toni Morrison",
+          "logsCount": 5,
+          "directPagesLogged": 65,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 65,
+          "printLogsCount": 5,
+          "percentLogsCount": 0,
+          "bookTotalPages": null,
+          "latestProgress": "p. 150-160",
+          "isFinished": false,
+          "lastReadDate": "2026-12-07",
+          "lastReadDayNumber": 18,
+          "lastReadSeq": 7,
+          "reflections": [
+            {
+              "dayNumber": 1,
+              "date": "2026-11-20",
+              "text": "This book might have one of the most beautifully written prose I have ever read. I am driven to the brink of tears by so many passages. My reading is going slow because I have to read most of the passages multiple times, they are that poignant."
+            }
+          ]
+        }
+      ],
+      "checkIns": [
+        {
+          "id": "pratyush-neogi-20-2026-12-09-2",
+          "seq": 2,
+          "dayNumber": 20,
+          "allDays": [
+            20
+          ],
+          "date": "2026-12-09",
+          "postedDate": "2026-12-09",
+          "actDate": "2026-12-09",
+          "time": "10:07 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "95%-100%",
+                "type": "percent",
+                "start": 95,
+                "end": 100,
+                "delta": 5,
+                "pagesCount": 0,
+                "isFinished": true,
+                "pctDelta": 5,
+                "equivalentPages": 30,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            },
+            {
+              "title": "There are no Giant Crabs in this Novel-A Novel of Giant Crabs",
+              "author": "Jason Pargin (Book 5 of the John Dies at the End series)",
+              "progress": {
+                "raw": "0%-5%",
+                "type": "percent",
+                "start": 0,
+                "end": 5,
+                "delta": 5,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 5,
+                "equivalentPages": 20,
+                "bookTotalPages": 400,
+                "pageSource": "Goodreads"
+              },
+              "reflection": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 50,
+          "pagesCount": 50
+        },
+        {
+          "id": "pratyush-neogi-18-2026-12-08-1",
+          "seq": 1,
+          "dayNumber": 19,
+          "allDays": [
+            19
+          ],
+          "date": "2026-12-08",
+          "postedDate": "2026-12-08",
+          "actDate": "2026-12-08",
+          "time": "9:57 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "91%-95%",
+                "type": "percent",
+                "start": 91,
+                "end": 95,
+                "delta": 4,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 4,
+                "equivalentPages": 24,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 24,
+          "pagesCount": 24
+        },
+        {
+          "id": "pratyush-neogi-17-2026-12-07-0",
+          "seq": 0,
+          "dayNumber": 18,
+          "allDays": [
+            18
+          ],
+          "date": "2026-12-07",
+          "postedDate": "2026-12-07",
+          "actDate": "2026-12-07",
+          "time": "9:16 PM",
+          "books": [
+            {
+              "title": "Beloved",
+              "author": "Toni Morrison",
+              "progress": {
+                "raw": "p. 150-160",
+                "type": "pages",
+                "start": 150,
+                "end": 160,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            },
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "86%-91%",
+                "type": "percent",
+                "start": 86,
+                "end": 91,
+                "delta": 5,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 5,
+                "equivalentPages": 30,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 30,
+          "pagesCount": 41
+        },
+        {
+          "id": "pratyush-neogi-16-2026-12-06-3",
+          "seq": 3,
+          "dayNumber": 17,
+          "allDays": [
+            17
+          ],
+          "date": "2026-12-06",
+          "postedDate": "2026-12-06",
+          "actDate": "2026-12-06",
+          "time": "10:53 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "80%-86%",
+                "type": "percent",
+                "start": 80,
+                "end": 86,
+                "delta": 6,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 6,
+                "equivalentPages": 36,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 36,
+          "pagesCount": 36
+        },
+        {
+          "id": "pratyush-neogi-15-2026-12-05-2",
+          "seq": 2,
+          "dayNumber": 16,
+          "allDays": [
+            16
+          ],
+          "date": "2026-12-05",
+          "postedDate": "2026-12-06",
+          "actDate": "2026-12-05",
+          "time": "1:13 AM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "78%-80%",
+                "type": "percent",
+                "start": 78,
+                "end": 80,
+                "delta": 2,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 2,
+                "equivalentPages": 12,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 12,
+          "pagesCount": 12
+        },
+        {
+          "id": "pratyush-neogi-14-2026-12-04-1",
+          "seq": 1,
+          "dayNumber": 15,
+          "allDays": [
+            15
+          ],
+          "date": "2026-12-04",
+          "postedDate": "2026-12-05",
+          "actDate": "2026-12-04",
+          "time": "1:54 AM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "75%-78%",
+                "type": "percent",
+                "start": 75,
+                "end": 78,
+                "delta": 3,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 3,
+                "equivalentPages": 18,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 18,
+          "pagesCount": 18
+        },
+        {
+          "id": "pratyush-neogi-13-2026-12-03-0",
+          "seq": 0,
+          "dayNumber": 14,
+          "allDays": [
+            14
+          ],
+          "date": "2026-12-03",
+          "postedDate": "2026-12-04",
+          "actDate": "2026-12-03",
+          "time": "12:22 AM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "73%-75%",
+                "type": "percent",
+                "start": 73,
+                "end": 75,
+                "delta": 2,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 2,
+                "equivalentPages": 12,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 12,
+          "pagesCount": 12
+        },
+        {
+          "id": "pratyush-neogi-12-2026-12-02-2",
+          "seq": 2,
+          "dayNumber": 13,
+          "allDays": [
+            13
+          ],
+          "date": "2026-12-02",
+          "postedDate": "2026-12-02",
+          "actDate": "2026-12-02",
+          "time": "8:58 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "70%-73%",
+                "type": "percent",
+                "start": 70,
+                "end": 73,
+                "delta": 3,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 3,
+                "equivalentPages": 18,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 18,
+          "pagesCount": 18
+        },
+        {
+          "id": "pratyush-neogi-12-2026-12-01-1",
+          "seq": 1,
+          "dayNumber": 12,
+          "allDays": [
+            12
+          ],
+          "date": "2026-12-01",
+          "postedDate": "2026-12-02",
+          "actDate": "2026-12-01",
+          "time": "8:41 AM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "68%-70%",
+                "type": "percent",
+                "start": 68,
+                "end": 70,
+                "delta": 2,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 2,
+                "equivalentPages": 12,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 12,
+          "pagesCount": 12
+        },
+        {
+          "id": "pratyush-neogi-11-2026-11-30-0",
+          "seq": 0,
+          "dayNumber": 11,
+          "allDays": [
+            11
+          ],
+          "date": "2026-11-30",
+          "postedDate": "2026-12-01",
+          "actDate": "2026-11-30",
+          "time": "12:10 AM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "64%-68%",
+                "type": "percent",
+                "start": 64,
+                "end": 68,
+                "delta": 4,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 4,
+                "equivalentPages": 24,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 0,
+          "equivalentPagesCount": 24,
+          "pagesCount": 24
+        },
+        {
+          "id": "pratyush-neogi-10-2026-11-29-1",
+          "seq": 1,
+          "date": "2026-11-29",
+          "time": "11:35 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "61%-64%",
+                "type": "percent",
+                "start": 61,
+                "end": 64,
+                "delta": 3,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 3,
+                "equivalentPages": 18,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-29",
+          "allDays": [
+            10
+          ],
+          "dayNumber": 10,
+          "pagesCount": 18,
+          "postedDate": "2026-11-29",
+          "directPagesCount": 0,
+          "generalReflection": null,
+          "equivalentPagesCount": 18
+        },
+        {
+          "id": "pratyush-neogi-9-2026-11-28-0",
+          "seq": 0,
+          "date": "2026-11-28",
+          "time": "12:24 AM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "57%-61%",
+                "type": "percent",
+                "start": 57,
+                "end": 61,
+                "delta": 4,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 4,
+                "equivalentPages": 24,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-28",
+          "allDays": [
+            9
+          ],
+          "dayNumber": 9,
+          "pagesCount": 24,
+          "postedDate": "2026-11-29",
+          "directPagesCount": 0,
+          "generalReflection": null,
+          "equivalentPagesCount": 24
+        },
+        {
+          "id": "pratyush-neogi-8-2026-11-27-7",
+          "seq": 7,
+          "date": "2026-11-27",
+          "time": "12:08 AM",
+          "books": [
+            {
+              "title": "Beloved",
+              "author": "Toni Morrison",
+              "progress": {
+                "raw": "p. 141-150",
+                "type": "pages",
+                "start": 141,
+                "end": 150,
+                "delta": 10,
+                "pagesCount": 10,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-27",
+          "allDays": [
+            8
+          ],
+          "dayNumber": 8,
+          "pagesCount": 10,
+          "postedDate": "2026-11-28",
+          "directPagesCount": 10,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "pratyush-neogi-7-2026-11-26-6",
+          "seq": 6,
+          "date": "2026-11-26",
+          "time": "11:08 PM",
+          "books": [
+            {
+              "title": "Beloved",
+              "author": "Toni Morrison",
+              "progress": {
+                "raw": "p. 135-141",
+                "type": "pages",
+                "start": 135,
+                "end": 141,
+                "delta": 7,
+                "pagesCount": 7,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-26",
+          "allDays": [
+            7
+          ],
+          "dayNumber": 7,
+          "pagesCount": 7,
+          "postedDate": "2026-11-26",
+          "directPagesCount": 7,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "pratyush-neogi-6-2026-11-25-5",
+          "seq": 5,
+          "date": "2026-11-25",
+          "time": "11:47 PM",
+          "books": [
+            {
+              "title": "Beloved",
+              "author": "Toni Morrison",
+              "progress": {
+                "raw": "p. 124-135",
+                "type": "pages",
+                "start": 124,
+                "end": 135,
+                "delta": 12,
+                "pagesCount": 12,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-25",
+          "allDays": [
+            6
+          ],
+          "dayNumber": 6,
+          "pagesCount": 12,
+          "postedDate": "2026-11-25",
+          "directPagesCount": 12,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "pratyush-neogi-5-2026-11-24-4",
+          "seq": 4,
+          "date": "2026-11-24",
+          "time": "10:41 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "55%-57%",
+                "type": "percent",
+                "start": 55,
+                "end": 57,
+                "delta": 2,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 2,
+                "equivalentPages": 12,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-24",
+          "allDays": [
+            5
+          ],
+          "dayNumber": 5,
+          "pagesCount": 12,
+          "postedDate": "2026-11-24",
+          "directPagesCount": 0,
+          "generalReflection": null,
+          "equivalentPagesCount": 12
+        },
+        {
+          "id": "pratyush-neogi-4-2026-11-23-3",
+          "seq": 3,
+          "date": "2026-11-23",
+          "time": "11:54 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "53%-55%",
+                "type": "percent",
+                "start": 53,
+                "end": 55,
+                "delta": 2,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 2,
+                "equivalentPages": 12,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-23",
+          "allDays": [
+            4
+          ],
+          "dayNumber": 4,
+          "pagesCount": 12,
+          "postedDate": "2026-11-23",
+          "directPagesCount": 0,
+          "generalReflection": null,
+          "equivalentPagesCount": 12
+        },
+        {
+          "id": "pratyush-neogi-3-2026-11-22-2",
+          "seq": 2,
+          "date": "2026-11-22",
+          "time": "11:20 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "50%-53%",
+                "type": "percent",
+                "start": 50,
+                "end": 53,
+                "delta": 3,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 3,
+                "equivalentPages": 18,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-22",
+          "allDays": [
+            3
+          ],
+          "dayNumber": 3,
+          "pagesCount": 18,
+          "postedDate": "2026-11-22",
+          "directPagesCount": 0,
+          "generalReflection": null,
+          "equivalentPagesCount": 18
+        },
+        {
+          "id": "pratyush-neogi-2-2026-11-21-1",
+          "seq": 1,
+          "date": "2026-11-21",
+          "time": "10:30 PM",
+          "books": [
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "45%-50%",
+                "type": "percent",
+                "start": 45,
+                "end": 50,
+                "delta": 5,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 5,
+                "equivalentPages": 30,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-21",
+          "allDays": [
+            2
+          ],
+          "dayNumber": 2,
+          "pagesCount": 30,
+          "postedDate": "2026-11-21",
+          "directPagesCount": 0,
+          "generalReflection": null,
+          "equivalentPagesCount": 30
+        },
+        {
+          "id": "pratyush-neogi-1-2026-11-20-0",
+          "seq": 0,
+          "date": "2026-11-20",
+          "time": "6:36 PM",
+          "books": [
+            {
+              "title": "Beloved",
+              "author": "Toni Morrison",
+              "progress": {
+                "raw": "p. 100-124",
+                "type": "pages",
+                "start": 100,
+                "end": 124,
+                "delta": 25,
+                "pagesCount": 25,
+                "isFinished": false
+              },
+              "reflection": "This book might have one of the most beautifully written prose I have ever read. I am driven to the brink of tears by so many passages. My reading is going slow because I have to read most of the passages multiple times, they are that poignant."
+            },
+            {
+              "title": "Our Share of Night",
+              "author": "Marianna Enriquez",
+              "progress": {
+                "raw": "40%-45%",
+                "type": "percent",
+                "start": 40,
+                "end": 45,
+                "delta": 5,
+                "pagesCount": 0,
+                "isFinished": false,
+                "pctDelta": 5,
+                "equivalentPages": 30,
+                "bookTotalPages": 608,
+                "pageSource": "Goodreads"
+              },
+              "reflection": "Not much to say. The second act of the book is considerably slower than the first and seems to drag at times. Still enjoying it, I'm just waiting for it to pick the pace back up again."
+            }
+          ],
+          "actDate": "2026-11-20",
+          "allDays": [
+            1
+          ],
+          "dayNumber": 1,
+          "pagesCount": 55,
+          "postedDate": "2026-11-20",
+          "directPagesCount": 25,
+          "generalReflection": null,
+          "equivalentPagesCount": 30
+        }
+      ]
+    },
+    {
       "id": "91-99678-35094",
       "rawName": "+91 99678 35094",
       "name": "Sharayu",
@@ -24227,904 +25126,6 @@
           "directPagesCount": 15,
           "generalReflection": null,
           "equivalentPagesCount": 0
-        }
-      ]
-    },
-    {
-      "id": "pratyush-neogi",
-      "rawName": "Pratyush Neogi",
-      "name": "Pratyush",
-      "isPhone": false,
-      "lastActivityDate": "2026-12-09",
-      "isActive": true,
-      "daysLoggedCount": 19,
-      "maxDayNumber": 20,
-      "loggedDays": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        20
-      ],
-      "currentStreak": 1,
-      "longestStreak": 18,
-      "totalCheckIns": 20,
-      "directPagesLogged": 65,
-      "equivalentPagesLogged": 380,
-      "totalPagesLogged": 445,
-      "booksCount": 3,
-      "booksCompleted": 1,
-      "currentBook": {
-        "key": "there are no giant crabs in this novel a novel of giant crabs",
-        "title": "There are no Giant Crabs in this Novel-A Novel of Giant Crabs",
-        "author": "Jason Pargin (Book 5 of the John Dies at the End series)",
-        "logsCount": 1,
-        "directPagesLogged": 0,
-        "equivalentPagesLogged": 20,
-        "totalPagesLogged": 20,
-        "printLogsCount": 0,
-        "percentLogsCount": 1,
-        "bookTotalPages": 400,
-        "latestProgress": "0%-5%",
-        "isFinished": false,
-        "lastReadDate": "2026-12-09",
-        "lastReadDayNumber": 20,
-        "lastReadSeq": 2,
-        "reflections": [
-          {
-            "dayNumber": 20,
-            "date": "2026-12-09",
-            "text": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
-          }
-        ]
-      },
-      "books": [
-        {
-          "key": "there are no giant crabs in this novel a novel of giant crabs",
-          "title": "There are no Giant Crabs in this Novel-A Novel of Giant Crabs",
-          "author": "Jason Pargin (Book 5 of the John Dies at the End series)",
-          "logsCount": 1,
-          "directPagesLogged": 0,
-          "equivalentPagesLogged": 20,
-          "totalPagesLogged": 20,
-          "printLogsCount": 0,
-          "percentLogsCount": 1,
-          "bookTotalPages": 400,
-          "latestProgress": "0%-5%",
-          "isFinished": false,
-          "lastReadDate": "2026-12-09",
-          "lastReadDayNumber": 20,
-          "lastReadSeq": 2,
-          "reflections": [
-            {
-              "dayNumber": 20,
-              "date": "2026-12-09",
-              "text": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
-            }
-          ]
-        },
-        {
-          "key": "our share of night",
-          "title": "Our Share of Night",
-          "author": "Marianna Enriquez",
-          "logsCount": 17,
-          "directPagesLogged": 0,
-          "equivalentPagesLogged": 360,
-          "totalPagesLogged": 360,
-          "printLogsCount": 0,
-          "percentLogsCount": 17,
-          "bookTotalPages": 608,
-          "latestProgress": "95%-100%",
-          "isFinished": true,
-          "lastReadDate": "2026-12-09",
-          "lastReadDayNumber": 20,
-          "lastReadSeq": 4,
-          "reflections": [
-            {
-              "dayNumber": 1,
-              "date": "2026-11-20",
-              "text": "Not much to say. The second act of the book is considerably slower than the first and seems to drag at times. Still enjoying it, I'm just waiting for it to pick the pace back up again."
-            },
-            {
-              "dayNumber": 14,
-              "date": "2026-12-04",
-              "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
-            }
-          ]
-        },
-        {
-          "key": "beloved",
-          "title": "Beloved",
-          "author": "Toni Morrison",
-          "logsCount": 5,
-          "directPagesLogged": 65,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 65,
-          "printLogsCount": 5,
-          "percentLogsCount": 0,
-          "bookTotalPages": null,
-          "latestProgress": "p. 150-160",
-          "isFinished": false,
-          "lastReadDate": "2026-12-07",
-          "lastReadDayNumber": 17,
-          "lastReadSeq": 7,
-          "reflections": [
-            {
-              "dayNumber": 1,
-              "date": "2026-11-20",
-              "text": "This book might have one of the most beautifully written prose I have ever read. I am driven to the brink of tears by so many passages. My reading is going slow because I have to read most of the passages multiple times, they are that poignant."
-            }
-          ]
-        }
-      ],
-      "checkIns": [
-        {
-          "id": "pratyush-neogi-20-2026-12-09-2",
-          "seq": 2,
-          "dayNumber": 20,
-          "allDays": [
-            20
-          ],
-          "date": "2026-12-09",
-          "postedDate": "2026-12-09",
-          "actDate": "2026-12-09",
-          "time": "10:07 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "95%-100%",
-                "type": "percent",
-                "start": 95,
-                "end": 100,
-                "delta": 5,
-                "pagesCount": 0,
-                "isFinished": true,
-                "pctDelta": 5,
-                "equivalentPages": 30,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            },
-            {
-              "title": "There are no Giant Crabs in this Novel-A Novel of Giant Crabs",
-              "author": "Jason Pargin (Book 5 of the John Dies at the End series)",
-              "progress": {
-                "raw": "0%-5%",
-                "type": "percent",
-                "start": 0,
-                "end": 5,
-                "delta": 5,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 5,
-                "equivalentPages": 20,
-                "bookTotalPages": 400,
-                "pageSource": "Goodreads"
-              },
-              "reflection": "Yes, that is the title of the book. All the books in the series have similar over the top names. The 'John Dies at the End' series is my favourite comedy horror series of all time. Super excited to dig my teeth into this latest entry!"
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 50,
-          "pagesCount": 50
-        },
-        {
-          "id": "pratyush-neogi-18-2026-12-08-1",
-          "seq": 1,
-          "dayNumber": 18,
-          "allDays": [
-            18
-          ],
-          "date": "2026-12-08",
-          "postedDate": "2026-12-08",
-          "actDate": "2026-12-08",
-          "time": "9:57 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "91%-95%",
-                "type": "percent",
-                "start": 91,
-                "end": 95,
-                "delta": 4,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 4,
-                "equivalentPages": 24,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 24,
-          "pagesCount": 24
-        },
-        {
-          "id": "pratyush-neogi-17-2026-12-07-0",
-          "seq": 0,
-          "dayNumber": 17,
-          "allDays": [
-            17
-          ],
-          "date": "2026-12-07",
-          "postedDate": "2026-12-07",
-          "actDate": "2026-12-07",
-          "time": "9:16 PM",
-          "books": [
-            {
-              "title": "Beloved",
-              "author": "Toni Morrison",
-              "progress": {
-                "raw": "p. 150-160",
-                "type": "pages",
-                "start": 150,
-                "end": 160,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            },
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "86%-91%",
-                "type": "percent",
-                "start": 86,
-                "end": 91,
-                "delta": 5,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 5,
-                "equivalentPages": 30,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 30,
-          "pagesCount": 41
-        },
-        {
-          "id": "pratyush-neogi-16-2026-12-06-3",
-          "seq": 3,
-          "dayNumber": 16,
-          "allDays": [
-            16
-          ],
-          "date": "2026-12-06",
-          "postedDate": "2026-12-06",
-          "actDate": "2026-12-06",
-          "time": "10:53 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "80%-86%",
-                "type": "percent",
-                "start": 80,
-                "end": 86,
-                "delta": 6,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 6,
-                "equivalentPages": 36,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 36,
-          "pagesCount": 36
-        },
-        {
-          "id": "pratyush-neogi-15-2026-12-05-2",
-          "seq": 2,
-          "dayNumber": 15,
-          "allDays": [
-            15
-          ],
-          "date": "2026-12-05",
-          "postedDate": "2026-12-06",
-          "actDate": "2026-12-05",
-          "time": "1:13 AM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "78%-80%",
-                "type": "percent",
-                "start": 78,
-                "end": 80,
-                "delta": 2,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 2,
-                "equivalentPages": 12,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 12,
-          "pagesCount": 12
-        },
-        {
-          "id": "pratyush-neogi-14-2026-12-04-1",
-          "seq": 1,
-          "dayNumber": 14,
-          "allDays": [
-            14
-          ],
-          "date": "2026-12-04",
-          "postedDate": "2026-12-05",
-          "actDate": "2026-12-04",
-          "time": "1:54 AM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "75%-78%",
-                "type": "percent",
-                "start": 75,
-                "end": 78,
-                "delta": 3,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 3,
-                "equivalentPages": 18,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 18,
-          "pagesCount": 18
-        },
-        {
-          "id": "pratyush-neogi-13-2026-12-03-0",
-          "seq": 0,
-          "dayNumber": 13,
-          "allDays": [
-            13
-          ],
-          "date": "2026-12-03",
-          "postedDate": "2026-12-04",
-          "actDate": "2026-12-03",
-          "time": "12:22 AM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "73%-75%",
-                "type": "percent",
-                "start": 73,
-                "end": 75,
-                "delta": 2,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 2,
-                "equivalentPages": 12,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 12,
-          "pagesCount": 12
-        },
-        {
-          "id": "pratyush-neogi-12-2026-12-02-2",
-          "seq": 2,
-          "dayNumber": 12,
-          "allDays": [
-            12
-          ],
-          "date": "2026-12-02",
-          "postedDate": "2026-12-02",
-          "actDate": "2026-12-02",
-          "time": "8:58 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "70%-73%",
-                "type": "percent",
-                "start": 70,
-                "end": 73,
-                "delta": 3,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 3,
-                "equivalentPages": 18,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 18,
-          "pagesCount": 18
-        },
-        {
-          "id": "pratyush-neogi-12-2026-12-01-1",
-          "seq": 1,
-          "dayNumber": 12,
-          "allDays": [
-            12
-          ],
-          "date": "2026-12-01",
-          "postedDate": "2026-12-02",
-          "actDate": "2026-12-01",
-          "time": "8:41 AM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "68%-70%",
-                "type": "percent",
-                "start": 68,
-                "end": 70,
-                "delta": 2,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 2,
-                "equivalentPages": 12,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 12,
-          "pagesCount": 12
-        },
-        {
-          "id": "pratyush-neogi-11-2026-11-30-0",
-          "seq": 0,
-          "dayNumber": 11,
-          "allDays": [
-            11
-          ],
-          "date": "2026-11-30",
-          "postedDate": "2026-12-01",
-          "actDate": "2026-11-30",
-          "time": "12:10 AM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "64%-68%",
-                "type": "percent",
-                "start": 64,
-                "end": 68,
-                "delta": 4,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 4,
-                "equivalentPages": 24,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 0,
-          "equivalentPagesCount": 24,
-          "pagesCount": 24
-        },
-        {
-          "id": "pratyush-neogi-10-2026-11-29-1",
-          "seq": 1,
-          "date": "2026-11-29",
-          "time": "11:35 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "61%-64%",
-                "type": "percent",
-                "start": 61,
-                "end": 64,
-                "delta": 3,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 3,
-                "equivalentPages": 18,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-29",
-          "allDays": [
-            10
-          ],
-          "dayNumber": 10,
-          "pagesCount": 18,
-          "postedDate": "2026-11-29",
-          "directPagesCount": 0,
-          "generalReflection": null,
-          "equivalentPagesCount": 18
-        },
-        {
-          "id": "pratyush-neogi-9-2026-11-28-0",
-          "seq": 0,
-          "date": "2026-11-28",
-          "time": "12:24 AM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "57%-61%",
-                "type": "percent",
-                "start": 57,
-                "end": 61,
-                "delta": 4,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 4,
-                "equivalentPages": 24,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-28",
-          "allDays": [
-            9
-          ],
-          "dayNumber": 9,
-          "pagesCount": 24,
-          "postedDate": "2026-11-29",
-          "directPagesCount": 0,
-          "generalReflection": null,
-          "equivalentPagesCount": 24
-        },
-        {
-          "id": "pratyush-neogi-8-2026-11-27-7",
-          "seq": 7,
-          "date": "2026-11-27",
-          "time": "12:08 AM",
-          "books": [
-            {
-              "title": "Beloved",
-              "author": "Toni Morrison",
-              "progress": {
-                "raw": "p. 141-150",
-                "type": "pages",
-                "start": 141,
-                "end": 150,
-                "delta": 10,
-                "pagesCount": 10,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-27",
-          "allDays": [
-            8
-          ],
-          "dayNumber": 8,
-          "pagesCount": 10,
-          "postedDate": "2026-11-28",
-          "directPagesCount": 10,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "pratyush-neogi-7-2026-11-26-6",
-          "seq": 6,
-          "date": "2026-11-26",
-          "time": "11:08 PM",
-          "books": [
-            {
-              "title": "Beloved",
-              "author": "Toni Morrison",
-              "progress": {
-                "raw": "p. 135-141",
-                "type": "pages",
-                "start": 135,
-                "end": 141,
-                "delta": 7,
-                "pagesCount": 7,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-26",
-          "allDays": [
-            7
-          ],
-          "dayNumber": 7,
-          "pagesCount": 7,
-          "postedDate": "2026-11-26",
-          "directPagesCount": 7,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "pratyush-neogi-6-2026-11-25-5",
-          "seq": 5,
-          "date": "2026-11-25",
-          "time": "11:47 PM",
-          "books": [
-            {
-              "title": "Beloved",
-              "author": "Toni Morrison",
-              "progress": {
-                "raw": "p. 124-135",
-                "type": "pages",
-                "start": 124,
-                "end": 135,
-                "delta": 12,
-                "pagesCount": 12,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-25",
-          "allDays": [
-            6
-          ],
-          "dayNumber": 6,
-          "pagesCount": 12,
-          "postedDate": "2026-11-25",
-          "directPagesCount": 12,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "pratyush-neogi-5-2026-11-24-4",
-          "seq": 4,
-          "date": "2026-11-24",
-          "time": "10:41 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "55%-57%",
-                "type": "percent",
-                "start": 55,
-                "end": 57,
-                "delta": 2,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 2,
-                "equivalentPages": 12,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-24",
-          "allDays": [
-            5
-          ],
-          "dayNumber": 5,
-          "pagesCount": 12,
-          "postedDate": "2026-11-24",
-          "directPagesCount": 0,
-          "generalReflection": null,
-          "equivalentPagesCount": 12
-        },
-        {
-          "id": "pratyush-neogi-4-2026-11-23-3",
-          "seq": 3,
-          "date": "2026-11-23",
-          "time": "11:54 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "53%-55%",
-                "type": "percent",
-                "start": 53,
-                "end": 55,
-                "delta": 2,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 2,
-                "equivalentPages": 12,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-23",
-          "allDays": [
-            4
-          ],
-          "dayNumber": 4,
-          "pagesCount": 12,
-          "postedDate": "2026-11-23",
-          "directPagesCount": 0,
-          "generalReflection": null,
-          "equivalentPagesCount": 12
-        },
-        {
-          "id": "pratyush-neogi-3-2026-11-22-2",
-          "seq": 2,
-          "date": "2026-11-22",
-          "time": "11:20 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "50%-53%",
-                "type": "percent",
-                "start": 50,
-                "end": 53,
-                "delta": 3,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 3,
-                "equivalentPages": 18,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-22",
-          "allDays": [
-            3
-          ],
-          "dayNumber": 3,
-          "pagesCount": 18,
-          "postedDate": "2026-11-22",
-          "directPagesCount": 0,
-          "generalReflection": null,
-          "equivalentPagesCount": 18
-        },
-        {
-          "id": "pratyush-neogi-2-2026-11-21-1",
-          "seq": 1,
-          "date": "2026-11-21",
-          "time": "10:30 PM",
-          "books": [
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "45%-50%",
-                "type": "percent",
-                "start": 45,
-                "end": 50,
-                "delta": 5,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 5,
-                "equivalentPages": 30,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-21",
-          "allDays": [
-            2
-          ],
-          "dayNumber": 2,
-          "pagesCount": 30,
-          "postedDate": "2026-11-21",
-          "directPagesCount": 0,
-          "generalReflection": null,
-          "equivalentPagesCount": 30
-        },
-        {
-          "id": "pratyush-neogi-1-2026-11-20-0",
-          "seq": 0,
-          "date": "2026-11-20",
-          "time": "6:36 PM",
-          "books": [
-            {
-              "title": "Beloved",
-              "author": "Toni Morrison",
-              "progress": {
-                "raw": "p. 100-124",
-                "type": "pages",
-                "start": 100,
-                "end": 124,
-                "delta": 25,
-                "pagesCount": 25,
-                "isFinished": false
-              },
-              "reflection": "This book might have one of the most beautifully written prose I have ever read. I am driven to the brink of tears by so many passages. My reading is going slow because I have to read most of the passages multiple times, they are that poignant."
-            },
-            {
-              "title": "Our Share of Night",
-              "author": "Marianna Enriquez",
-              "progress": {
-                "raw": "40%-45%",
-                "type": "percent",
-                "start": 40,
-                "end": 45,
-                "delta": 5,
-                "pagesCount": 0,
-                "isFinished": false,
-                "pctDelta": 5,
-                "equivalentPages": 30,
-                "bookTotalPages": 608,
-                "pageSource": "Goodreads"
-              },
-              "reflection": "Not much to say. The second act of the book is considerably slower than the first and seems to drag at times. Still enjoying it, I'm just waiting for it to pick the pace back up again."
-            }
-          ],
-          "actDate": "2026-11-20",
-          "allDays": [
-            1
-          ],
-          "dayNumber": 1,
-          "pagesCount": 55,
-          "postedDate": "2026-11-20",
-          "directPagesCount": 25,
-          "generalReflection": null,
-          "equivalentPagesCount": 30
         }
       ]
     },
@@ -42533,13 +42534,13 @@
       "completionsCount": 1,
       "reflections": [
         {
-          "id": "pratyush-neogi-our share of night-14-2026-12-04",
+          "id": "pratyush-neogi-our share of night-15-2026-12-04",
           "readerId": "pratyush-neogi",
           "readerName": "Pratyush",
           "bookKey": "our share of night",
           "bookTitle": "Our Share of Night",
           "author": "Marianna Enriquez",
-          "dayNumber": 14,
+          "dayNumber": 15,
           "date": "2026-12-04",
           "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
         },
@@ -48627,6 +48628,17 @@
       "text": "Started this in order to finish before the lit fest and the Meetup."
     },
     {
+      "id": "pratyush-neogi-our share of night-15-2026-12-04",
+      "readerId": "pratyush-neogi",
+      "readerName": "Pratyush",
+      "bookKey": "our share of night",
+      "bookTitle": "Our Share of Night",
+      "author": "Marianna Enriquez",
+      "dayNumber": 15,
+      "date": "2026-12-04",
+      "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
+    },
+    {
       "id": "91-98403-78225-pachinko-15-2026-12-04",
       "readerId": "91-98403-78225",
       "readerName": "Trishna",
@@ -48636,17 +48648,6 @@
       "dayNumber": 15,
       "date": "2026-12-04",
       "text": "Circumstances can change at anytime"
-    },
-    {
-      "id": "pratyush-neogi-our share of night-14-2026-12-04",
-      "readerId": "pratyush-neogi",
-      "readerName": "Pratyush",
-      "bookKey": "our share of night",
-      "bookTitle": "Our Share of Night",
-      "author": "Marianna Enriquez",
-      "dayNumber": 14,
-      "date": "2026-12-04",
-      "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
     },
     {
       "id": "91-96649-11561-cant hurt me-14-2026-12-03",

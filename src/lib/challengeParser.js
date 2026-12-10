@@ -1499,6 +1499,16 @@ function aggregateChallengeSnapshot(
   };
 }
 
+const PRATYUSH_DAY_SHIFTS = {
+  "2026-12-02": { from: 12, to: 13 },
+  "2026-12-03": { from: 13, to: 14 },
+  "2026-12-04": { from: 14, to: 15 },
+  "2026-12-05": { from: 15, to: 16 },
+  "2026-12-06": { from: 16, to: 17 },
+  "2026-12-07": { from: 17, to: 18 },
+  "2026-12-08": { from: 18, to: 19 },
+};
+
 function applyCheckInCorrections(readerId, checkIn) {
   if (!checkIn) return checkIn;
   // Mohit (+91 63660 97776) duplicated 6/12 on Day 18 and shifted Day 19 to 7/12 (skipping 8/12)
@@ -1518,6 +1528,17 @@ function applyCheckInCorrections(readerId, checkIn) {
         ...checkIn,
         date: "2026-12-08",
         actDate: "2026-12-08",
+      };
+    }
+  }
+  // Pratyush Neogi duplicated Day 12 (on 2026-12-02) and jumped Day 18 -> Day 20
+  if (readerId === "pratyush-neogi") {
+    const shift = PRATYUSH_DAY_SHIFTS[checkIn.date];
+    if (shift && checkIn.dayNumber === shift.from) {
+      return {
+        ...checkIn,
+        dayNumber: shift.to,
+        allDays: [shift.to],
       };
     }
   }
