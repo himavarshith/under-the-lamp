@@ -493,7 +493,7 @@ function splitTitleAndAuthor(rawBook) {
 
   // Split "Title, Author" when comma is followed by 1-4 name-like words (no digits)
   const commaMatch = cleaned.match(
-    /^(.{4,}?),\s+([A-Za-z][A-Za-z.\s]{2,35})$/,
+    /^(.{4,}?),\s+([\p{L}][\p{L}\p{M}.\s]{2,35})$/u,
   );
   if (commaMatch && commaMatch[2].trim().split(/\s+/).length <= 4) {
     return {
@@ -530,6 +530,8 @@ const CANONICAL_BOOK_KEYS = {
   "perfume story of a murderer": "perfume the story of a murderer",
   "gentlemen from moscow": "gentleman in moscow",
   "suicidal empathy dying to be kind": "suicidal empathy",
+  "atlas of heart": "atlas of the heart",
+  "animal farm re read": "animal farm",
 };
 
 function normalizeBookKey(title) {
@@ -537,7 +539,7 @@ function normalizeBookKey(title) {
     .toLowerCase()
     .replace(/[\u2018\u2019']/g, "")
     .replace(/\(.*?\)/g, "")
-    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
     .replace(/^(the|a|an)\s+/i, "")
     .replace(/\s+/g, " ")
     .trim();
@@ -617,8 +619,8 @@ function parseDayBlock(blockText, fallbackDateIso) {
       continue;
     }
 
-    // 1. Date line (with or without colon, e.g. "Date: 23/11/2026", "Dates: 3/12", or "Date 23/11/26")
-    if (/^dates?(?:\s*[:\-–]|\s+(?=\d|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
+    // 1. Date line (with or without colon/space, e.g. "Date: 23/11/2026", "Dates: 3/12", or "Date8/12/26")
+    if (/^dates?(?:\s*[:\-–]|\s*(?=\d)|\s+(?=jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
       entryDate = parseFlexibleDate(stripped, fallbackDateIso);
       capturingReflectionTarget = null;
       continue;

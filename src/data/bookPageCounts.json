@@ -166,5 +166,41 @@
     "author": "Terry Pratchett",
     "totalPages": 428,
     "source": "Goodreads"
+  },
+  "yesteryear": {
+    "title": "Yesteryear",
+    "author": "Caro Claire Burke",
+    "totalPages": 400,
+    "source": "Goodreads"
+  },
+  "racing green": {
+    "title": "Racing Green",
+    "author": "Kit Chapman",
+    "totalPages": 320,
+    "source": "Goodreads"
+  },
+  "atlas of the heart": {
+    "title": "Atlas of the Heart",
+    "author": "Brené Brown",
+    "totalPages": 320,
+    "source": "Goodreads"
+  },
+  "bad words": {
+    "title": "Bad Words",
+    "author": "Ríoghnach Robinson",
+    "totalPages": 400,
+    "source": "Goodreads"
+  },
+  "my year of rest and relaxation": {
+    "title": "My Year of Rest and Relaxation",
+    "author": "Ottessa Moshfegh",
+    "totalPages": 289,
+    "source": "Goodreads"
+  },
+  "there are no giant crabs in this novel a novel of giant crabs": {
+    "title": "There Are No Giant Crabs in This Novel",
+    "author": "Jason Pargin",
+    "totalPages": 400,
+    "source": "Goodreads"
   }
 }
