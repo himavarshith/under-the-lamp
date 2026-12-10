@@ -308,17 +308,38 @@ function splitIntoDayBlocks(body) {
   return blocks;
 }
 
-function parseProgressText(raw) {
+function hasCompletionCue(raw) {
+  if (!raw) return false;
+  const text = raw.trim();
+  if (
+    /\b(?:not|never|yet\s+to|almost|nearly|half)\s+(?:be\s+)?(?:finish(?:ed)?|complet(?:ed|e)|done|over|(?:the\s+)?end)\b/i.test(
+      text,
+    )
+  ) {
+    return false;
+  }
+  return (
+    /\b(?:finish(?:ed)?|complet(?:ed|e)|done|finit[o]?|fin\.?|concluded|wrapped\s+up|last\s+page)\b/i.test(
+      text,
+    ) ||
+    /100\s*%/.test(text) ||
+    /(?:^|[\s(\[,;\-–—])\s*(?:the\s+)?end(?:ed)?\b(?!\s*(?:of\b|at\b|on\b|up\b|ing))/i.test(
+      text,
+    ) ||
+    /\b(?:(?:the\s+)?book\s+(?:is\s+)?over|is\s+over)\b|\(\s*over\s*\)/i.test(
+      text,
+    )
+  );
+}
+
+export function parseProgressText(raw) {
   if (!raw) return null;
   const text = raw.trim();
-  const isFinished =
-    /\b(finish(?:ed)?|complet(?:ed|e)|done|fin\.?|100\s*%|to end)\b/i.test(
-      text,
-    );
+  const isFinished = hasCompletionCue(text);
 
   // Percentage range: "40%-45%", "0% - 7%", "0-10%", "60-82%", "83%-end"
   const pctToEnd = text.match(
-    /(\d+(?:\.\d+)?)\s*%\s*[-–to]+\s*(?:end|finish(?:ed)?|complet(?:ed|e))\b/i,
+    /(\d+(?:\.\d+)?)\s*%\s*(?:[-–]+|to\b)\s*(?:the\s+)?(?:end|finish(?:ed)?|complet(?:ed|e))\b/i,
   );
   if (pctToEnd) {
     const start = Number(pctToEnd[1]);
@@ -334,7 +355,7 @@ function parseProgressText(raw) {
   }
 
   const pctRange = text.match(
-    /(\d+(?:\.\d+)?)\s*%?\s*(?:[-–]+|\bto\b)\s*(\d+(?:\.\d+)?)\s*%/i,
+    /(\d+(?:\.\d+)?)\s*%?\s*(?:[-–]+|to\b)\s*(\d+(?:\.\d+)?)\s*%/i,
   );
   if (pctRange) {
     const start = Number(pctRange[1]);
@@ -365,9 +386,9 @@ function parseProgressText(raw) {
     };
   }
 
-  // Page range: "10-25", "170 - 180", "31 to 52", "Pg 11 - 195", "p. 100-124"
+  // Page range: "10-25", "170 - 180", "31 to 52", "Pg 11 - 195", "p. 100-124", "Page 1to 80"
   const pageRange = text.match(
-    /(?:pages?|pg\.?|p\.?)?\s*(\d{1,4})\s*(?:[-–]+|\bto\b)\s*(?:pages?|pg\.?|p\.?)?\s*(\d{1,4})\b/i,
+    /(?:pages?|pg\.?|p\.?)?\s*(\d{1,4})\s*(?:[-–]+|to\b)\s*(?:pages?|pg\.?|p\.?)?\s*(\d{1,4})\b/i,
   );
   if (pageRange) {
     const start = Number(pageRange[1]);
