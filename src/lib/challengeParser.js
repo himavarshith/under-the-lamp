@@ -1499,6 +1499,31 @@ function aggregateChallengeSnapshot(
   };
 }
 
+function applyCheckInCorrections(readerId, checkIn) {
+  if (!checkIn) return checkIn;
+  // Mohit (+91 63660 97776) duplicated 6/12 on Day 18 and shifted Day 19 to 7/12 (skipping 8/12)
+  if (readerId === "91-63660-97776") {
+    const hasFineBalance = (checkIn.books || []).some(
+      (b) => normalizeBookKey(b.title) === "fine balance",
+    );
+    if (hasFineBalance && checkIn.dayNumber === 18 && checkIn.date === "2026-12-06") {
+      return {
+        ...checkIn,
+        date: "2026-12-07",
+        actDate: "2026-12-07",
+      };
+    }
+    if (hasFineBalance && checkIn.dayNumber === 19 && checkIn.date === "2026-12-07") {
+      return {
+        ...checkIn,
+        date: "2026-12-08",
+        actDate: "2026-12-08",
+      };
+    }
+  }
+  return checkIn;
+}
+
 export function parseChallengeExport(
   rawText,
   aliases = {},
@@ -1578,7 +1603,7 @@ export function parseChallengeExport(
       }
 
       const actDate = entryDate || msg.dateIso;
-      reader.checkIns.push({
+      const corrected = applyCheckInCorrections(reader.id, {
         id: `${reader.id}-${dayInfo.primaryDay}-${entryDate}-${reader.checkIns.length}`,
         seq: reader.checkIns.length,
         dayNumber: dayInfo.primaryDay,
@@ -1593,6 +1618,7 @@ export function parseChallengeExport(
         equivalentPagesCount: 0,
         pagesCount: checkInDirectPages,
       });
+      reader.checkIns.push(corrected);
     }
   }
 
@@ -1636,7 +1662,9 @@ export function mergeChallengeData(
     const key = r.rawName || r.id;
     const map = new Map();
     for (const c of r.checkIns || []) {
-      map.set(checkInKey(c), structuredClone ? structuredClone(c) : JSON.parse(JSON.stringify(c)));
+      const cloned = structuredClone ? structuredClone(c) : JSON.parse(JSON.stringify(c));
+      const fixed = applyCheckInCorrections(r.id, cloned);
+      map.set(checkInKey(fixed), fixed);
     }
     readerMap.set(key, {
       id: r.id,
@@ -1656,10 +1684,9 @@ export function mergeChallengeData(
     }
     const target = readerMap.get(key);
     for (const c of r.checkIns || []) {
-      target.checkInsByKey.set(
-        checkInKey(c),
-        structuredClone ? structuredClone(c) : JSON.parse(JSON.stringify(c)),
-      );
+      const cloned = structuredClone ? structuredClone(c) : JSON.parse(JSON.stringify(c));
+      const fixed = applyCheckInCorrections(r.id, cloned);
+      target.checkInsByKey.set(checkInKey(fixed), fixed);
     }
   }
 

@@ -9,7 +9,7 @@
     "isPartialExport": false,
     "latestActivityDate": "2026-12-10",
     "activeCutoffDate": "2026-12-07",
-    "generatedAt": "2026-12-10T06:21:16.811Z"
+    "generatedAt": "2026-12-10T07:52:40.385Z"
   },
   "stats": {
     "activeReaders": 43,
@@ -128,21 +128,21 @@
     },
     {
       "date": "2026-12-06",
-      "checkIns": 40,
+      "checkIns": 39,
       "uniqueReaders": 39,
-      "pagesLogged": 1092
+      "pagesLogged": 1041
     },
     {
       "date": "2026-12-07",
       "checkIns": 35,
       "uniqueReaders": 35,
-      "pagesLogged": 990
+      "pagesLogged": 994
     },
     {
       "date": "2026-12-08",
-      "checkIns": 32,
-      "uniqueReaders": 32,
-      "pagesLogged": 1301
+      "checkIns": 33,
+      "uniqueReaders": 33,
+      "pagesLogged": 1348
     },
     {
       "date": "2026-12-09",
@@ -6394,7 +6394,7 @@
           },
           {
             "dayNumber": 19,
-            "date": "2026-12-07",
+            "date": "2026-12-08",
             "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
           },
           {
@@ -6429,7 +6429,7 @@
             },
             {
               "dayNumber": 19,
-              "date": "2026-12-07",
+              "date": "2026-12-08",
               "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
             },
             {
@@ -6568,9 +6568,9 @@
           "allDays": [
             19
           ],
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "postedDate": "2026-12-09",
-          "actDate": "2026-12-07",
+          "actDate": "2026-12-08",
           "time": "12:06 AM",
           "books": [
             {
@@ -6600,9 +6600,9 @@
           "allDays": [
             18
           ],
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "postedDate": "2026-12-07",
-          "actDate": "2026-12-06",
+          "actDate": "2026-12-07",
           "time": "11:33 PM",
           "books": [
             {
@@ -45349,14 +45349,14 @@
           "text": "I just realized that I've added 06/12/2026 dates twice. I was one day behind ever since. Oh and the book is nicely improving."
         },
         {
-          "id": "91-63660-97776-fine balance-19-2026-12-07",
+          "id": "91-63660-97776-fine balance-19-2026-12-08",
           "readerId": "91-63660-97776",
           "readerName": "Mohit",
           "bookKey": "fine balance",
           "bookTitle": "A Fine Balance",
           "author": "Rohinton Mistry",
           "dayNumber": 19,
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
         },
         {
@@ -48308,6 +48308,17 @@
       "text": "Unputdownnable for the hopeless romantic in me. Highly likely this will become a movie soon."
     },
     {
+      "id": "91-63660-97776-fine balance-19-2026-12-08",
+      "readerId": "91-63660-97776",
+      "readerName": "Mohit",
+      "bookKey": "fine balance",
+      "bookTitle": "A Fine Balance",
+      "author": "Rohinton Mistry",
+      "dayNumber": 19,
+      "date": "2026-12-08",
+      "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
+    },
+    {
       "id": "vaishnavi-shaping the future of social media-19-2026-12-08",
       "readerId": "vaishnavi",
       "readerName": "Vaishnavi",
@@ -48339,17 +48350,6 @@
       "dayNumber": 19,
       "date": "2026-12-08",
       "text": "Bunch of clues making this story entertaining. Couldn’t read further."
-    },
-    {
-      "id": "91-63660-97776-fine balance-19-2026-12-07",
-      "readerId": "91-63660-97776",
-      "readerName": "Mohit",
-      "bookKey": "fine balance",
-      "bookTitle": "A Fine Balance",
-      "author": "Rohinton Mistry",
-      "dayNumber": 19,
-      "date": "2026-12-07",
-      "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
     },
     {
       "id": "ari-100-dead in the water-18-2026-12-07",
