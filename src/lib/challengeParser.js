@@ -326,6 +326,7 @@ function hasCompletionCue(raw) {
     /(?:^|[\s(\[,;\-–—])\s*(?:the\s+)?end(?:ed)?\b(?!\s*(?:of\b|at\b|on\b|up\b|ing))/i.test(
       text,
     ) ||
+    /\bend\s+of\s+(?:the\s+)?book\b/i.test(text) ||
     /\b(?:(?:the\s+)?book\s+(?:is\s+)?over|is\s+over)\b|\(\s*over\s*\)/i.test(
       text,
     )
@@ -424,8 +425,12 @@ export function parseProgressText(raw) {
     };
   }
 
-  // Explicit single page count: "15 pages", "let's say 7", "pages: 20"
-  const singlePages = text.match(/\b(\d{1,4})\s*(?:pages?|pgs?)\b/i);
+  // Explicit single page count: "15 pages", "let's say 7", "pages: 20", or "55 (Finished)" (not "312-end")
+  const singlePages =
+    text.match(/\b(\d{1,4})\s*(?:pages?|pgs?)\b/i) ||
+    (isFinished
+      ? text.match(/^\s*(\d{1,4})\s*(?:\(|(?:finish|complet|done|finit))/i)
+      : null);
   if (singlePages) {
     const count = Number(singlePages[1]);
     if (count > 0 && count <= 1000) {
@@ -482,8 +487,8 @@ function splitTitleAndAuthor(rawBook) {
     .replace(/^[‘“"']+|[’”"'.\s]+$/g, "")
     .trim();
 
-  // Split "Title by Author" (use last " by " unless author has "by"?)
-  const byMatch = cleaned.match(/^(.+?)\s+\bby\b\s+(.+)$/i);
+  // Split "Title by Author" (split at the last " by " so titles like "Division by Zero by Ted Chiang" work)
+  const byMatch = cleaned.match(/^(.+)\s+\bby\b\s+(.+)$/i);
   if (byMatch) {
     return {
       title: byMatch[1].replace(/^[‘“"']+|[’”"'.\s]+$/g, "").trim(),
@@ -755,11 +760,13 @@ function parseDayBlock(blockText, fallbackDateIso) {
       capturingReflectionTarget = null;
       continue;
     }
-    // "Pages 1-136" or "Pages 31 to 52" without colon
-    const pagesNoColon = stripped.match(/^(pages?\s+\d+.*)$/i);
+    // "Pages 1-136", "Progress 42-148 (end of book)", or "Progress page 1-38" without colon
+    const pagesNoColon = stripped.match(
+      /^(?:progress\s+((?:(?:pages?|pg\.?|p\.?)\s*)?\d+.*)|(pages?\s+\d+.*))$/i,
+    );
     if (pagesNoColon) {
       ensureBook();
-      currentBook.progress = parseProgressText(pagesNoColon[1]);
+      currentBook.progress = parseProgressText(pagesNoColon[1] || pagesNoColon[2]);
       capturingReflectionTarget = null;
       continue;
     }
