@@ -119,7 +119,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
         </div>
 
         {/* Scrollable body */}
-        <div className="overflow-y-auto p-4 sm:p-6 space-y-4 sm:space-y-6">
+        <div className="overflow-y-auto overflow-x-hidden p-4 sm:p-6 space-y-4 sm:space-y-6">
           {/* Quick stats */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {[
@@ -208,7 +208,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
           </div>
 
           {/* What they have read */}
-          <div className="bg-white rounded-2xl p-5 border border-parchment-dark">
+          <div className="bg-white rounded-2xl p-3.5 sm:p-5 border border-parchment-dark min-w-0">
             <h3 className="font-display text-sm font-bold uppercase tracking-wider text-carbon mb-3">
               Books Read ({reader.books.length})
             </h3>
@@ -216,7 +216,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
               {reader.books.map((book) => (
                 <div
                   key={book.key}
-                  className="flex items-start justify-between gap-3 p-3 rounded-xl bg-parchment/60 border border-parchment-dark/70"
+                  className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-3 p-3 rounded-xl bg-parchment/60 border border-parchment-dark/70 min-w-0"
                 >
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-2 flex-wrap">
@@ -236,11 +236,11 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
                       </p>
                     )}
                   </div>
-                  <div className="text-right shrink-0 font-sans">
+                  <div className="text-left sm:text-right sm:shrink-0 sm:max-w-[45%] min-w-0 font-sans">
                     <p className="text-xs font-bold text-brand-blue">
                       {book.logsCount} log{book.logsCount !== 1 ? "s" : ""}
                     </p>
-                    <p className="text-[11px] text-carbon-muted">
+                    <p className="text-[11px] text-carbon-muted break-words [overflow-wrap:anywhere]">
                       {book.totalPagesLogged > 0
                         ? `${book.totalPagesLogged} pgs${
                             book.equivalentPagesLogged > 0 &&
@@ -262,7 +262,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
           </div>
 
           {/* Daily Check-ins Timeline */}
-          <div className="bg-white rounded-2xl p-5 border border-parchment-dark">
+          <div className="bg-white rounded-2xl p-3.5 sm:p-5 border border-parchment-dark min-w-0">
             <h3 className="font-display text-sm font-bold uppercase tracking-wider text-carbon mb-3">
               Daily Log History ({reader.checkIns.length})
             </h3>
@@ -298,7 +298,7 @@ function ReaderModal({ reader, isPinned, onTogglePin, onClose }) {
                           </span>
                         )}
                         {b.progress?.raw && (
-                          <span className="ml-2 text-xs px-2 py-0.5 rounded-full bg-parchment text-carbon-muted">
+                          <span className="ml-0 sm:ml-2 mt-1 sm:mt-0 inline-block max-w-full break-words [overflow-wrap:anywhere] text-xs px-2 py-0.5 rounded-full bg-parchment text-carbon-muted">
                             {b.progress.raw}
                             {b.progress.equivalentPages > 0 &&
                               ` (~${b.progress.equivalentPages}p of ${b.progress.bookTotalPages}p)`}
@@ -680,7 +680,7 @@ function LeaderboardTab({ readers, onSelectReader }) {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Find reader on board…"
-            className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-sm font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+            className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-base sm:text-sm font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
           />
         </div>
       </div>
@@ -1107,7 +1107,7 @@ export default function Challenge() {
                   value={heroSearch}
                   onChange={(e) => setHeroSearch(e.target.value)}
                   placeholder="Name, phone digits, or book…"
-                  className="w-full pl-9 pr-3 py-2 rounded-xl bg-white text-carbon text-sm font-sans placeholder:text-carbon-muted/60 focus:outline-none focus:ring-2 focus:ring-lime"
+                  className="w-full pl-9 pr-3 py-2 rounded-xl bg-white text-carbon text-base sm:text-sm font-sans placeholder:text-carbon-muted/60 focus:outline-none focus:ring-2 focus:ring-lime"
                 />
               </div>
 
@@ -1566,7 +1566,7 @@ export default function Challenge() {
                   value={reflectionSearch}
                   onChange={(e) => setReflectionSearch(e.target.value)}
                   placeholder="Filter quotes or books…"
-                  className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-xs font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                  className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-base sm:text-xs font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
                 />
               </div>
             </div>
@@ -1631,7 +1631,7 @@ export default function Challenge() {
                 value={readerSearch}
                 onChange={(e) => setReaderSearch(e.target.value)}
                 placeholder="Search by reader name, phone digits, or book title…"
-                className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-sm font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-base sm:text-sm font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
               />
             </div>
 
@@ -1661,7 +1661,7 @@ export default function Challenge() {
               <select
                 value={readerSort}
                 onChange={(e) => setReaderSort(e.target.value)}
-                className="w-full sm:w-auto px-3 py-1.5 rounded-xl border border-parchment-dark text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                className="w-full sm:w-auto px-3 py-1.5 rounded-xl border border-parchment-dark text-base sm:text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
               >
                 <option value="days">Sort: Most Days</option>
                 <option value="pages">Sort: Most Pages</option>
@@ -1779,7 +1779,7 @@ export default function Challenge() {
                 value={bookSearch}
                 onChange={(e) => setBookSearch(e.target.value)}
                 placeholder="Search books, authors, or readers…"
-                className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-sm font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
+                className="w-full pl-9 pr-3 py-2 rounded-xl border border-parchment-dark text-base sm:text-sm font-sans focus:outline-none focus:ring-2 focus:ring-brand-blue/30"
               />
             </div>
 
@@ -1810,7 +1810,7 @@ export default function Challenge() {
                 <select
                   value={bookGenreFilter}
                   onChange={(e) => setBookGenreFilter(e.target.value)}
-                  className="px-3 py-1.5 rounded-xl border border-parchment-dark text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30 max-w-full"
+                  className="px-3 py-1.5 rounded-xl border border-parchment-dark text-base sm:text-xs font-sans bg-white text-carbon focus:outline-none focus:ring-2 focus:ring-brand-blue/30 max-w-full"
                 >
                   <option value="all">All Genres</option>
                   {genreBreakdown.map((g) => (
