@@ -56,9 +56,9 @@ function parseFlexibleDate(raw, fallbackIso) {
     ? Number(fallbackIso.slice(0, 4))
     : 2026;
 
-  // Strip common prefix like "Date:" / "Dates:"
+  // Strip common prefix like "Date:" / "Dates:" / "Date."
   const cleaned = raw
-    .replace(/^dates?\s*[:\-–]?\s*/i, "")
+    .replace(/^dates?\s*[:\-–.]?\s*/i, "")
     .replace(/\s+/g, " ")
     .trim();
 
@@ -283,7 +283,9 @@ function parseDayHeader(line) {
 
 // Split a single message body into 1 or more day blocks if someone posted multiple Day N logs in one message
 function splitIntoDayBlocks(body) {
-  const cleaned = body.replace(/^\[Image\]\s*/i, "").trim();
+  const cleaned = body
+    .replace(/^\[(?:Image|Video|Audio|Document|Sticker|GIF)\]\s*/i, "")
+    .trim();
   const lines = cleaned.split(/\r?\n/);
 
   const dayStartIndices = [];
@@ -393,7 +395,14 @@ export function parseProgressText(raw) {
   );
   if (pageRange) {
     const start = Number(pageRange[1]);
-    const end = Number(pageRange[2]);
+    let end = Number(pageRange[2]);
+    // Expand 2-digit shorthand end pages like "130-50" -> "130-150", "346-67" -> "346-367", "601-50" -> "601-650"
+    if (end < start && start >= 100 && end >= 10 && end < 100) {
+      const expanded = Math.floor(start / 100) * 100 + end;
+      if (expanded > start && expanded - start <= 150) {
+        end = expanded;
+      }
+    }
     if (end >= start && end - start <= 2000) {
       // Standard convention: 0-10 = 10, 1-25 = 25, 10-25 = 16
       const pagesCount =
@@ -645,8 +654,8 @@ function parseDayBlock(blockText, fallbackDateIso) {
       continue;
     }
 
-    // 1. Date line (with or without colon/space, e.g. "Date: 23/11/2026", "Dates: 3/12", or "Date8/12/26")
-    if (/^dates?(?:\s*[:\-–]|\s*(?=\d)|\s+(?=jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
+    // 1. Date line (with or without colon/space/period, e.g. "Date: 23/11/2026", "Date. 17/12/26", or "Date8/12/26")
+    if (/^dates?(?:\s*[:\-–.]|\s*(?=\d)|\s+(?=jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))/i.test(stripped)) {
       entryDate = parseFlexibleDate(stripped, fallbackDateIso);
       capturingReflectionTarget = null;
       continue;

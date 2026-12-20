@@ -220,5 +220,29 @@
     "author": "Brigitte Knightley",
     "totalPages": 416,
     "source": "Goodreads"
+  },
+  "mindstorms": {
+    "title": "Mindstorms: Children, Computers, and Powerful Ideas",
+    "author": "Seymour Papert",
+    "totalPages": 230,
+    "source": "Goodreads"
+  },
+  "empire of the damned": {
+    "title": "Empire of the Damned",
+    "author": "Jay Kristoff",
+    "totalPages": 752,
+    "source": "Goodreads"
+  },
+  "stranger": {
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "totalPages": 123,
+    "source": "Goodreads"
+  },
+  "27 strands": {
+    "title": "Twenty-Seven Strands",
+    "author": "Nellie Holman",
+    "totalPages": 381,
+    "source": "Goodreads"
   }
 }
