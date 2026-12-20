@@ -1571,6 +1571,48 @@ function applyCheckInCorrections(readerId, checkIn) {
     );
     return { ...checkIn, books };
   }
+  // Abhi logs single bare numbers as total page count for short stories, essays & articles (not bookmarks)
+  if (readerId === "abhi") {
+    let changed = false;
+    const books = (checkIn.books || []).map((b) => {
+      if (b.progress?.type === "text" && !b.progress.pagesCount && b.progress.raw) {
+        const m = b.progress.raw
+          .trim()
+          .match(/^(?:let'?s\s+say\s+)?(\d{1,3})\b(?!\s*%)/i);
+        if (m) {
+          const count = Number(m[1]);
+          if (count > 0 && count <= 500) {
+            changed = true;
+            return {
+              ...b,
+              progress: {
+                ...b.progress,
+                type: "pages",
+                start: null,
+                end: count,
+                delta: count,
+                pagesCount: count,
+              },
+            };
+          }
+        }
+      }
+      return b;
+    });
+    if (changed) {
+      const directPagesCount = books.reduce(
+        (sum, b) =>
+          sum + (b.progress?.type === "pages" ? b.progress.pagesCount || 0 : 0),
+        0,
+      );
+      return {
+        ...checkIn,
+        books,
+        directPagesCount,
+        pagesCount: directPagesCount + (checkIn.equivalentPagesCount || 0),
+      };
+    }
+  }
   return checkIn;
 }
 
