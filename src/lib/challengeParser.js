@@ -86,6 +86,10 @@ function parseFlexibleDate(raw, fallbackIso) {
       [day, mon] = [mon, day];
     }
     if (mon >= 1 && mon <= 12 && day >= 1 && day <= 31) {
+      // Guard against misparsed years from typos like "05/06/07/08/09-12/26" or "12/05/12"
+      if (year < 2025 || year > 2027) {
+        return fallbackIso || toIsoDate(2026, mon - 1, day);
+      }
       return toIsoDate(year, mon - 1, day);
     }
   }
@@ -374,22 +378,8 @@ export function parseProgressText(raw) {
     };
   }
 
-  // Single percentage: "33%", "5%"
-  const pctSingle = text.match(/(\d+(?:\.\d+)?)\s*%/);
-  if (pctSingle) {
-    const val = Number(pctSingle[1]);
-    return {
-      raw: text,
-      type: "percent",
-      start: null,
-      end: val,
-      delta: 0,
-      pagesCount: 0,
-      isFinished: isFinished || val >= 100,
-    };
-  }
-
   // Page range: "10-25", "170 - 180", "31 to 52", "Pg 11 - 195", "p. 100-124", "Page 1to 80"
+  // Checked before pctSingle so "264-286 (100% - Completed)" prefers the explicit page range
   const pageRange = text.match(
     /(?:pages?|pg\.?|p\.?)?\s*(\d{1,4})\s*(?:[-–]+|to\b)\s*(?:pages?|pg\.?|p\.?)?\s*(\d{1,4})\b/i,
   );
@@ -417,6 +407,21 @@ export function parseProgressText(raw) {
         isFinished,
       };
     }
+  }
+
+  // Single percentage: "33%", "5%"
+  const pctSingle = text.match(/(\d+(?:\.\d+)?)\s*%/);
+  if (pctSingle) {
+    const val = Number(pctSingle[1]);
+    return {
+      raw: text,
+      type: "percent",
+      start: null,
+      end: val,
+      delta: 0,
+      pagesCount: 0,
+      isFinished: isFinished || val >= 100,
+    };
   }
 
   // "Prologue - Page 7" or "start - page 15"
@@ -1527,6 +1532,20 @@ const PRATYUSH_DAY_SHIFTS = {
 
 function applyCheckInCorrections(readerId, checkIn) {
   if (!checkIn) return checkIn;
+
+  // Normalize any misparsed out-of-range dates (e.g. 2007/2008/2012 or pre-challenge typos) back to postedDate
+  if (
+    checkIn.date &&
+    checkIn.postedDate &&
+    (checkIn.date < CHALLENGE_START_ISO || checkIn.date > "2027-06-01")
+  ) {
+    const fixedDate =
+      readerId === "91-99864-82382" && checkIn.dayNumber === 13 && checkIn.date === "2026-11-02"
+        ? "2026-12-02"
+        : checkIn.postedDate;
+    checkIn = { ...checkIn, date: fixedDate, actDate: fixedDate };
+  }
+
   // Mohit (+91 63660 97776) duplicated 6/12 on Day 18 and shifted Day 19 to 7/12 (skipping 8/12)
   if (readerId === "91-63660-97776") {
     const hasFineBalance = (checkIn.books || []).some(
@@ -1556,6 +1575,83 @@ function applyCheckInCorrections(readerId, checkIn) {
         dayNumber: shift.to,
         allDays: [shift.to],
       };
+    }
+  }
+  // Duplicate-day shifts for readers who posted the same Day N twice on consecutive days and later skipped a day to catch up (idempotent)
+  if (readerId === "girish") {
+    const progSigs = (checkIn.books || []).map((b) => b.progress?.raw || "").join("|");
+    if (checkIn.postedDate === "2026-11-20" && checkIn.dayNumber === 28) {
+      return { ...checkIn, dayNumber: 1, allDays: [1], date: "2026-11-20", actDate: "2026-11-20" };
+    }
+    if (checkIn.postedDate >= "2026-12-14") {
+      if (/300-335/.test(progSigs)) {
+        return { ...checkIn, dayNumber: 26, allDays: [26], date: "2026-12-15", actDate: "2026-12-15" };
+      }
+      if (/170-180/.test(progSigs)) {
+        return { ...checkIn, dayNumber: 27, allDays: [27], date: "2026-12-16", actDate: "2026-12-16" };
+      }
+      if (/180-190/.test(progSigs)) {
+        return { ...checkIn, dayNumber: 28, allDays: [28], date: "2026-12-17", actDate: "2026-12-17" };
+      }
+    }
+  }
+  if (readerId === "91-97421-89908") {
+    // Mridula: Day 3 posted on both 2026-11-22 & 2026-11-23, skipping Day 6
+    if (checkIn.dayNumber === 3 && checkIn.date === "2026-11-23") {
+      return { ...checkIn, dayNumber: 4, allDays: [4] };
+    }
+    if (checkIn.dayNumber === 4 && checkIn.date === "2026-11-24") {
+      return { ...checkIn, dayNumber: 5, allDays: [5] };
+    }
+    if (checkIn.dayNumber === 5 && checkIn.date === "2026-11-25") {
+      return { ...checkIn, dayNumber: 6, allDays: [6] };
+    }
+  }
+  if (readerId === "91-97415-11105") {
+    // Rohini: jumped Day 2 -> Day 4 on 2026-11-23, then duplicated Day 6 on 2026-11-25 & 2026-11-26
+    if (checkIn.dayNumber === 4 && checkIn.date === "2026-11-23") {
+      return { ...checkIn, dayNumber: 3, allDays: [3] };
+    }
+    if (checkIn.dayNumber === 5 && checkIn.date === "2026-11-24") {
+      return { ...checkIn, dayNumber: 4, allDays: [4] };
+    }
+    if (checkIn.dayNumber === 6 && checkIn.date === "2026-11-25") {
+      return { ...checkIn, dayNumber: 5, allDays: [5] };
+    }
+  }
+  if (readerId === "vedika-100" && checkIn.dayNumber === 10 && checkIn.postedDate === "2026-11-30") {
+    return { ...checkIn, dayNumber: 11, allDays: [11], date: "2026-11-30", actDate: "2026-11-30" };
+  }
+  if (readerId === "saye-sharan-utl" && checkIn.dayNumber === 3 && checkIn.date === "2026-11-23") {
+    return { ...checkIn, dayNumber: 4, allDays: [4] };
+  }
+  if (readerId === "venkat-utl" && checkIn.dayNumber === 3 && checkIn.postedDate === "2026-11-24") {
+    return { ...checkIn, dayNumber: 4, allDays: [4], date: "2026-11-24", actDate: "2026-11-24" };
+  }
+  // Karthick copied Day 21's completed Trimalchios Feat line onto Day 22
+  if (readerId === "karthick" && checkIn.dayNumber === 22) {
+    const books = (checkIn.books || []).filter(
+      (b) => !/trimalchio/i.test(b.title || ""),
+    );
+    if (books.length !== (checkIn.books || []).length) {
+      const directPagesCount = books.reduce(
+        (sum, b) => sum + (b.progress?.type === "pages" ? b.progress.pagesCount || 0 : 0),
+        0,
+      );
+      return { ...checkIn, books, directPagesCount, pagesCount: directPagesCount + (checkIn.equivalentPagesCount || 0) };
+    }
+  }
+  // Trishna copied Theo of Golden 252-262 onto Day 2 alongside Finished
+  if (readerId === "91-98403-78225" && checkIn.dayNumber === 2 && (checkIn.books || []).some((b) => /theo of golden/i.test(b.title))) {
+    const books = (checkIn.books || []).filter(
+      (b) => !(/theo of golden/i.test(b.title) && b.progress?.raw === "252-262"),
+    );
+    if (books.length !== (checkIn.books || []).length) {
+      const directPagesCount = books.reduce(
+        (sum, b) => sum + (b.progress?.type === "pages" ? b.progress.pagesCount || 0 : 0),
+        0,
+      );
+      return { ...checkIn, books, directPagesCount, pagesCount: directPagesCount + (checkIn.equivalentPagesCount || 0) };
     }
   }
   // Ratna (+91 99676 97694) finished Anxious People on Day 8 (2026-11-27) at page 390
