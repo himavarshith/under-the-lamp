@@ -1,7 +1,7 @@
 {
   "meta": {
     "groupName": "100 Days of Reading ‘26-‘27 by UTL",
-    "exportDate": "January 1, 2027 at 12:14 PM",
+    "exportDate": "2027-01-01",
     "challengeStartDate": "2026-11-20",
     "totalDays": 100,
     "currentChallengeDay": 43,
@@ -9,22 +9,22 @@
     "isPartialExport": false,
     "latestActivityDate": "2027-01-01",
     "activeCutoffDate": "2026-12-29",
-    "generatedAt": "2027-01-01T06:51:07.263Z"
+    "generatedAt": "2027-01-01T06:52:19.046Z"
   },
   "stats": {
-    "activeReaders": 30,
+    "activeReaders": 31,
     "totalParticipants": 71,
-    "totalCheckIns": 1544,
-    "totalDirectPagesLogged": 44054,
+    "totalCheckIns": 1548,
+    "totalDirectPagesLogged": 44083,
     "totalEquivalentPagesLogged": 10436,
-    "totalPagesLogged": 54490,
+    "totalPagesLogged": 54519,
     "totalUniqueBooks": 272,
     "totalCompletions": 152,
     "multiBookReaders": 53,
     "sharedBooksCount": 26,
     "timeOfDayBuckets": {
       "morning": 381,
-      "afternoon": 154,
+      "afternoon": 158,
       "evening": 197,
       "night": 812
     }
@@ -260,27 +260,27 @@
     },
     {
       "date": "2026-12-28",
-      "checkIns": 25,
-      "uniqueReaders": 25,
-      "pagesLogged": 1140
+      "checkIns": 26,
+      "uniqueReaders": 26,
+      "pagesLogged": 1146
     },
     {
       "date": "2026-12-29",
-      "checkIns": 25,
-      "uniqueReaders": 25,
-      "pagesLogged": 1271
+      "checkIns": 26,
+      "uniqueReaders": 26,
+      "pagesLogged": 1278
     },
     {
       "date": "2026-12-30",
-      "checkIns": 24,
-      "uniqueReaders": 24,
-      "pagesLogged": 946
+      "checkIns": 25,
+      "uniqueReaders": 25,
+      "pagesLogged": 953
     },
     {
       "date": "2026-12-31",
-      "checkIns": 18,
-      "uniqueReaders": 17,
-      "pagesLogged": 894
+      "checkIns": 19,
+      "uniqueReaders": 18,
+      "pagesLogged": 903
     },
     {
       "date": "2027-01-01",
@@ -385,8 +385,8 @@
         "genre": "Classics & World Lit",
         "booksCount": 33,
         "readersCount": 23,
-        "checkInsCount": 206,
-        "pagesLogged": 4030
+        "checkInsCount": 210,
+        "pagesLogged": 4059
       },
       {
         "genre": "Mystery & Thriller",
@@ -407,13 +407,13 @@
       "printBooks": 227,
       "digitalBooks": 30,
       "hybridBooks": 15,
-      "printLogs": 1515,
+      "printLogs": 1519,
       "percentLogs": 215
     },
     "mostLoggedBooks": [
       {
         "key": "belonging a journey of love",
-        "title": "Belonging, a journey of love",
+        "title": "Belonging: A Journey of Love",
         "author": "Sonia Gandhi",
         "genre": "Literary & Contemporary Fiction",
         "checkInsCount": 76,
@@ -481,7 +481,7 @@
       },
       {
         "key": "belonging a journey of love",
-        "title": "Belonging, a journey of love",
+        "title": "Belonging: A Journey of Love",
         "author": "Sonia Gandhi",
         "completionsCount": 2
       },
@@ -16963,6 +16963,1510 @@
           "pagesCount": 54,
           "postedDate": "2026-11-20",
           "directPagesCount": 54,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "rawName": "You",
+      "name": "Himavarshith",
+      "isPhone": false,
+      "lastActivityDate": "2027-01-01",
+      "isActive": true,
+      "daysLoggedCount": 42,
+      "maxDayNumber": 42,
+      "loggedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "currentStreak": 42,
+      "longestStreak": 42,
+      "totalCheckIns": 42,
+      "directPagesLogged": 1055,
+      "equivalentPagesLogged": 0,
+      "totalPagesLogged": 1055,
+      "booksCount": 3,
+      "booksCompleted": 2,
+      "currentBook": {
+        "key": "crime and punishment",
+        "title": "Crime and Punishment",
+        "author": "Fyodor Dostoyevsky",
+        "logsCount": 20,
+        "directPagesLogged": 209,
+        "equivalentPagesLogged": 0,
+        "totalPagesLogged": 209,
+        "printLogsCount": 20,
+        "percentLogsCount": 0,
+        "bookTotalPages": null,
+        "latestProgress": "182 - 190",
+        "isFinished": false,
+        "lastReadDate": "2026-12-31",
+        "lastReadDayNumber": 42,
+        "lastReadSeq": 8,
+        "reflections": []
+      },
+      "books": [
+        {
+          "key": "crime and punishment",
+          "title": "Crime and Punishment",
+          "author": "Fyodor Dostoyevsky",
+          "logsCount": 20,
+          "directPagesLogged": 209,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 209,
+          "printLogsCount": 20,
+          "percentLogsCount": 0,
+          "bookTotalPages": null,
+          "latestProgress": "182 - 190",
+          "isFinished": false,
+          "lastReadDate": "2026-12-31",
+          "lastReadDayNumber": 42,
+          "lastReadSeq": 8,
+          "reflections": []
+        },
+        {
+          "key": "bandit queens",
+          "title": "The Bandit Queens",
+          "author": "Parini Shroff",
+          "logsCount": 7,
+          "directPagesLogged": 336,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 336,
+          "printLogsCount": 7,
+          "percentLogsCount": 0,
+          "bookTotalPages": null,
+          "latestProgress": "200 - 330 (Completed)",
+          "isFinished": true,
+          "lastReadDate": "2026-12-11",
+          "lastReadDayNumber": 22,
+          "lastReadSeq": 3,
+          "reflections": [
+            {
+              "dayNumber": 22,
+              "date": "2026-12-11",
+              "text": "didn’t hate it but sorta tired of the poor india villagers trope by Indian authors these days but I guess that’s the ones that actually get any western award recognition also. 6/10"
+            }
+          ]
+        },
+        {
+          "key": "going postal",
+          "title": "Going Postal",
+          "author": "Terry Pratchett",
+          "logsCount": 15,
+          "directPagesLogged": 510,
+          "equivalentPagesLogged": 0,
+          "totalPagesLogged": 510,
+          "printLogsCount": 15,
+          "percentLogsCount": 0,
+          "bookTotalPages": null,
+          "latestProgress": "350 - 496 (Completed)",
+          "isFinished": true,
+          "lastReadDate": "2026-12-04",
+          "lastReadDayNumber": 15,
+          "lastReadSeq": 7,
+          "reflections": [
+            {
+              "dayNumber": 1,
+              "date": "2026-11-20",
+              "text": "Yet to understand what Vidya’s Halloween outfit was"
+            },
+            {
+              "dayNumber": 7,
+              "date": "2026-11-26",
+              "text": "i now understand the Vidya’s costume"
+            },
+            {
+              "dayNumber": 15,
+              "date": "2026-12-04",
+              "text": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
+            }
+          ]
+        }
+      ],
+      "checkIns": [
+        {
+          "id": "you-42-2026-12-31-4",
+          "seq": 4,
+          "dayNumber": 42,
+          "allDays": [
+            42
+          ],
+          "date": "2026-12-31",
+          "postedDate": "2027-01-01",
+          "actDate": "2026-12-31",
+          "time": "12:19:00 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "182 - 190",
+                "type": "pages",
+                "start": 182,
+                "end": 190,
+                "delta": 9,
+                "pagesCount": 9,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 9,
+          "equivalentPagesCount": 0,
+          "pagesCount": 9
+        },
+        {
+          "id": "you-41-2026-12-30-3",
+          "seq": 3,
+          "dayNumber": 41,
+          "allDays": [
+            41
+          ],
+          "date": "2026-12-30",
+          "postedDate": "2027-01-01",
+          "actDate": "2026-12-30",
+          "time": "12:19:00 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "176 - 182",
+                "type": "pages",
+                "start": 176,
+                "end": 182,
+                "delta": 7,
+                "pagesCount": 7,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 7,
+          "equivalentPagesCount": 0,
+          "pagesCount": 7
+        },
+        {
+          "id": "you-40-2026-12-29-2",
+          "seq": 2,
+          "dayNumber": 40,
+          "allDays": [
+            40
+          ],
+          "date": "2026-12-29",
+          "postedDate": "2027-01-01",
+          "actDate": "2026-12-29",
+          "time": "12:19:00 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "170 - 176",
+                "type": "pages",
+                "start": 170,
+                "end": 176,
+                "delta": 7,
+                "pagesCount": 7,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 7,
+          "equivalentPagesCount": 0,
+          "pagesCount": 7
+        },
+        {
+          "id": "you-39-2026-12-28-1",
+          "seq": 1,
+          "dayNumber": 39,
+          "allDays": [
+            39
+          ],
+          "date": "2026-12-28",
+          "postedDate": "2027-01-01",
+          "actDate": "2026-12-28",
+          "time": "12:19:00 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "165 - 170",
+                "type": "pages",
+                "start": 165,
+                "end": 170,
+                "delta": 6,
+                "pagesCount": 6,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 6,
+          "equivalentPagesCount": 0,
+          "pagesCount": 6
+        },
+        {
+          "id": "you-38-2026-12-27-0",
+          "seq": 0,
+          "dayNumber": 38,
+          "allDays": [
+            38
+          ],
+          "date": "2026-12-27",
+          "postedDate": "2027-01-01",
+          "actDate": "2026-12-27",
+          "time": "12:19:00 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "150 - 165",
+                "type": "pages",
+                "start": 150,
+                "end": 165,
+                "delta": 16,
+                "pagesCount": 16,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 16,
+          "equivalentPagesCount": 0,
+          "pagesCount": 16
+        },
+        {
+          "id": "you-37-2026-12-26-8",
+          "seq": 8,
+          "dayNumber": 37,
+          "allDays": [
+            37
+          ],
+          "date": "2026-12-26",
+          "postedDate": "2026-12-28",
+          "actDate": "2026-12-26",
+          "time": "12:50 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "140 - 150",
+                "type": "pages",
+                "start": 140,
+                "end": 150,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-36-2026-12-25-7",
+          "seq": 7,
+          "dayNumber": 36,
+          "allDays": [
+            36
+          ],
+          "date": "2026-12-25",
+          "postedDate": "2026-12-26",
+          "actDate": "2026-12-25",
+          "time": "8:54 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "130 - 140",
+                "type": "pages",
+                "start": 130,
+                "end": 140,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-35-2026-12-24-6",
+          "seq": 6,
+          "dayNumber": 35,
+          "allDays": [
+            35
+          ],
+          "date": "2026-12-24",
+          "postedDate": "2026-12-26",
+          "actDate": "2026-12-24",
+          "time": "8:54 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "120 - 130",
+                "type": "pages",
+                "start": 120,
+                "end": 130,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-34-2026-12-23-5",
+          "seq": 5,
+          "dayNumber": 34,
+          "allDays": [
+            34
+          ],
+          "date": "2026-12-23",
+          "postedDate": "2026-12-24",
+          "actDate": "2026-12-23",
+          "time": "4:06 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "115 - 120",
+                "type": "pages",
+                "start": 115,
+                "end": 120,
+                "delta": 6,
+                "pagesCount": 6,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 6,
+          "equivalentPagesCount": 0,
+          "pagesCount": 6
+        },
+        {
+          "id": "you-33-2026-12-22-4",
+          "seq": 4,
+          "dayNumber": 33,
+          "allDays": [
+            33
+          ],
+          "date": "2026-12-22",
+          "postedDate": "2026-12-24",
+          "actDate": "2026-12-22",
+          "time": "10:51 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "110 - 115",
+                "type": "pages",
+                "start": 110,
+                "end": 115,
+                "delta": 6,
+                "pagesCount": 6,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 6,
+          "equivalentPagesCount": 0,
+          "pagesCount": 6
+        },
+        {
+          "id": "you-32-2026-12-21-3",
+          "seq": 3,
+          "dayNumber": 32,
+          "allDays": [
+            32
+          ],
+          "date": "2026-12-21",
+          "postedDate": "2026-12-22",
+          "actDate": "2026-12-21",
+          "time": "9:35 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "105 - 110",
+                "type": "pages",
+                "start": 105,
+                "end": 110,
+                "delta": 6,
+                "pagesCount": 6,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 6,
+          "equivalentPagesCount": 0,
+          "pagesCount": 6
+        },
+        {
+          "id": "you-31-2026-12-20-2",
+          "seq": 2,
+          "dayNumber": 31,
+          "allDays": [
+            31
+          ],
+          "date": "2026-12-20",
+          "postedDate": "2026-12-22",
+          "actDate": "2026-12-20",
+          "time": "9:34 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "100 - 105",
+                "type": "pages",
+                "start": 100,
+                "end": 105,
+                "delta": 6,
+                "pagesCount": 6,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 6,
+          "equivalentPagesCount": 0,
+          "pagesCount": 6
+        },
+        {
+          "id": "you-30-2026-12-19-1",
+          "seq": 1,
+          "dayNumber": 30,
+          "allDays": [
+            30
+          ],
+          "date": "2026-12-19",
+          "postedDate": "2026-12-20",
+          "actDate": "2026-12-19",
+          "time": "9:26 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "90 - 100",
+                "type": "pages",
+                "start": 90,
+                "end": 100,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-29-2026-12-18-0",
+          "seq": 0,
+          "dayNumber": 29,
+          "allDays": [
+            29
+          ],
+          "date": "2026-12-18",
+          "postedDate": "2026-12-20",
+          "actDate": "2026-12-18",
+          "time": "9:24 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "85 - 90",
+                "type": "pages",
+                "start": 85,
+                "end": 90,
+                "delta": 6,
+                "pagesCount": 6,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 6,
+          "equivalentPagesCount": 0,
+          "pagesCount": 6
+        },
+        {
+          "id": "you-28-2026-12-17-8",
+          "seq": 8,
+          "dayNumber": 28,
+          "allDays": [
+            28
+          ],
+          "date": "2026-12-17",
+          "postedDate": "2026-12-19",
+          "actDate": "2026-12-17",
+          "time": "8:49 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "70 - 85",
+                "type": "pages",
+                "start": 70,
+                "end": 85,
+                "delta": 16,
+                "pagesCount": 16,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 16,
+          "equivalentPagesCount": 0,
+          "pagesCount": 16
+        },
+        {
+          "id": "you-27-2026-12-16-7",
+          "seq": 7,
+          "dayNumber": 27,
+          "allDays": [
+            27
+          ],
+          "date": "2026-12-16",
+          "postedDate": "2026-12-18",
+          "actDate": "2026-12-16",
+          "time": "3:24 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "50 - 70",
+                "type": "pages",
+                "start": 50,
+                "end": 70,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 21,
+          "equivalentPagesCount": 0,
+          "pagesCount": 21
+        },
+        {
+          "id": "you-26-2026-12-15-6",
+          "seq": 6,
+          "dayNumber": 26,
+          "allDays": [
+            26
+          ],
+          "date": "2026-12-15",
+          "postedDate": "2026-12-16",
+          "actDate": "2026-12-15",
+          "time": "4:12 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "35 - 50",
+                "type": "pages",
+                "start": 35,
+                "end": 50,
+                "delta": 16,
+                "pagesCount": 16,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 16,
+          "equivalentPagesCount": 0,
+          "pagesCount": 16
+        },
+        {
+          "id": "you-25-2026-12-14-5",
+          "seq": 5,
+          "dayNumber": 25,
+          "allDays": [
+            25
+          ],
+          "date": "2026-12-14",
+          "postedDate": "2026-12-15",
+          "actDate": "2026-12-14",
+          "time": "1:50 PM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "25 - 35",
+                "type": "pages",
+                "start": 25,
+                "end": 35,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-24-2026-12-13-4",
+          "seq": 4,
+          "dayNumber": 24,
+          "allDays": [
+            24
+          ],
+          "date": "2026-12-13",
+          "postedDate": "2026-12-14",
+          "actDate": "2026-12-13",
+          "time": "9:06 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "15 - 25",
+                "type": "pages",
+                "start": 15,
+                "end": 25,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-23-2026-12-12-3",
+          "seq": 3,
+          "dayNumber": 23,
+          "allDays": [
+            23
+          ],
+          "date": "2026-12-12",
+          "postedDate": "2026-12-13",
+          "actDate": "2026-12-12",
+          "time": "12:43 AM",
+          "books": [
+            {
+              "title": "Crime and Punishment",
+              "author": "Fyodor Dostoyevsky",
+              "progress": {
+                "raw": "0 - 15",
+                "type": "pages",
+                "start": 0,
+                "end": 15,
+                "delta": 15,
+                "pagesCount": 15,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 15,
+          "equivalentPagesCount": 0,
+          "pagesCount": 15
+        },
+        {
+          "id": "you-22-2026-12-11-2",
+          "seq": 2,
+          "dayNumber": 22,
+          "allDays": [
+            22
+          ],
+          "date": "2026-12-11",
+          "postedDate": "2026-12-11",
+          "actDate": "2026-12-11",
+          "time": "8:09 PM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "200 - 330 (Completed)",
+                "type": "pages",
+                "start": 200,
+                "end": 330,
+                "delta": 131,
+                "pagesCount": 131,
+                "isFinished": true
+              },
+              "reflection": "didn’t hate it but sorta tired of the poor india villagers trope by Indian authors these days but I guess that’s the ones that actually get any western award recognition also. 6/10"
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 131,
+          "equivalentPagesCount": 0,
+          "pagesCount": 131
+        },
+        {
+          "id": "you-21-2026-12-10-1",
+          "seq": 1,
+          "dayNumber": 21,
+          "allDays": [
+            21
+          ],
+          "date": "2026-12-10",
+          "postedDate": "2026-12-11",
+          "actDate": "2026-12-10",
+          "time": "1:34 PM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "160 - 200",
+                "type": "pages",
+                "start": 160,
+                "end": 200,
+                "delta": 41,
+                "pagesCount": 41,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 41,
+          "equivalentPagesCount": 0,
+          "pagesCount": 41
+        },
+        {
+          "id": "you-20-2026-12-09-0",
+          "seq": 0,
+          "dayNumber": 20,
+          "allDays": [
+            20
+          ],
+          "date": "2026-12-09",
+          "postedDate": "2026-12-10",
+          "actDate": "2026-12-09",
+          "time": "11:22 AM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "110 - 160",
+                "type": "pages",
+                "start": 110,
+                "end": 160,
+                "delta": 51,
+                "pagesCount": 51,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 51,
+          "equivalentPagesCount": 0,
+          "pagesCount": 51
+        },
+        {
+          "id": "you-19-2026-12-08-2",
+          "seq": 2,
+          "dayNumber": 19,
+          "allDays": [
+            19
+          ],
+          "date": "2026-12-08",
+          "postedDate": "2026-12-09",
+          "actDate": "2026-12-08",
+          "time": "9:52 AM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "60 - 110",
+                "type": "pages",
+                "start": 60,
+                "end": 110,
+                "delta": 51,
+                "pagesCount": 51,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 51,
+          "equivalentPagesCount": 0,
+          "pagesCount": 51
+        },
+        {
+          "id": "you-18-2026-12-07-1",
+          "seq": 1,
+          "dayNumber": 18,
+          "allDays": [
+            18
+          ],
+          "date": "2026-12-07",
+          "postedDate": "2026-12-08",
+          "actDate": "2026-12-07",
+          "time": "9:50 AM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "50 - 60",
+                "type": "pages",
+                "start": 50,
+                "end": 60,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 11,
+          "equivalentPagesCount": 0,
+          "pagesCount": 11
+        },
+        {
+          "id": "you-17-2026-12-06-0",
+          "seq": 0,
+          "dayNumber": 17,
+          "allDays": [
+            17
+          ],
+          "date": "2026-12-06",
+          "postedDate": "2026-12-07",
+          "actDate": "2026-12-06",
+          "time": "9:48 AM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "5 - 50",
+                "type": "pages",
+                "start": 5,
+                "end": 50,
+                "delta": 46,
+                "pagesCount": 46,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 46,
+          "equivalentPagesCount": 0,
+          "pagesCount": 46
+        },
+        {
+          "id": "you-16-2026-12-05-3",
+          "seq": 3,
+          "dayNumber": 16,
+          "allDays": [
+            16
+          ],
+          "date": "2026-12-05",
+          "postedDate": "2026-12-06",
+          "actDate": "2026-12-05",
+          "time": "9:20 AM",
+          "books": [
+            {
+              "title": "The Bandit Queens",
+              "author": "Parini Shroff",
+              "progress": {
+                "raw": "0 - 5",
+                "type": "pages",
+                "start": 0,
+                "end": 5,
+                "delta": 5,
+                "pagesCount": 5,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 5,
+          "equivalentPagesCount": 0,
+          "pagesCount": 5
+        },
+        {
+          "id": "you-15-2026-12-04-2",
+          "seq": 2,
+          "dayNumber": 15,
+          "allDays": [
+            15
+          ],
+          "date": "2026-12-04",
+          "postedDate": "2026-12-04",
+          "actDate": "2026-12-04",
+          "time": "1:35 PM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "350 - 496 (Completed)",
+                "type": "pages",
+                "start": 350,
+                "end": 496,
+                "delta": 147,
+                "pagesCount": 147,
+                "isFinished": true
+              },
+              "reflection": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 147,
+          "equivalentPagesCount": 0,
+          "pagesCount": 147
+        },
+        {
+          "id": "you-14-2026-12-03-1",
+          "seq": 1,
+          "dayNumber": 14,
+          "allDays": [
+            14
+          ],
+          "date": "2026-12-03",
+          "postedDate": "2026-12-04",
+          "actDate": "2026-12-03",
+          "time": "1:19 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "290 - 350",
+                "type": "pages",
+                "start": 290,
+                "end": 350,
+                "delta": 61,
+                "pagesCount": 61,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 61,
+          "equivalentPagesCount": 0,
+          "pagesCount": 61
+        },
+        {
+          "id": "you-13-2026-12-02-0",
+          "seq": 0,
+          "dayNumber": 13,
+          "allDays": [
+            13
+          ],
+          "date": "2026-12-02",
+          "postedDate": "2026-12-03",
+          "actDate": "2026-12-02",
+          "time": "8:42 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "270 - 290",
+                "type": "pages",
+                "start": 270,
+                "end": 290,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 21,
+          "equivalentPagesCount": 0,
+          "pagesCount": 21
+        },
+        {
+          "id": "you-12-2026-12-01-2",
+          "seq": 2,
+          "dayNumber": 12,
+          "allDays": [
+            12
+          ],
+          "date": "2026-12-01",
+          "postedDate": "2026-12-02",
+          "actDate": "2026-12-01",
+          "time": "1:12 PM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "250 - 270",
+                "type": "pages",
+                "start": 250,
+                "end": 270,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 21,
+          "equivalentPagesCount": 0,
+          "pagesCount": 21
+        },
+        {
+          "id": "you-11-2026-11-30-1",
+          "seq": 1,
+          "dayNumber": 11,
+          "allDays": [
+            11
+          ],
+          "date": "2026-11-30",
+          "postedDate": "2026-12-01",
+          "actDate": "2026-11-30",
+          "time": "12:23 PM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "230 - 250",
+                "type": "pages",
+                "start": 230,
+                "end": 250,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 21,
+          "equivalentPagesCount": 0,
+          "pagesCount": 21
+        },
+        {
+          "id": "you-10-2026-11-29-0",
+          "seq": 0,
+          "dayNumber": 10,
+          "allDays": [
+            10
+          ],
+          "date": "2026-11-29",
+          "postedDate": "2026-11-30",
+          "actDate": "2026-11-29",
+          "time": "11:33 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "210 - 230",
+                "type": "pages",
+                "start": 210,
+                "end": 230,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "generalReflection": null,
+          "directPagesCount": 21,
+          "equivalentPagesCount": 0,
+          "pagesCount": 21
+        },
+        {
+          "id": "you-9-2026-11-28-0",
+          "seq": 0,
+          "date": "2026-11-28",
+          "time": "11:23 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "190 - 210",
+                "type": "pages",
+                "start": 190,
+                "end": 210,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-28",
+          "allDays": [
+            9
+          ],
+          "dayNumber": 9,
+          "pagesCount": 21,
+          "postedDate": "2026-11-29",
+          "directPagesCount": 21,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-8-2026-11-27-7",
+          "seq": 7,
+          "date": "2026-11-27",
+          "time": "8:19 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "170 - 190",
+                "type": "pages",
+                "start": 170,
+                "end": 190,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-27",
+          "allDays": [
+            8
+          ],
+          "dayNumber": 8,
+          "pagesCount": 21,
+          "postedDate": "2026-11-28",
+          "directPagesCount": 21,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-7-2026-11-26-6",
+          "seq": 6,
+          "date": "2026-11-26",
+          "time": "10:46 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "140 - 170",
+                "type": "pages",
+                "start": 140,
+                "end": 170,
+                "delta": 31,
+                "pagesCount": 31,
+                "isFinished": false
+              },
+              "reflection": "i now understand the Vidya’s costume"
+            }
+          ],
+          "actDate": "2026-11-26",
+          "allDays": [
+            7
+          ],
+          "dayNumber": 7,
+          "pagesCount": 31,
+          "postedDate": "2026-11-27",
+          "directPagesCount": 31,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-6-2026-11-25-5",
+          "seq": 5,
+          "date": "2026-11-25",
+          "time": "12:05 PM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "110 - 140",
+                "type": "pages",
+                "start": 110,
+                "end": 140,
+                "delta": 31,
+                "pagesCount": 31,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-25",
+          "allDays": [
+            6
+          ],
+          "dayNumber": 6,
+          "pagesCount": 31,
+          "postedDate": "2026-11-26",
+          "directPagesCount": 31,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-5-2026-11-24-4",
+          "seq": 4,
+          "date": "2026-11-24",
+          "time": "8:24 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "80 - 110",
+                "type": "pages",
+                "start": 80,
+                "end": 110,
+                "delta": 31,
+                "pagesCount": 31,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-24",
+          "allDays": [
+            5
+          ],
+          "dayNumber": 5,
+          "pagesCount": 31,
+          "postedDate": "2026-11-25",
+          "directPagesCount": 31,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-4-2026-11-23-3",
+          "seq": 3,
+          "date": "2026-11-23",
+          "time": "1:08 PM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "70 - 80",
+                "type": "pages",
+                "start": 70,
+                "end": 80,
+                "delta": 11,
+                "pagesCount": 11,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-23",
+          "allDays": [
+            4
+          ],
+          "dayNumber": 4,
+          "pagesCount": 11,
+          "postedDate": "2026-11-24",
+          "directPagesCount": 11,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-3-2026-11-22-2",
+          "seq": 2,
+          "date": "2026-11-22",
+          "time": "12:17 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "50 - 70",
+                "type": "pages",
+                "start": 50,
+                "end": 70,
+                "delta": 21,
+                "pagesCount": 21,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-22",
+          "allDays": [
+            3
+          ],
+          "dayNumber": 3,
+          "pagesCount": 21,
+          "postedDate": "2026-11-23",
+          "directPagesCount": 21,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-2-2026-11-21-1",
+          "seq": 1,
+          "date": "2026-11-21",
+          "time": "11:12 PM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "35 - 50",
+                "type": "pages",
+                "start": 35,
+                "end": 50,
+                "delta": 16,
+                "pagesCount": 16,
+                "isFinished": false
+              },
+              "reflection": null
+            }
+          ],
+          "actDate": "2026-11-21",
+          "allDays": [
+            2
+          ],
+          "dayNumber": 2,
+          "pagesCount": 16,
+          "postedDate": "2026-11-21",
+          "directPagesCount": 16,
+          "generalReflection": null,
+          "equivalentPagesCount": 0
+        },
+        {
+          "id": "you-1-2026-11-20-0",
+          "seq": 0,
+          "date": "2026-11-20",
+          "time": "12:22 AM",
+          "books": [
+            {
+              "title": "Going Postal",
+              "author": "Terry Pratchett",
+              "progress": {
+                "raw": "0 - 35",
+                "type": "pages",
+                "start": 0,
+                "end": 35,
+                "delta": 35,
+                "pagesCount": 35,
+                "isFinished": false
+              },
+              "reflection": "Yet to understand what Vidya’s Halloween outfit was"
+            }
+          ],
+          "actDate": "2026-11-20",
+          "allDays": [
+            1
+          ],
+          "dayNumber": 1,
+          "pagesCount": 35,
+          "postedDate": "2026-11-21",
+          "directPagesCount": 35,
           "generalReflection": null,
           "equivalentPagesCount": 0
         }
@@ -41008,1378 +42512,6 @@
           "pagesCount": 22,
           "postedDate": "2026-11-21",
           "directPagesCount": 22,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        }
-      ]
-    },
-    {
-      "id": "you",
-      "rawName": "You",
-      "name": "Himavarshith",
-      "isPhone": false,
-      "lastActivityDate": "2026-12-28",
-      "isActive": false,
-      "daysLoggedCount": 38,
-      "maxDayNumber": 38,
-      "loggedDays": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38
-      ],
-      "currentStreak": 38,
-      "longestStreak": 38,
-      "totalCheckIns": 38,
-      "directPagesLogged": 1026,
-      "equivalentPagesLogged": 0,
-      "totalPagesLogged": 1026,
-      "booksCount": 3,
-      "booksCompleted": 2,
-      "currentBook": {
-        "key": "crime and punishment",
-        "title": "Crime and Punishment",
-        "author": "Fyodor Dostoyevsky",
-        "logsCount": 16,
-        "directPagesLogged": 180,
-        "equivalentPagesLogged": 0,
-        "totalPagesLogged": 180,
-        "printLogsCount": 16,
-        "percentLogsCount": 0,
-        "bookTotalPages": null,
-        "latestProgress": "150 - 165",
-        "isFinished": false,
-        "lastReadDate": "2026-12-27",
-        "lastReadDayNumber": 38,
-        "lastReadSeq": 9,
-        "reflections": []
-      },
-      "books": [
-        {
-          "key": "crime and punishment",
-          "title": "Crime and Punishment",
-          "author": "Fyodor Dostoyevsky",
-          "logsCount": 16,
-          "directPagesLogged": 180,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 180,
-          "printLogsCount": 16,
-          "percentLogsCount": 0,
-          "bookTotalPages": null,
-          "latestProgress": "150 - 165",
-          "isFinished": false,
-          "lastReadDate": "2026-12-27",
-          "lastReadDayNumber": 38,
-          "lastReadSeq": 9,
-          "reflections": []
-        },
-        {
-          "key": "bandit queens",
-          "title": "The Bandit Queens",
-          "author": "Parini Shroff",
-          "logsCount": 7,
-          "directPagesLogged": 336,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 336,
-          "printLogsCount": 7,
-          "percentLogsCount": 0,
-          "bookTotalPages": null,
-          "latestProgress": "200 - 330 (Completed)",
-          "isFinished": true,
-          "lastReadDate": "2026-12-11",
-          "lastReadDayNumber": 22,
-          "lastReadSeq": 3,
-          "reflections": [
-            {
-              "dayNumber": 22,
-              "date": "2026-12-11",
-              "text": "didn’t hate it but sorta tired of the poor india villagers trope by Indian authors these days but I guess that’s the ones that actually get any western award recognition also. 6/10"
-            }
-          ]
-        },
-        {
-          "key": "going postal",
-          "title": "Going Postal",
-          "author": "Terry Pratchett",
-          "logsCount": 15,
-          "directPagesLogged": 510,
-          "equivalentPagesLogged": 0,
-          "totalPagesLogged": 510,
-          "printLogsCount": 15,
-          "percentLogsCount": 0,
-          "bookTotalPages": null,
-          "latestProgress": "350 - 496 (Completed)",
-          "isFinished": true,
-          "lastReadDate": "2026-12-04",
-          "lastReadDayNumber": 15,
-          "lastReadSeq": 7,
-          "reflections": [
-            {
-              "dayNumber": 1,
-              "date": "2026-11-20",
-              "text": "Yet to understand what Vidya’s Halloween outfit was"
-            },
-            {
-              "dayNumber": 7,
-              "date": "2026-11-26",
-              "text": "i now understand the Vidya’s costume"
-            },
-            {
-              "dayNumber": 15,
-              "date": "2026-12-04",
-              "text": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
-            }
-          ]
-        }
-      ],
-      "checkIns": [
-        {
-          "id": "you-38-2026-12-27-9",
-          "seq": 9,
-          "dayNumber": 38,
-          "allDays": [
-            38
-          ],
-          "date": "2026-12-27",
-          "postedDate": "2026-12-28",
-          "actDate": "2026-12-27",
-          "time": "12:51 PM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "150 - 165",
-                "type": "pages",
-                "start": 150,
-                "end": 165,
-                "delta": 16,
-                "pagesCount": 16,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 16,
-          "equivalentPagesCount": 0,
-          "pagesCount": 16
-        },
-        {
-          "id": "you-37-2026-12-26-8",
-          "seq": 8,
-          "dayNumber": 37,
-          "allDays": [
-            37
-          ],
-          "date": "2026-12-26",
-          "postedDate": "2026-12-28",
-          "actDate": "2026-12-26",
-          "time": "12:50 PM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "140 - 150",
-                "type": "pages",
-                "start": 140,
-                "end": 150,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-36-2026-12-25-7",
-          "seq": 7,
-          "dayNumber": 36,
-          "allDays": [
-            36
-          ],
-          "date": "2026-12-25",
-          "postedDate": "2026-12-26",
-          "actDate": "2026-12-25",
-          "time": "8:54 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "130 - 140",
-                "type": "pages",
-                "start": 130,
-                "end": 140,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-35-2026-12-24-6",
-          "seq": 6,
-          "dayNumber": 35,
-          "allDays": [
-            35
-          ],
-          "date": "2026-12-24",
-          "postedDate": "2026-12-26",
-          "actDate": "2026-12-24",
-          "time": "8:54 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "120 - 130",
-                "type": "pages",
-                "start": 120,
-                "end": 130,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-34-2026-12-23-5",
-          "seq": 5,
-          "dayNumber": 34,
-          "allDays": [
-            34
-          ],
-          "date": "2026-12-23",
-          "postedDate": "2026-12-24",
-          "actDate": "2026-12-23",
-          "time": "4:06 PM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "115 - 120",
-                "type": "pages",
-                "start": 115,
-                "end": 120,
-                "delta": 6,
-                "pagesCount": 6,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 6,
-          "equivalentPagesCount": 0,
-          "pagesCount": 6
-        },
-        {
-          "id": "you-33-2026-12-22-4",
-          "seq": 4,
-          "dayNumber": 33,
-          "allDays": [
-            33
-          ],
-          "date": "2026-12-22",
-          "postedDate": "2026-12-24",
-          "actDate": "2026-12-22",
-          "time": "10:51 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "110 - 115",
-                "type": "pages",
-                "start": 110,
-                "end": 115,
-                "delta": 6,
-                "pagesCount": 6,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 6,
-          "equivalentPagesCount": 0,
-          "pagesCount": 6
-        },
-        {
-          "id": "you-32-2026-12-21-3",
-          "seq": 3,
-          "dayNumber": 32,
-          "allDays": [
-            32
-          ],
-          "date": "2026-12-21",
-          "postedDate": "2026-12-22",
-          "actDate": "2026-12-21",
-          "time": "9:35 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "105 - 110",
-                "type": "pages",
-                "start": 105,
-                "end": 110,
-                "delta": 6,
-                "pagesCount": 6,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 6,
-          "equivalentPagesCount": 0,
-          "pagesCount": 6
-        },
-        {
-          "id": "you-31-2026-12-20-2",
-          "seq": 2,
-          "dayNumber": 31,
-          "allDays": [
-            31
-          ],
-          "date": "2026-12-20",
-          "postedDate": "2026-12-22",
-          "actDate": "2026-12-20",
-          "time": "9:34 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "100 - 105",
-                "type": "pages",
-                "start": 100,
-                "end": 105,
-                "delta": 6,
-                "pagesCount": 6,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 6,
-          "equivalentPagesCount": 0,
-          "pagesCount": 6
-        },
-        {
-          "id": "you-30-2026-12-19-1",
-          "seq": 1,
-          "dayNumber": 30,
-          "allDays": [
-            30
-          ],
-          "date": "2026-12-19",
-          "postedDate": "2026-12-20",
-          "actDate": "2026-12-19",
-          "time": "9:26 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "90 - 100",
-                "type": "pages",
-                "start": 90,
-                "end": 100,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-29-2026-12-18-0",
-          "seq": 0,
-          "dayNumber": 29,
-          "allDays": [
-            29
-          ],
-          "date": "2026-12-18",
-          "postedDate": "2026-12-20",
-          "actDate": "2026-12-18",
-          "time": "9:24 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "85 - 90",
-                "type": "pages",
-                "start": 85,
-                "end": 90,
-                "delta": 6,
-                "pagesCount": 6,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 6,
-          "equivalentPagesCount": 0,
-          "pagesCount": 6
-        },
-        {
-          "id": "you-28-2026-12-17-8",
-          "seq": 8,
-          "dayNumber": 28,
-          "allDays": [
-            28
-          ],
-          "date": "2026-12-17",
-          "postedDate": "2026-12-19",
-          "actDate": "2026-12-17",
-          "time": "8:49 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "70 - 85",
-                "type": "pages",
-                "start": 70,
-                "end": 85,
-                "delta": 16,
-                "pagesCount": 16,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 16,
-          "equivalentPagesCount": 0,
-          "pagesCount": 16
-        },
-        {
-          "id": "you-27-2026-12-16-7",
-          "seq": 7,
-          "dayNumber": 27,
-          "allDays": [
-            27
-          ],
-          "date": "2026-12-16",
-          "postedDate": "2026-12-18",
-          "actDate": "2026-12-16",
-          "time": "3:24 PM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "50 - 70",
-                "type": "pages",
-                "start": 50,
-                "end": 70,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 21,
-          "equivalentPagesCount": 0,
-          "pagesCount": 21
-        },
-        {
-          "id": "you-26-2026-12-15-6",
-          "seq": 6,
-          "dayNumber": 26,
-          "allDays": [
-            26
-          ],
-          "date": "2026-12-15",
-          "postedDate": "2026-12-16",
-          "actDate": "2026-12-15",
-          "time": "4:12 PM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "35 - 50",
-                "type": "pages",
-                "start": 35,
-                "end": 50,
-                "delta": 16,
-                "pagesCount": 16,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 16,
-          "equivalentPagesCount": 0,
-          "pagesCount": 16
-        },
-        {
-          "id": "you-25-2026-12-14-5",
-          "seq": 5,
-          "dayNumber": 25,
-          "allDays": [
-            25
-          ],
-          "date": "2026-12-14",
-          "postedDate": "2026-12-15",
-          "actDate": "2026-12-14",
-          "time": "1:50 PM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "25 - 35",
-                "type": "pages",
-                "start": 25,
-                "end": 35,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-24-2026-12-13-4",
-          "seq": 4,
-          "dayNumber": 24,
-          "allDays": [
-            24
-          ],
-          "date": "2026-12-13",
-          "postedDate": "2026-12-14",
-          "actDate": "2026-12-13",
-          "time": "9:06 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "15 - 25",
-                "type": "pages",
-                "start": 15,
-                "end": 25,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-23-2026-12-12-3",
-          "seq": 3,
-          "dayNumber": 23,
-          "allDays": [
-            23
-          ],
-          "date": "2026-12-12",
-          "postedDate": "2026-12-13",
-          "actDate": "2026-12-12",
-          "time": "12:43 AM",
-          "books": [
-            {
-              "title": "Crime and Punishment",
-              "author": "Fyodor Dostoyevsky",
-              "progress": {
-                "raw": "0 - 15",
-                "type": "pages",
-                "start": 0,
-                "end": 15,
-                "delta": 15,
-                "pagesCount": 15,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 15,
-          "equivalentPagesCount": 0,
-          "pagesCount": 15
-        },
-        {
-          "id": "you-22-2026-12-11-2",
-          "seq": 2,
-          "dayNumber": 22,
-          "allDays": [
-            22
-          ],
-          "date": "2026-12-11",
-          "postedDate": "2026-12-11",
-          "actDate": "2026-12-11",
-          "time": "8:09 PM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "200 - 330 (Completed)",
-                "type": "pages",
-                "start": 200,
-                "end": 330,
-                "delta": 131,
-                "pagesCount": 131,
-                "isFinished": true
-              },
-              "reflection": "didn’t hate it but sorta tired of the poor india villagers trope by Indian authors these days but I guess that’s the ones that actually get any western award recognition also. 6/10"
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 131,
-          "equivalentPagesCount": 0,
-          "pagesCount": 131
-        },
-        {
-          "id": "you-21-2026-12-10-1",
-          "seq": 1,
-          "dayNumber": 21,
-          "allDays": [
-            21
-          ],
-          "date": "2026-12-10",
-          "postedDate": "2026-12-11",
-          "actDate": "2026-12-10",
-          "time": "1:34 PM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "160 - 200",
-                "type": "pages",
-                "start": 160,
-                "end": 200,
-                "delta": 41,
-                "pagesCount": 41,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 41,
-          "equivalentPagesCount": 0,
-          "pagesCount": 41
-        },
-        {
-          "id": "you-20-2026-12-09-0",
-          "seq": 0,
-          "dayNumber": 20,
-          "allDays": [
-            20
-          ],
-          "date": "2026-12-09",
-          "postedDate": "2026-12-10",
-          "actDate": "2026-12-09",
-          "time": "11:22 AM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "110 - 160",
-                "type": "pages",
-                "start": 110,
-                "end": 160,
-                "delta": 51,
-                "pagesCount": 51,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 51,
-          "equivalentPagesCount": 0,
-          "pagesCount": 51
-        },
-        {
-          "id": "you-19-2026-12-08-2",
-          "seq": 2,
-          "dayNumber": 19,
-          "allDays": [
-            19
-          ],
-          "date": "2026-12-08",
-          "postedDate": "2026-12-09",
-          "actDate": "2026-12-08",
-          "time": "9:52 AM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "60 - 110",
-                "type": "pages",
-                "start": 60,
-                "end": 110,
-                "delta": 51,
-                "pagesCount": 51,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 51,
-          "equivalentPagesCount": 0,
-          "pagesCount": 51
-        },
-        {
-          "id": "you-18-2026-12-07-1",
-          "seq": 1,
-          "dayNumber": 18,
-          "allDays": [
-            18
-          ],
-          "date": "2026-12-07",
-          "postedDate": "2026-12-08",
-          "actDate": "2026-12-07",
-          "time": "9:50 AM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "50 - 60",
-                "type": "pages",
-                "start": 50,
-                "end": 60,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 11,
-          "equivalentPagesCount": 0,
-          "pagesCount": 11
-        },
-        {
-          "id": "you-17-2026-12-06-0",
-          "seq": 0,
-          "dayNumber": 17,
-          "allDays": [
-            17
-          ],
-          "date": "2026-12-06",
-          "postedDate": "2026-12-07",
-          "actDate": "2026-12-06",
-          "time": "9:48 AM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "5 - 50",
-                "type": "pages",
-                "start": 5,
-                "end": 50,
-                "delta": 46,
-                "pagesCount": 46,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 46,
-          "equivalentPagesCount": 0,
-          "pagesCount": 46
-        },
-        {
-          "id": "you-16-2026-12-05-3",
-          "seq": 3,
-          "dayNumber": 16,
-          "allDays": [
-            16
-          ],
-          "date": "2026-12-05",
-          "postedDate": "2026-12-06",
-          "actDate": "2026-12-05",
-          "time": "9:20 AM",
-          "books": [
-            {
-              "title": "The Bandit Queens",
-              "author": "Parini Shroff",
-              "progress": {
-                "raw": "0 - 5",
-                "type": "pages",
-                "start": 0,
-                "end": 5,
-                "delta": 5,
-                "pagesCount": 5,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 5,
-          "equivalentPagesCount": 0,
-          "pagesCount": 5
-        },
-        {
-          "id": "you-15-2026-12-04-2",
-          "seq": 2,
-          "dayNumber": 15,
-          "allDays": [
-            15
-          ],
-          "date": "2026-12-04",
-          "postedDate": "2026-12-04",
-          "actDate": "2026-12-04",
-          "time": "1:35 PM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "350 - 496 (Completed)",
-                "type": "pages",
-                "start": 350,
-                "end": 496,
-                "delta": 147,
-                "pagesCount": 147,
-                "isFinished": true
-              },
-              "reflection": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 147,
-          "equivalentPagesCount": 0,
-          "pagesCount": 147
-        },
-        {
-          "id": "you-14-2026-12-03-1",
-          "seq": 1,
-          "dayNumber": 14,
-          "allDays": [
-            14
-          ],
-          "date": "2026-12-03",
-          "postedDate": "2026-12-04",
-          "actDate": "2026-12-03",
-          "time": "1:19 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "290 - 350",
-                "type": "pages",
-                "start": 290,
-                "end": 350,
-                "delta": 61,
-                "pagesCount": 61,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 61,
-          "equivalentPagesCount": 0,
-          "pagesCount": 61
-        },
-        {
-          "id": "you-13-2026-12-02-0",
-          "seq": 0,
-          "dayNumber": 13,
-          "allDays": [
-            13
-          ],
-          "date": "2026-12-02",
-          "postedDate": "2026-12-03",
-          "actDate": "2026-12-02",
-          "time": "8:42 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "270 - 290",
-                "type": "pages",
-                "start": 270,
-                "end": 290,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 21,
-          "equivalentPagesCount": 0,
-          "pagesCount": 21
-        },
-        {
-          "id": "you-12-2026-12-01-2",
-          "seq": 2,
-          "dayNumber": 12,
-          "allDays": [
-            12
-          ],
-          "date": "2026-12-01",
-          "postedDate": "2026-12-02",
-          "actDate": "2026-12-01",
-          "time": "1:12 PM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "250 - 270",
-                "type": "pages",
-                "start": 250,
-                "end": 270,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 21,
-          "equivalentPagesCount": 0,
-          "pagesCount": 21
-        },
-        {
-          "id": "you-11-2026-11-30-1",
-          "seq": 1,
-          "dayNumber": 11,
-          "allDays": [
-            11
-          ],
-          "date": "2026-11-30",
-          "postedDate": "2026-12-01",
-          "actDate": "2026-11-30",
-          "time": "12:23 PM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "230 - 250",
-                "type": "pages",
-                "start": 230,
-                "end": 250,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 21,
-          "equivalentPagesCount": 0,
-          "pagesCount": 21
-        },
-        {
-          "id": "you-10-2026-11-29-0",
-          "seq": 0,
-          "dayNumber": 10,
-          "allDays": [
-            10
-          ],
-          "date": "2026-11-29",
-          "postedDate": "2026-11-30",
-          "actDate": "2026-11-29",
-          "time": "11:33 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "210 - 230",
-                "type": "pages",
-                "start": 210,
-                "end": 230,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "generalReflection": null,
-          "directPagesCount": 21,
-          "equivalentPagesCount": 0,
-          "pagesCount": 21
-        },
-        {
-          "id": "you-9-2026-11-28-0",
-          "seq": 0,
-          "date": "2026-11-28",
-          "time": "11:23 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "190 - 210",
-                "type": "pages",
-                "start": 190,
-                "end": 210,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-28",
-          "allDays": [
-            9
-          ],
-          "dayNumber": 9,
-          "pagesCount": 21,
-          "postedDate": "2026-11-29",
-          "directPagesCount": 21,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-8-2026-11-27-7",
-          "seq": 7,
-          "date": "2026-11-27",
-          "time": "8:19 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "170 - 190",
-                "type": "pages",
-                "start": 170,
-                "end": 190,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-27",
-          "allDays": [
-            8
-          ],
-          "dayNumber": 8,
-          "pagesCount": 21,
-          "postedDate": "2026-11-28",
-          "directPagesCount": 21,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-7-2026-11-26-6",
-          "seq": 6,
-          "date": "2026-11-26",
-          "time": "10:46 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "140 - 170",
-                "type": "pages",
-                "start": 140,
-                "end": 170,
-                "delta": 31,
-                "pagesCount": 31,
-                "isFinished": false
-              },
-              "reflection": "i now understand the Vidya’s costume"
-            }
-          ],
-          "actDate": "2026-11-26",
-          "allDays": [
-            7
-          ],
-          "dayNumber": 7,
-          "pagesCount": 31,
-          "postedDate": "2026-11-27",
-          "directPagesCount": 31,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-6-2026-11-25-5",
-          "seq": 5,
-          "date": "2026-11-25",
-          "time": "12:05 PM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "110 - 140",
-                "type": "pages",
-                "start": 110,
-                "end": 140,
-                "delta": 31,
-                "pagesCount": 31,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-25",
-          "allDays": [
-            6
-          ],
-          "dayNumber": 6,
-          "pagesCount": 31,
-          "postedDate": "2026-11-26",
-          "directPagesCount": 31,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-5-2026-11-24-4",
-          "seq": 4,
-          "date": "2026-11-24",
-          "time": "8:24 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "80 - 110",
-                "type": "pages",
-                "start": 80,
-                "end": 110,
-                "delta": 31,
-                "pagesCount": 31,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-24",
-          "allDays": [
-            5
-          ],
-          "dayNumber": 5,
-          "pagesCount": 31,
-          "postedDate": "2026-11-25",
-          "directPagesCount": 31,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-4-2026-11-23-3",
-          "seq": 3,
-          "date": "2026-11-23",
-          "time": "1:08 PM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "70 - 80",
-                "type": "pages",
-                "start": 70,
-                "end": 80,
-                "delta": 11,
-                "pagesCount": 11,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-23",
-          "allDays": [
-            4
-          ],
-          "dayNumber": 4,
-          "pagesCount": 11,
-          "postedDate": "2026-11-24",
-          "directPagesCount": 11,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-3-2026-11-22-2",
-          "seq": 2,
-          "date": "2026-11-22",
-          "time": "12:17 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "50 - 70",
-                "type": "pages",
-                "start": 50,
-                "end": 70,
-                "delta": 21,
-                "pagesCount": 21,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-22",
-          "allDays": [
-            3
-          ],
-          "dayNumber": 3,
-          "pagesCount": 21,
-          "postedDate": "2026-11-23",
-          "directPagesCount": 21,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-2-2026-11-21-1",
-          "seq": 1,
-          "date": "2026-11-21",
-          "time": "11:12 PM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "35 - 50",
-                "type": "pages",
-                "start": 35,
-                "end": 50,
-                "delta": 16,
-                "pagesCount": 16,
-                "isFinished": false
-              },
-              "reflection": null
-            }
-          ],
-          "actDate": "2026-11-21",
-          "allDays": [
-            2
-          ],
-          "dayNumber": 2,
-          "pagesCount": 16,
-          "postedDate": "2026-11-21",
-          "directPagesCount": 16,
-          "generalReflection": null,
-          "equivalentPagesCount": 0
-        },
-        {
-          "id": "you-1-2026-11-20-0",
-          "seq": 0,
-          "date": "2026-11-20",
-          "time": "12:22 AM",
-          "books": [
-            {
-              "title": "Going Postal",
-              "author": "Terry Pratchett",
-              "progress": {
-                "raw": "0 - 35",
-                "type": "pages",
-                "start": 0,
-                "end": 35,
-                "delta": 35,
-                "pagesCount": 35,
-                "isFinished": false
-              },
-              "reflection": "Yet to understand what Vidya’s Halloween outfit was"
-            }
-          ],
-          "actDate": "2026-11-20",
-          "allDays": [
-            1
-          ],
-          "dayNumber": 1,
-          "pagesCount": 35,
-          "postedDate": "2026-11-21",
-          "directPagesCount": 35,
           "generalReflection": null,
           "equivalentPagesCount": 0
         }
@@ -68339,18 +68471,18 @@
       "readersCount": 7,
       "readers": [
         {
+          "id": "shreya-chakravorty",
+          "name": "Shreya",
+          "isFinished": false,
+          "logsCount": 20,
+          "latestProgress": "74-80"
+        },
+        {
           "id": "deepti-kumar",
           "name": "Deepti",
           "isFinished": true,
           "logsCount": 4,
           "latestProgress": "Page 117 - 342 (Completed)"
-        },
-        {
-          "id": "you",
-          "name": "Himavarshith",
-          "isFinished": true,
-          "logsCount": 7,
-          "latestProgress": "200 - 330 (Completed)"
         },
         {
           "id": "girish",
@@ -68360,11 +68492,11 @@
           "latestProgress": "300-335(finished)"
         },
         {
-          "id": "shreya-chakravorty",
-          "name": "Shreya",
-          "isFinished": false,
-          "logsCount": 20,
-          "latestProgress": "74-80"
+          "id": "you",
+          "name": "Himavarshith",
+          "isFinished": true,
+          "logsCount": 7,
+          "latestProgress": "200 - 330 (Completed)"
         },
         {
           "id": "vedika-100",
@@ -68439,17 +68571,6 @@
           "text": "might not finish this one on time"
         },
         {
-          "id": "you-bandit queens-22-2026-12-11",
-          "readerId": "you",
-          "readerName": "Himavarshith",
-          "bookKey": "bandit queens",
-          "bookTitle": "The Bandit Queens",
-          "author": "Parini Shroff",
-          "dayNumber": 22,
-          "date": "2026-12-11",
-          "text": "didn’t hate it but sorta tired of the poor india villagers trope by Indian authors these days but I guess that’s the ones that actually get any western award recognition also. 6/10"
-        },
-        {
           "id": "girish-bandit queens-22-2026-12-11",
           "readerId": "girish",
           "readerName": "Girish",
@@ -68459,6 +68580,17 @@
           "dayNumber": 22,
           "date": "2026-12-11",
           "text": "Some twists in the story keeping me occupied."
+        },
+        {
+          "id": "you-bandit queens-22-2026-12-11",
+          "readerId": "you",
+          "readerName": "Himavarshith",
+          "bookKey": "bandit queens",
+          "bookTitle": "The Bandit Queens",
+          "author": "Parini Shroff",
+          "dayNumber": 22,
+          "date": "2026-12-11",
+          "text": "didn’t hate it but sorta tired of the poor india villagers trope by Indian authors these days but I guess that’s the ones that actually get any western award recognition also. 6/10"
         }
       ]
     },
@@ -68477,18 +68609,18 @@
           "latestProgress": "85% - 100%"
         },
         {
-          "id": "abhi",
-          "name": "Abhi",
-          "isFinished": true,
-          "logsCount": 4,
-          "latestProgress": "178-226 (Finished)"
-        },
-        {
           "id": "91-861-964-6847",
           "name": "Pratishtha",
           "isFinished": false,
           "logsCount": 2,
           "latestProgress": "25-48"
+        },
+        {
+          "id": "abhi",
+          "name": "Abhi",
+          "isFinished": true,
+          "logsCount": 4,
+          "latestProgress": "178-226 (Finished)"
         },
         {
           "id": "karthick",
@@ -68544,24 +68676,24 @@
     },
     {
       "key": "belonging a journey of love",
-      "title": "Belonging, a journey of love",
+      "title": "Belonging: A Journey of Love",
       "author": "Sonia Gandhi",
       "genre": "Literary & Contemporary Fiction",
       "readersCount": 4,
       "readers": [
-        {
-          "id": "girish",
-          "name": "Girish",
-          "isFinished": false,
-          "logsCount": 40,
-          "latestProgress": "380-400"
-        },
         {
           "id": "91-99678-35094",
           "name": "Sharayu",
           "isFinished": true,
           "logsCount": 18,
           "latestProgress": "401-544 (finished)"
+        },
+        {
+          "id": "girish",
+          "name": "Girish",
+          "isFinished": false,
+          "logsCount": 40,
+          "latestProgress": "380-400"
         },
         {
           "id": "91-98995-82074",
@@ -68589,7 +68721,7 @@
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 15,
           "date": "2026-12-04",
@@ -68600,7 +68732,7 @@
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 12,
           "date": "2026-12-01",
@@ -68611,40 +68743,40 @@
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 11,
           "date": "2026-11-30",
           "text": "Sonia, the homemaker putting forth her observations about elections, operation bluestar, sanjay's death and Mrs. Gandhi's assassination. Chills while reading those moments being recreated in her book."
         },
         {
-          "id": "girish-belonging a journey of love-10-2026-11-29",
-          "readerId": "girish",
-          "readerName": "Girish",
-          "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
-          "author": "Sonia Gandhi",
-          "dayNumber": 10,
-          "date": "2026-11-29",
-          "text": "Even Sonia didn’t escape Indian household’s expectations from women. Still feeling amused by how simple their personal life was."
-        },
-        {
           "id": "91-99678-35094-belonging a journey of love-10-2026-11-29",
           "readerId": "91-99678-35094",
           "readerName": "Sharayu",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 10,
           "date": "2026-11-29",
           "text": "Sonia becoming more Indianised in her mannerisms and having no qualms about it. It's a wonder that she has been able to write so clearly about her transitions into the Indian ways."
         },
         {
+          "id": "girish-belonging a journey of love-10-2026-11-29",
+          "readerId": "girish",
+          "readerName": "Girish",
+          "bookKey": "belonging a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
+          "author": "Sonia Gandhi",
+          "dayNumber": 10,
+          "date": "2026-11-29",
+          "text": "Even Sonia didn’t escape Indian household’s expectations from women. Still feeling amused by how simple their personal life was."
+        },
+        {
           "id": "91-98995-82074-belonging a journey of love-10-2026-11-29",
           "readerId": "91-98995-82074",
           "readerName": "Tanya",
           "bookKey": "belonging a journey of love",
-          "bookTitle": "Belonging, a journey of love",
+          "bookTitle": "Belonging: A Journey of Love",
           "author": "Sonia Gandhi",
           "dayNumber": 10,
           "date": "2026-11-29",
@@ -68919,24 +69051,24 @@
     },
     {
       "key": "perfume the story of a murderer",
-      "title": "Perfume: The story of a murderer",
-      "author": "Patrick Suskind",
+      "title": "Perfume: The Story of a Murderer",
+      "author": "Patrick Süskind",
       "genre": "Mystery & Thriller",
       "readersCount": 2,
       "readers": [
-        {
-          "id": "91-96405-78072",
-          "name": "Adil",
-          "isFinished": true,
-          "logsCount": 2,
-          "latestProgress": "66-100% (fin.)"
-        },
         {
           "id": "91-861-964-6847",
           "name": "Pratishtha",
           "isFinished": false,
           "logsCount": 32,
           "latestProgress": "Paused"
+        },
+        {
+          "id": "91-96405-78072",
+          "name": "Adil",
+          "isFinished": true,
+          "logsCount": 2,
+          "latestProgress": "66-100% (fin.)"
         }
       ],
       "checkInsCount": 34,
@@ -68950,8 +69082,8 @@
           "readerId": "91-96405-78072",
           "readerName": "Adil",
           "bookKey": "perfume the story of a murderer",
-          "bookTitle": "Perfume: The story of a murderer",
-          "author": "Patrick Suskind",
+          "bookTitle": "Perfume: The Story of a Murderer",
+          "author": "Patrick Süskind",
           "dayNumber": 6,
           "date": "2026-11-25",
           "text": "booktok delivered with this one, kept me hooked throughout"
@@ -68966,18 +69098,18 @@
       "readersCount": 2,
       "readers": [
         {
-          "id": "abhi",
-          "name": "Abhi",
-          "isFinished": false,
-          "logsCount": 1,
-          "latestProgress": "01-19"
-        },
-        {
           "id": "91-99676-97694",
           "name": "Ratna",
           "isFinished": true,
           "logsCount": 25,
           "latestProgress": "166 to 195 (completed ✌)"
+        },
+        {
+          "id": "abhi",
+          "name": "Abhi",
+          "isFinished": false,
+          "logsCount": 1,
+          "latestProgress": "01-19"
         }
       ],
       "checkInsCount": 26,
@@ -69007,6 +69139,47 @@
           "dayNumber": 15,
           "date": "2026-12-04",
           "text": "I can see y ppl like this book. It's a really emotionally intimate look at the author's life. Damn the psychiatrist here also functions as her therapist for short durations. Quite rare to see a person wield both roles. Apparently it's common in Korea but rare in India due to shortage of psychiatrists and high caseloads here."
+        }
+      ]
+    },
+    {
+      "key": "crime and punishment",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoyevsky",
+      "genre": "Classics & World Lit",
+      "readersCount": 2,
+      "readers": [
+        {
+          "id": "you",
+          "name": "Himavarshith",
+          "isFinished": false,
+          "logsCount": 20,
+          "latestProgress": "182 - 190"
+        },
+        {
+          "id": "91-97701-54430",
+          "name": "Kavya",
+          "isFinished": false,
+          "logsCount": 2,
+          "latestProgress": "9 to 12"
+        }
+      ],
+      "checkInsCount": 22,
+      "printLogsCount": 22,
+      "percentLogsCount": 0,
+      "totalPagesLogged": 221,
+      "completionsCount": 0,
+      "reflections": [
+        {
+          "id": "91-97701-54430-crime and punishment-7-2026-11-27",
+          "readerId": "91-97701-54430",
+          "readerName": "Kavya",
+          "bookKey": "crime and punishment",
+          "bookTitle": "Crime and Punishment",
+          "author": "Fyodor Dostoyevsky",
+          "dayNumber": 7,
+          "date": "2026-11-27",
+          "text": "Recently, a non reader friend surprisingly, recommended Fyodor Dostoevsky.I've never read him, but I'm curious to understand what makes his writing so profound. Though I've always wondered if some of the hype also comes from the intellectual image associated with reading him. No offence to his admirers... perhaps it's time I find out for myself and (should probably pick it up instead of judging🥲)"
         }
       ]
     },
@@ -69059,47 +69232,6 @@
           "dayNumber": 2,
           "date": "2026-11-20",
           "text": "Day: 1"
-        }
-      ]
-    },
-    {
-      "key": "crime and punishment",
-      "title": "Crime and Punishment",
-      "author": "Fyodor Dostoyevsky",
-      "genre": "Classics & World Lit",
-      "readersCount": 2,
-      "readers": [
-        {
-          "id": "you",
-          "name": "Himavarshith",
-          "isFinished": false,
-          "logsCount": 16,
-          "latestProgress": "150 - 165"
-        },
-        {
-          "id": "91-97701-54430",
-          "name": "Kavya",
-          "isFinished": false,
-          "logsCount": 2,
-          "latestProgress": "9 to 12"
-        }
-      ],
-      "checkInsCount": 18,
-      "printLogsCount": 18,
-      "percentLogsCount": 0,
-      "totalPagesLogged": 192,
-      "completionsCount": 0,
-      "reflections": [
-        {
-          "id": "91-97701-54430-crime and punishment-7-2026-11-27",
-          "readerId": "91-97701-54430",
-          "readerName": "Kavya",
-          "bookKey": "crime and punishment",
-          "bookTitle": "Crime and Punishment",
-          "author": "Fyodor Dostoyevsky",
-          "dayNumber": 7,
-          "date": "2026-11-27",
-          "text": "Recently, a non reader friend surprisingly, recommended Fyodor Dostoevsky.I've never read him, but I'm curious to understand what makes his writing so profound. Though I've always wondered if some of the hype also comes from the intellectual image associated with reading him. No offence to his admirers... perhaps it's time I find out for myself and (should probably pick it up instead of judging🥲)"
         }
       ]
     },
@@ -78365,17 +78497,6 @@
       "text": "Some truly fascinating stuff. Just when I thought the pacing was too slow, it started to speed up."
     },
     {
-      "id": "vaishnavi-hyper adaptive-41-2026-12-30",
-      "readerId": "vaishnavi",
-      "readerName": "Vaishnavi",
-      "bookKey": "hyper adaptive",
-      "bookTitle": "Hyper Adaptive",
-      "author": "Melissa M Reeves",
-      "dayNumber": 41,
-      "date": "2026-12-30",
-      "text": "Finished Books: 4 Total Pages: 1718"
-    },
-    {
       "id": "91-99678-35094-delimitation debate the union and its states published-41-2026-12-30",
       "readerId": "91-99678-35094",
       "readerName": "Sharayu",
@@ -78385,6 +78506,17 @@
       "dayNumber": 41,
       "date": "2026-12-30",
       "text": "An introduction by Varghese George begins with the 2014 victory with emergence of new set of principles for the nation state. This kind of re-litigation of the origin story for India with its organising principles challenges the idea of nationhood. The book is definitely a good start."
+    },
+    {
+      "id": "vaishnavi-hyper adaptive-41-2026-12-30",
+      "readerId": "vaishnavi",
+      "readerName": "Vaishnavi",
+      "bookKey": "hyper adaptive",
+      "bookTitle": "Hyper Adaptive",
+      "author": "Melissa M Reeves",
+      "dayNumber": 41,
+      "date": "2026-12-30",
+      "text": "Finished Books: 4 Total Pages: 1718"
     },
     {
       "id": "91-63660-97776-royal assassin-40-2026-12-29",
@@ -78398,17 +78530,6 @@
       "text": "Ever since I started working, I've not had this amount of consistency. I still read everyday, but 100+ pages a day was a pipe dream. This makes me happy. But also sad because in 3 days my vacation will be over and I'll be back grinding next week"
     },
     {
-      "id": "vaishnavi-hyper adaptive-40-2026-12-29",
-      "readerId": "vaishnavi",
-      "readerName": "Vaishnavi",
-      "bookKey": "hyper adaptive",
-      "bookTitle": "Hyper Adaptive",
-      "author": "Melissa M Reeves",
-      "dayNumber": 40,
-      "date": "2026-12-29",
-      "text": "This is a bit too MBA for me ;_; Finished Books: 4 Total Pages: 1718"
-    },
-    {
       "id": "91-861-964-6847-my sister the serial killer-40-2026-12-29",
       "readerId": "91-861-964-6847",
       "readerName": "Pratishtha",
@@ -78418,6 +78539,28 @@
       "dayNumber": 40,
       "date": "2026-12-29",
       "text": "Why should her hands pbe clean, while mine become more and more stained?"
+    },
+    {
+      "id": "91-99678-35094-early indians the story of our ancestors and where we came from-40-2026-12-29",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "early indians the story of our ancestors and where we came from",
+      "bookTitle": "Early Indians: The Story of Our Ancestors and Where We Came From",
+      "author": "Tony Joseph",
+      "dayNumber": 40,
+      "date": "2026-12-29",
+      "text": "Fascinating insights into the proto-dravidian and austroasiatic language speakers, their travel routes and the genius of our civilization where all have mingled and contributed to this civilization we call Indian. We are all Indians and we are all migrants."
+    },
+    {
+      "id": "vaishnavi-hyper adaptive-40-2026-12-29",
+      "readerId": "vaishnavi",
+      "readerName": "Vaishnavi",
+      "bookKey": "hyper adaptive",
+      "bookTitle": "Hyper Adaptive",
+      "author": "Melissa M Reeves",
+      "dayNumber": 40,
+      "date": "2026-12-29",
+      "text": "This is a bit too MBA for me ;_; Finished Books: 4 Total Pages: 1718"
     },
     {
       "id": "91-94804-30275-murder of roger ackroyd-40-2026-12-29",
@@ -78431,15 +78574,15 @@
       "text": "Well, a musing rather... Chapter 4, and finally the titular murder happens. It felt reminiscent of the movie RRR, when the title card came on like an hour into the film. 😛"
     },
     {
-      "id": "91-99678-35094-early indians the story of our ancestors and where we came from-40-2026-12-29",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "early indians the story of our ancestors and where we came from",
-      "bookTitle": "Early Indians: The Story of Our Ancestors and Where We Came From",
-      "author": "Tony Joseph",
-      "dayNumber": 40,
-      "date": "2026-12-29",
-      "text": "Fascinating insights into the proto-dravidian and austroasiatic language speakers, their travel routes and the genius of our civilization where all have mingled and contributed to this civilization we call Indian. We are all Indians and we are all migrants."
+      "id": "91-99676-97694-wedding people-39-2026-12-28",
+      "readerId": "91-99676-97694",
+      "readerName": "Ratna",
+      "bookKey": "wedding people",
+      "bookTitle": "The Wedding People",
+      "author": "Alison Espach",
+      "dayNumber": 39,
+      "date": "2026-12-28",
+      "text": "Mood change, genre change for the last week of the year!"
     },
     {
       "id": "vaishnavi-hyper adaptive-39-2026-12-28",
@@ -78464,17 +78607,6 @@
       "text": "Very comprehensive handbook for developers and if you wanted to know what the deal is with all those cookie banners on websites. Finished Books: 4 Total Pages: 1718"
     },
     {
-      "id": "91-99676-97694-wedding people-39-2026-12-28",
-      "readerId": "91-99676-97694",
-      "readerName": "Ratna",
-      "bookKey": "wedding people",
-      "bookTitle": "The Wedding People",
-      "author": "Alison Espach",
-      "dayNumber": 39,
-      "date": "2026-12-28",
-      "text": "Mood change, genre change for the last week of the year!"
-    },
-    {
       "id": "91-88677-01816-nightingale-39-2026-12-28",
       "readerId": "91-88677-01816",
       "readerName": "Shreya",
@@ -78497,17 +78629,6 @@
       "text": "Man couldn't read much today. Was hoping to read more but things kept happening. Sigh. Anyway I read the first 127 pages around 1.5 yrs ago but am picking it up again. Very interesting concept. The author , a psychologist who studied morality, says we have 6 different basic \"flavours\" of moral categories like care/harm, fairness/cheating, loyalty/betrayal, sanctity/degradation, liberty/ oppression and authority/subversion and that different groups of ppl empathize with different moral \"flavours\" like how different cuisines focus on different culinary flavours, leading to quite distinct political and religious outcomes."
     },
     {
-      "id": "vaishnavi-design for privacy-38-2026-12-27",
-      "readerId": "vaishnavi",
-      "readerName": "Vaishnavi",
-      "bookKey": "design for privacy",
-      "bookTitle": "Design For Privacy",
-      "author": "Robert Stribley",
-      "dayNumber": 38,
-      "date": "2026-12-27",
-      "text": "Today we read how to avoid dark patterns 😩 Finished Books: 3 Total Pages: 1458"
-    },
-    {
       "id": "91-99676-97694-i want to die but i want to eat tteokbokki-38-2026-12-27",
       "readerId": "91-99676-97694",
       "readerName": "Ratna",
@@ -78528,6 +78649,17 @@
       "dayNumber": 38,
       "date": "2026-12-27",
       "text": "The way some women so willingly compromised every ounce of themselves in the name of building a life for themselves that they didn’t enjoy."
+    },
+    {
+      "id": "vaishnavi-design for privacy-38-2026-12-27",
+      "readerId": "vaishnavi",
+      "readerName": "Vaishnavi",
+      "bookKey": "design for privacy",
+      "bookTitle": "Design For Privacy",
+      "author": "Robert Stribley",
+      "dayNumber": 38,
+      "date": "2026-12-27",
+      "text": "Today we read how to avoid dark patterns 😩 Finished Books: 3 Total Pages: 1458"
     },
     {
       "id": "abhi-katabasis-37-2026-12-27",
@@ -78662,6 +78794,17 @@
       "text": "This book looks so daunting I feel like I'll have more sleepless nights than when I read the horror book. Finished Books: 3 Total Pages: 1458"
     },
     {
+      "id": "91-99678-35094-early indians the story of our ancestors and where we came from-34-2026-12-23",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "early indians the story of our ancestors and where we came from",
+      "bookTitle": "Early Indians: The Story of Our Ancestors and Where We Came From",
+      "author": "Tony Joseph",
+      "dayNumber": 34,
+      "date": "2026-12-23",
+      "text": "We are all migrants, and we are all mixed!"
+    },
+    {
       "id": "vaishnavi-incorruptible-34-2026-12-23",
       "readerId": "vaishnavi",
       "readerName": "Vaishnavi",
@@ -78682,17 +78825,6 @@
       "dayNumber": 34,
       "date": "2026-12-23",
       "text": "I left a few pages in the end because I was reading through most of the resources at the end of the book. Lots of great bookmarks. Finished Books: 3 Total Pages: 1458"
-    },
-    {
-      "id": "91-99678-35094-early indians the story of our ancestors and where we came from-34-2026-12-23",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "early indians the story of our ancestors and where we came from",
-      "bookTitle": "Early Indians: The Story of Our Ancestors and Where We Came From",
-      "author": "Tony Joseph",
-      "dayNumber": 34,
-      "date": "2026-12-23",
-      "text": "We are all migrants, and we are all mixed!"
     },
     {
       "id": "saye-sharan-utl-bunny-18-2026-12-23",
@@ -78739,17 +78871,6 @@
       "text": "Going real slow with this one"
     },
     {
-      "id": "abhi-drive your plow over the bones of the dead-32-2026-12-21",
-      "readerId": "abhi",
-      "readerName": "Abhi",
-      "bookKey": "drive your plow over the bones of the dead",
-      "bookTitle": "Drive your plough over the Bones of the Dead",
-      "author": "Olga Tokarczuk",
-      "dayNumber": 32,
-      "date": "2026-12-21",
-      "text": "Good book. Can't wait to discuss it."
-    },
-    {
       "id": "91-63660-97776-assassins apprentice-32-2026-12-21",
       "readerId": "91-63660-97776",
       "readerName": "Mohit",
@@ -78770,6 +78891,17 @@
       "dayNumber": 32,
       "date": "2026-12-21",
       "text": "What a remarkable book. Yaa Gyasi's writing is so poetic and so wise."
+    },
+    {
+      "id": "abhi-drive your plow over the bones of the dead-32-2026-12-21",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "drive your plow over the bones of the dead",
+      "bookTitle": "Drive your plough over the Bones of the Dead",
+      "author": "Olga Tokarczuk",
+      "dayNumber": 32,
+      "date": "2026-12-21",
+      "text": "Good book. Can't wait to discuss it."
     },
     {
       "id": "91-96649-11561-three men in a boat-32-2026-12-21",
@@ -78838,17 +78970,6 @@
       "text": "attached audio with a voice note on the book"
     },
     {
-      "id": "91-96405-78072-bhagvad gita vyasa edition-30-2026-12-19",
-      "readerId": "91-96405-78072",
-      "readerName": "Adil",
-      "bookKey": "bhagvad gita vyasa edition",
-      "bookTitle": "Bhagvad Gita, Vyasa Edition (anonymous author)",
-      "author": "",
-      "dayNumber": 30,
-      "date": "2026-12-19",
-      "text": "had some interesting ideas based on parallels between this and the other book on emotions I'm reading atlas of heart which I wanted to capture in a memo (wrote after a long time – https://tbcs.substack.com/p/evolution-of-emotion do give it a read if you have the time :))"
-    },
-    {
       "id": "91-63660-97776-assassins apprentice-30-2026-12-19",
       "readerId": "91-63660-97776",
       "readerName": "Mohit",
@@ -78858,6 +78979,17 @@
       "dayNumber": 30,
       "date": "2026-12-19",
       "text": "Here we gooo"
+    },
+    {
+      "id": "91-96405-78072-bhagvad gita vyasa edition-30-2026-12-19",
+      "readerId": "91-96405-78072",
+      "readerName": "Adil",
+      "bookKey": "bhagvad gita vyasa edition",
+      "bookTitle": "Bhagvad Gita, Vyasa Edition (anonymous author)",
+      "author": "",
+      "dayNumber": 30,
+      "date": "2026-12-19",
+      "text": "had some interesting ideas based on parallels between this and the other book on emotions I'm reading atlas of heart which I wanted to capture in a memo (wrote after a long time – https://tbcs.substack.com/p/evolution-of-emotion do give it a read if you have the time :))"
     },
     {
       "id": "91-96649-11561-man and his symbols-30-2026-12-19",
@@ -78904,17 +79036,6 @@
       "text": "The way Amrita writes...so intense yet endearing"
     },
     {
-      "id": "abhi-this substack article https benthams substack com p most people are inconsistent on animals-29-2026-12-18",
-      "readerId": "abhi",
-      "readerName": "Abhi",
-      "bookKey": "this substack article https benthams substack com p most people are inconsistent on animals",
-      "bookTitle": "This substack article, https://benthams.substack.com/p/most-people-are-inconsistent-on-animals",
-      "author": "",
-      "dayNumber": 29,
-      "date": "2026-12-18",
-      "text": "Decided to read this to reaffirm my negative utilitarian views on natural \"acceptable\" suffering amongst non human fauna."
-    },
-    {
       "id": "91-63660-97776-fine balance-29-2026-12-18",
       "readerId": "91-63660-97776",
       "readerName": "Mohit",
@@ -78924,6 +79045,17 @@
       "dayNumber": 29,
       "date": "2026-12-18",
       "text": "I have so many thoughts. I am not sure if I like it or not. It's possibly one of the most miserable books I've read in a long time. I think there were so many ideas, themes, and politics crammed into this book along with many problems from one of the worst times of our country (some of which I had to Google and verify, they sounded too exaggerated to be true!) But my inner critic is coming out and I wish this book slowed down and let me sulk in silence of what I just read."
+    },
+    {
+      "id": "abhi-this substack article https benthams substack com p most people are inconsistent on animals-29-2026-12-18",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "this substack article https benthams substack com p most people are inconsistent on animals",
+      "bookTitle": "This substack article, https://benthams.substack.com/p/most-people-are-inconsistent-on-animals",
+      "author": "",
+      "dayNumber": 29,
+      "date": "2026-12-18",
+      "text": "Decided to read this to reaffirm my negative utilitarian views on natural \"acceptable\" suffering amongst non human fauna."
     },
     {
       "id": "saye-sharan-utl-bunny-14-2026-12-18",
@@ -79069,17 +79201,6 @@
       "text": "The biggest issue remains unresolved and I'm dissatisfied."
     },
     {
-      "id": "vaishnavi-incorruptible-26-2026-12-15",
-      "readerId": "vaishnavi",
-      "readerName": "Vaishnavi",
-      "bookKey": "incorruptible",
-      "bookTitle": "Incorruptible",
-      "author": "Eric Ries",
-      "dayNumber": 26,
-      "date": "2026-12-15",
-      "text": "I think this book asks a very hard question that sparks some dissonance. Good change and deliberation comes through that kind of dissonance. Finished Books: 1 Total Pages: 758"
-    },
-    {
       "id": "91-99676-97694-yesteryear-26-2026-12-15",
       "readerId": "91-99676-97694",
       "readerName": "Ratna",
@@ -79089,17 +79210,6 @@
       "dayNumber": 26,
       "date": "2026-12-15",
       "text": "Felt like I was going through a lull in my reading. Picked up Book 3 to liven things up 🤞"
-    },
-    {
-      "id": "91-96649-11561-man and his symbols-26-2026-12-15",
-      "readerId": "91-96649-11561",
-      "readerName": "Paras",
-      "bookKey": "man and his symbols",
-      "bookTitle": "Man and his symbols",
-      "author": "Carl Jung",
-      "dayNumber": 26,
-      "date": "2026-12-15",
-      "text": "Enjoyed the introduction, looking forward"
     },
     {
       "id": "girish-bandit queens-26-2026-12-15",
@@ -79113,6 +79223,28 @@
       "text": "Skimming through. This felt a bit like a soap opera of literature. No further comments."
     },
     {
+      "id": "vaishnavi-incorruptible-26-2026-12-15",
+      "readerId": "vaishnavi",
+      "readerName": "Vaishnavi",
+      "bookKey": "incorruptible",
+      "bookTitle": "Incorruptible",
+      "author": "Eric Ries",
+      "dayNumber": 26,
+      "date": "2026-12-15",
+      "text": "I think this book asks a very hard question that sparks some dissonance. Good change and deliberation comes through that kind of dissonance. Finished Books: 1 Total Pages: 758"
+    },
+    {
+      "id": "91-96649-11561-man and his symbols-26-2026-12-15",
+      "readerId": "91-96649-11561",
+      "readerName": "Paras",
+      "bookKey": "man and his symbols",
+      "bookTitle": "Man and his symbols",
+      "author": "Carl Jung",
+      "dayNumber": 26,
+      "date": "2026-12-15",
+      "text": "Enjoyed the introduction, looking forward"
+    },
+    {
       "id": "saye-sharan-utl-remains of the day-11-2026-12-15",
       "readerId": "saye-sharan-utl",
       "readerName": "Saye",
@@ -79122,6 +79254,28 @@
       "dayNumber": 11,
       "date": "2026-12-15",
       "text": "Is our butler in denial or does he truly believe what he’s saying, hopefully there’s more to come"
+    },
+    {
+      "id": "likhitha-satantago-25-2026-12-14",
+      "readerId": "likhitha",
+      "readerName": "Likhitha",
+      "bookKey": "satantago",
+      "bookTitle": "Satantago",
+      "author": "László Krasznahorkai",
+      "dayNumber": 25,
+      "date": "2026-12-14",
+      "text": "Reading this book after midnights, in absolute silence makes me think I can hear the endless rain that haunts their world"
+    },
+    {
+      "id": "girish-bandit queens-25-2026-12-14",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "bandit queens",
+      "bookTitle": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "dayNumber": 25,
+      "date": "2026-12-14",
+      "text": "Skimming through."
     },
     {
       "id": "abhi-night passage sci fi short story-25-2026-12-14",
@@ -79146,26 +79300,15 @@
       "text": "Impossibility is sometimes just a very hard thing that you can figure out. It might be easier to just use it as an excuse to do what everyone else is doing, but if you spend the time to find a solution, it might just be worth it. Finished Books: 1 Total Pages: 758"
     },
     {
-      "id": "girish-bandit queens-25-2026-12-14",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "bandit queens",
-      "bookTitle": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "dayNumber": 25,
-      "date": "2026-12-14",
-      "text": "Skimming through."
-    },
-    {
-      "id": "likhitha-satantago-25-2026-12-14",
+      "id": "likhitha-house of spirits-24-2026-12-13",
       "readerId": "likhitha",
       "readerName": "Likhitha",
-      "bookKey": "satantago",
-      "bookTitle": "Satantago",
-      "author": "László Krasznahorkai",
-      "dayNumber": 25,
-      "date": "2026-12-14",
-      "text": "Reading this book after midnights, in absolute silence makes me think I can hear the endless rain that haunts their world"
+      "bookKey": "house of spirits",
+      "bookTitle": "House of Spirits",
+      "author": "Isabel Allende",
+      "dayNumber": 24,
+      "date": "2026-12-13",
+      "text": "Something’s off, I can’t connect with the writing style. Each time a sentence is reaching brillaince, it falls short."
     },
     {
       "id": "abhi-reasons and persons philosophical treatise-24-2026-12-13",
@@ -79223,17 +79366,6 @@
       "text": "How geography affects political decisions"
     },
     {
-      "id": "likhitha-house of spirits-24-2026-12-13",
-      "readerId": "likhitha",
-      "readerName": "Likhitha",
-      "bookKey": "house of spirits",
-      "bookTitle": "House of Spirits",
-      "author": "Isabel Allende",
-      "dayNumber": 24,
-      "date": "2026-12-13",
-      "text": "Something’s off, I can’t connect with the writing style. Each time a sentence is reaching brillaince, it falls short."
-    },
-    {
       "id": "ari-100-pinjar-23-2026-12-12",
       "readerId": "ari-100",
       "readerName": "Ari",
@@ -79254,6 +79386,17 @@
       "dayNumber": 23,
       "date": "2026-12-12",
       "text": "Some truly heartbreaking stuff"
+    },
+    {
+      "id": "girish-bandit queens-23-2026-12-12",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "bandit queens",
+      "bookTitle": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "dayNumber": 23,
+      "date": "2026-12-12",
+      "text": "might not finish this one on time"
     },
     {
       "id": "vaishnavi-incorruptible-23-2026-12-12",
@@ -79289,17 +79432,6 @@
       "text": "A very inspiring book that makes you look at what is really possible if the mind and body are aligned! Loved reading this one!"
     },
     {
-      "id": "girish-bandit queens-23-2026-12-12",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "bandit queens",
-      "bookTitle": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "dayNumber": 23,
-      "date": "2026-12-12",
-      "text": "might not finish this one on time"
-    },
-    {
       "id": "91-92471-42432-emperors soul-5-2026-12-12",
       "readerId": "91-92471-42432",
       "readerName": "Rajasri",
@@ -79309,6 +79441,28 @@
       "dayNumber": 5,
       "date": "2026-12-12",
       "text": "What I loved was where the idea came from. In his postscript, Sanderson mentions that a visit to Taiwan, where he saw Seal stamps at the National Palace Museum helped spark the idea of soul stamps. I love how he took something real with a long history in Asian art and culture and made a whole fantastical world of possibility around it. I had a wonderful time reading it and can't wait to read the other cosmere novels!"
+    },
+    {
+      "id": "91-63660-97776-fine balance-22-2026-12-11",
+      "readerId": "91-63660-97776",
+      "readerName": "Mohit",
+      "bookKey": "fine balance",
+      "bookTitle": "A Fine Balance",
+      "author": "Rohinton Mistry",
+      "dayNumber": 22,
+      "date": "2026-12-11",
+      "text": "I might try to finish it this weekend. Really good so far"
+    },
+    {
+      "id": "girish-bandit queens-22-2026-12-11",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "bandit queens",
+      "bookTitle": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "dayNumber": 22,
+      "date": "2026-12-11",
+      "text": "Some twists in the story keeping me occupied."
     },
     {
       "id": "abhi-katabasis-22-2026-12-11",
@@ -79331,17 +79485,6 @@
       "dayNumber": 22,
       "date": "2026-12-11",
       "text": "Really loved this short story about the alternate fate and interactions of C.S Lewis and Alan Turing. I still don't really understand how something that lacks free will can eventually create free will but it was a wonderful story that inspires both joy and sadness. Wish Greg continued to write stories like this instead of retreating with his literary skills to entirely alien structured fictional universes."
-    },
-    {
-      "id": "91-63660-97776-fine balance-22-2026-12-11",
-      "readerId": "91-63660-97776",
-      "readerName": "Mohit",
-      "bookKey": "fine balance",
-      "bookTitle": "A Fine Balance",
-      "author": "Rohinton Mistry",
-      "dayNumber": 22,
-      "date": "2026-12-11",
-      "text": "I might try to finish it this weekend. Really good so far"
     },
     {
       "id": "vaishnavi-incorruptible-22-2026-12-11",
@@ -79377,17 +79520,6 @@
       "text": "What an obsession and drive!"
     },
     {
-      "id": "girish-bandit queens-22-2026-12-11",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "bandit queens",
-      "bookTitle": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "dayNumber": 22,
-      "date": "2026-12-11",
-      "text": "Some twists in the story keeping me occupied."
-    },
-    {
       "id": "saye-sharan-utl-remains of the day-9-2026-12-11",
       "readerId": "saye-sharan-utl",
       "readerName": "Saye",
@@ -79421,17 +79553,6 @@
       "text": "Untold stories about Firaq Gorakhpuri, a prominent Urdu poet. Who knew his real name was Raghupati Sahay!"
     },
     {
-      "id": "abhi-division by zero short story-21-2026-12-10",
-      "readerId": "abhi",
-      "readerName": "Abhi",
-      "bookKey": "division by zero short story",
-      "bookTitle": "Division by Zero, short story",
-      "author": "Ted Chiang",
-      "dayNumber": 21,
-      "date": "2026-12-10",
-      "text": "Damn I love how Ted Chiang intertwines the emotional and the abstract in this story. How the ending leads to a very beautiful and bitter entwining of the failure of logic and the failure of love. Amazing."
-    },
-    {
       "id": "91-63660-97776-fine balance-21-2026-12-10",
       "readerId": "91-63660-97776",
       "readerName": "Mohit",
@@ -79443,15 +79564,15 @@
       "text": "Setting aside the hastened writing, I am really enjoying this."
     },
     {
-      "id": "vaishnavi-foolproof-21-2026-12-10",
-      "readerId": "vaishnavi",
-      "readerName": "Vaishnavi",
-      "bookKey": "foolproof",
-      "bookTitle": "Foolproof",
-      "author": "Sander van der Linden",
+      "id": "91-99678-35094-बूरी औरत की पहली कथा by किश्वर नाहीद translated from urdu-21-2026-12-10",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "बूरी औरत की पहली कथा by किश्वर नाहीद translated from urdu",
+      "bookTitle": "बूरी औरत की पहली कथा by किश्वर नाहीद, translated from urdu",
+      "author": "बृजेश अंबर",
       "dayNumber": 21,
       "date": "2026-12-10",
-      "text": "The world needs more experts, not people who know their stuff, but can assure everyone else that it's going to be okay."
+      "text": "Her narrative style has chutzpah and also self-reflection with an alarmingly critical lens. What a phenomenal writer!"
     },
     {
       "id": "girish-bandit queens-21-2026-12-10",
@@ -79465,6 +79586,28 @@
       "text": "Hope I finish this before the weekend."
     },
     {
+      "id": "abhi-division by zero short story-21-2026-12-10",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "division by zero short story",
+      "bookTitle": "Division by Zero, short story",
+      "author": "Ted Chiang",
+      "dayNumber": 21,
+      "date": "2026-12-10",
+      "text": "Damn I love how Ted Chiang intertwines the emotional and the abstract in this story. How the ending leads to a very beautiful and bitter entwining of the failure of logic and the failure of love. Amazing."
+    },
+    {
+      "id": "vaishnavi-foolproof-21-2026-12-10",
+      "readerId": "vaishnavi",
+      "readerName": "Vaishnavi",
+      "bookKey": "foolproof",
+      "bookTitle": "Foolproof",
+      "author": "Sander van der Linden",
+      "dayNumber": 21,
+      "date": "2026-12-10",
+      "text": "The world needs more experts, not people who know their stuff, but can assure everyone else that it's going to be okay."
+    },
+    {
       "id": "91-72046-79615-best offer wins-21-2026-12-10",
       "readerId": "91-72046-79615",
       "readerName": "Pranathi",
@@ -79474,17 +79617,6 @@
       "dayNumber": 21,
       "date": "2026-12-10",
       "text": "Omg, everything to buy a house"
-    },
-    {
-      "id": "91-99678-35094-बूरी औरत की पहली कथा by किश्वर नाहीद translated from urdu-21-2026-12-10",
-      "readerId": "91-99678-35094",
-      "readerName": "Sharayu",
-      "bookKey": "बूरी औरत की पहली कथा by किश्वर नाहीद translated from urdu",
-      "bookTitle": "बूरी औरत की पहली कथा by किश्वर नाहीद, translated from urdu",
-      "author": "बृजेश अंबर",
-      "dayNumber": 21,
-      "date": "2026-12-10",
-      "text": "Her narrative style has chutzpah and also self-reflection with an alarmingly critical lens. What a phenomenal writer!"
     },
     {
       "id": "91-99678-35094-बूरी औरत की पहली कथा by किश्वर नाहीद translated from urdu-20-2026-12-10",
@@ -79520,17 +79652,6 @@
       "text": "The Slump Buster 3000. Don't you just love a fantasy novel that has the audacity to begin with an extremely confusing glossary? And the humor is A+."
     },
     {
-      "id": "abhi-identity the demand for dignity and the politics of resentment-20-2026-12-09",
-      "readerId": "abhi",
-      "readerName": "Abhi",
-      "bookKey": "identity the demand for dignity and the politics of resentment",
-      "bookTitle": "Identity: The Demand for Dignity and the Politics of Resentment",
-      "author": "Francis Fukuyama",
-      "dayNumber": 20,
-      "date": "2026-12-09",
-      "text": "Really good book that establishes the birthing influence of the Enlightenment on the modern concept of Identity, which emerged as a socio-political alternative to declining belief in the Divine and as a result of the social flux caused by industrialisation and urbanization. The claim that demands for recognition of the dignity of particular identity groups are actual positional goods/goals that often triumph over the material well being of those identity groups explains a lot of political developments in the past 36ish years."
-    },
-    {
       "id": "91-63660-97776-fine balance-20-2026-12-09",
       "readerId": "91-63660-97776",
       "readerName": "Mohit",
@@ -79542,17 +79663,6 @@
       "text": "I just realized that I've added 06/12/2026 dates twice. I was one day behind ever since. Oh and the book is nicely improving."
     },
     {
-      "id": "vaishnavi-foolproof-20-2026-12-09",
-      "readerId": "vaishnavi",
-      "readerName": "Vaishnavi",
-      "bookKey": "foolproof",
-      "bookTitle": "Foolproof",
-      "author": "Sander van der Linden",
-      "dayNumber": 20,
-      "date": "2026-12-09",
-      "text": "I would actually recommend this book, but maybe I should have taken some more time reading it"
-    },
-    {
       "id": "girish-bandit queens-20-2026-12-09",
       "readerId": "girish",
       "readerName": "Girish",
@@ -79562,6 +79672,28 @@
       "dayNumber": 20,
       "date": "2026-12-09",
       "text": "Although the language is not convincing for the characters I’m liking the story - the way it is progressing."
+    },
+    {
+      "id": "abhi-identity the demand for dignity and the politics of resentment-20-2026-12-09",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "identity the demand for dignity and the politics of resentment",
+      "bookTitle": "Identity: The Demand for Dignity and the Politics of Resentment",
+      "author": "Francis Fukuyama",
+      "dayNumber": 20,
+      "date": "2026-12-09",
+      "text": "Really good book that establishes the birthing influence of the Enlightenment on the modern concept of Identity, which emerged as a socio-political alternative to declining belief in the Divine and as a result of the social flux caused by industrialisation and urbanization. The claim that demands for recognition of the dignity of particular identity groups are actual positional goods/goals that often triumph over the material well being of those identity groups explains a lot of political developments in the past 36ish years."
+    },
+    {
+      "id": "vaishnavi-foolproof-20-2026-12-09",
+      "readerId": "vaishnavi",
+      "readerName": "Vaishnavi",
+      "bookKey": "foolproof",
+      "bookTitle": "Foolproof",
+      "author": "Sander van der Linden",
+      "dayNumber": 20,
+      "date": "2026-12-09",
+      "text": "I would actually recommend this book, but maybe I should have taken some more time reading it"
     },
     {
       "id": "pratyush-neogi-there are no giant crabs in this novel a novel of giant crabs-20-2026-12-09",
@@ -79597,6 +79729,39 @@
       "text": "As a prose-above-everything-else reader, go girl give us nothing."
     },
     {
+      "id": "91-63660-97776-fine balance-19-2026-12-08",
+      "readerId": "91-63660-97776",
+      "readerName": "Mohit",
+      "bookKey": "fine balance",
+      "bookTitle": "A Fine Balance",
+      "author": "Rohinton Mistry",
+      "dayNumber": 19,
+      "date": "2026-12-08",
+      "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
+    },
+    {
+      "id": "likhitha-house of spirits-19-2026-12-08",
+      "readerId": "likhitha",
+      "readerName": "Likhitha",
+      "bookKey": "house of spirits",
+      "bookTitle": "House of Spirits",
+      "author": "Isabel Allende",
+      "dayNumber": 19,
+      "date": "2026-12-08",
+      "text": "I’m suprised the writing style is more archaic than I expected."
+    },
+    {
+      "id": "girish-bandit queens-19-2026-12-08",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "bandit queens",
+      "bookTitle": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "dayNumber": 19,
+      "date": "2026-12-08",
+      "text": "Bunch of clues making this story entertaining. Couldn’t read further."
+    },
+    {
       "id": "abhi-border guards sci fi short story-19-2026-12-08",
       "readerId": "abhi",
       "readerName": "Abhi",
@@ -79617,17 +79782,6 @@
       "dayNumber": 19,
       "date": "2026-12-08",
       "text": "Unputdownnable for the hopeless romantic in me. Highly likely this will become a movie soon."
-    },
-    {
-      "id": "91-63660-97776-fine balance-19-2026-12-08",
-      "readerId": "91-63660-97776",
-      "readerName": "Mohit",
-      "bookKey": "fine balance",
-      "bookTitle": "A Fine Balance",
-      "author": "Rohinton Mistry",
-      "dayNumber": 19,
-      "date": "2026-12-08",
-      "text": "To be honest I am not a big fan of how this book has started, especially with all the information dump, but I am going to push through"
     },
     {
       "id": "vaishnavi-shaping the future of social media-19-2026-12-08",
@@ -79652,28 +79806,6 @@
       "text": "Want to experience a trail run someday😌"
     },
     {
-      "id": "girish-bandit queens-19-2026-12-08",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "bandit queens",
-      "bookTitle": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "dayNumber": 19,
-      "date": "2026-12-08",
-      "text": "Bunch of clues making this story entertaining. Couldn’t read further."
-    },
-    {
-      "id": "likhitha-house of spirits-19-2026-12-08",
-      "readerId": "likhitha",
-      "readerName": "Likhitha",
-      "bookKey": "house of spirits",
-      "bookTitle": "House of Spirits",
-      "author": "Isabel Allende",
-      "dayNumber": 19,
-      "date": "2026-12-08",
-      "text": "I’m suprised the writing style is more archaic than I expected."
-    },
-    {
       "id": "ari-100-dead in the water-18-2026-12-07",
       "readerId": "ari-100",
       "readerName": "Ari",
@@ -79683,17 +79815,6 @@
       "dayNumber": 18,
       "date": "2026-12-07",
       "text": "absolutely loved it, based on real events and investigative journalism but reads like a real crime mystery thriller, fast paced and reveals so many things."
-    },
-    {
-      "id": "91-96649-11561-cant hurt me-18-2026-12-07",
-      "readerId": "91-96649-11561",
-      "readerName": "Paras",
-      "bookKey": "cant hurt me",
-      "bookTitle": "Can't Hurt Me",
-      "author": "",
-      "dayNumber": 18,
-      "date": "2026-12-07",
-      "text": "Chapter 6 was an exciting read"
     },
     {
       "id": "girish-bandit queens-18-2026-12-07",
@@ -79707,15 +79828,15 @@
       "text": "Enjoying this book. I am hooked."
     },
     {
-      "id": "abhi-all systems red-17-2026-12-06",
-      "readerId": "abhi",
-      "readerName": "Abhi",
-      "bookKey": "all systems red",
-      "bookTitle": "All Systems Red' (The Murderbot Diaries #1)",
-      "author": "Martha Wells",
-      "dayNumber": 17,
-      "date": "2026-12-06",
-      "text": "Good book but not to my taste I'm afraid."
+      "id": "91-96649-11561-cant hurt me-18-2026-12-07",
+      "readerId": "91-96649-11561",
+      "readerName": "Paras",
+      "bookKey": "cant hurt me",
+      "bookTitle": "Can't Hurt Me",
+      "author": "",
+      "dayNumber": 18,
+      "date": "2026-12-07",
+      "text": "Chapter 6 was an exciting read"
     },
     {
       "id": "91-63660-97776-fine balance-17-2026-12-06",
@@ -79740,6 +79861,28 @@
       "text": "I don't know what to make of Book 1 😐"
     },
     {
+      "id": "girish-bandit queens-17-2026-12-06",
+      "readerId": "girish",
+      "readerName": "Girish",
+      "bookKey": "bandit queens",
+      "bookTitle": "The Bandit Queens",
+      "author": "Parini Shroff",
+      "dayNumber": 17,
+      "date": "2026-12-06",
+      "text": "I always enjoy the books which has a bit of humour in it. This author has a good sense of humour 😀"
+    },
+    {
+      "id": "abhi-all systems red-17-2026-12-06",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "all systems red",
+      "bookTitle": "All Systems Red' (The Murderbot Diaries #1)",
+      "author": "Martha Wells",
+      "dayNumber": 17,
+      "date": "2026-12-06",
+      "text": "Good book but not to my taste I'm afraid."
+    },
+    {
       "id": "91-96649-11561-cant hurt me-17-2026-12-06",
       "readerId": "91-96649-11561",
       "readerName": "Paras",
@@ -79751,15 +79894,37 @@
       "text": "Going through physical and mental hell and callousing the mind"
     },
     {
-      "id": "girish-bandit queens-17-2026-12-06",
+      "id": "91-63660-97776-11 22 63-16-2026-12-05",
+      "readerId": "91-63660-97776",
+      "readerName": "Mohit",
+      "bookKey": "11 22 63",
+      "bookTitle": "11/22/63",
+      "author": "Stephen King",
+      "dayNumber": 16,
+      "date": "2026-12-05",
+      "text": "I am speechless. This was as close to perfection as any book can get. It's possible that once the adrenaline wears off I'd start thinking about the flaws in this book, but there won't be much because this is too good."
+    },
+    {
+      "id": "91-99676-97694-mistakes i made at work-16-2026-12-05",
+      "readerId": "91-99676-97694",
+      "readerName": "Ratna",
+      "bookKey": "mistakes i made at work",
+      "bookTitle": "Mistakes I Made at Work",
+      "author": "Jessica Bacal",
+      "dayNumber": 16,
+      "date": "2026-12-05",
+      "text": "Hit my first struggle trying to keep up my reading streak, too many things happening in a day. Still managed to read few pages just to post an update here 😅"
+    },
+    {
+      "id": "girish-bandit queens-16-2026-12-05",
       "readerId": "girish",
       "readerName": "Girish",
       "bookKey": "bandit queens",
       "bookTitle": "The Bandit Queens",
       "author": "Parini Shroff",
-      "dayNumber": 17,
-      "date": "2026-12-06",
-      "text": "I always enjoy the books which has a bit of humour in it. This author has a good sense of humour 😀"
+      "dayNumber": 16,
+      "date": "2026-12-05",
+      "text": "The characters are well framed. Liking the story so far."
     },
     {
       "id": "abhi-why americans are afraid of dragons essay-16-2026-12-05",
@@ -79795,17 +79960,6 @@
       "text": "little flicks of substance and genuine arguments in a book long rant and biased writing"
     },
     {
-      "id": "91-63660-97776-11 22 63-16-2026-12-05",
-      "readerId": "91-63660-97776",
-      "readerName": "Mohit",
-      "bookKey": "11 22 63",
-      "bookTitle": "11/22/63",
-      "author": "Stephen King",
-      "dayNumber": 16,
-      "date": "2026-12-05",
-      "text": "I am speechless. This was as close to perfection as any book can get. It's possible that once the adrenaline wears off I'd start thinking about the flaws in this book, but there won't be much because this is too good."
-    },
-    {
       "id": "vaishnavi-foolproof-16-2026-12-05",
       "readerId": "vaishnavi",
       "readerName": "Vaishnavi",
@@ -79815,28 +79969,6 @@
       "dayNumber": 16,
       "date": "2026-12-05",
       "text": "I'm getting a little saturated reading, might switch gears briefly"
-    },
-    {
-      "id": "91-99676-97694-mistakes i made at work-16-2026-12-05",
-      "readerId": "91-99676-97694",
-      "readerName": "Ratna",
-      "bookKey": "mistakes i made at work",
-      "bookTitle": "Mistakes I Made at Work",
-      "author": "Jessica Bacal",
-      "dayNumber": 16,
-      "date": "2026-12-05",
-      "text": "Hit my first struggle trying to keep up my reading streak, too many things happening in a day. Still managed to read few pages just to post an update here 😅"
-    },
-    {
-      "id": "girish-bandit queens-16-2026-12-05",
-      "readerId": "girish",
-      "readerName": "Girish",
-      "bookKey": "bandit queens",
-      "bookTitle": "The Bandit Queens",
-      "author": "Parini Shroff",
-      "dayNumber": 16,
-      "date": "2026-12-05",
-      "text": "The characters are well framed. Liking the story so far."
     },
     {
       "id": "91-72046-79615-best offer wins-16-2026-12-05",
@@ -79872,17 +80004,6 @@
       "text": "A morbid tale of being"
     },
     {
-      "id": "abhi-i want to die but i want to eat tteokbokki-15-2026-12-04",
-      "readerId": "abhi",
-      "readerName": "Abhi",
-      "bookKey": "i want to die but i want to eat tteokbokki",
-      "bookTitle": "I want to die but I want to eat Tteokbokki",
-      "author": "Baek Sehee",
-      "dayNumber": 15,
-      "date": "2026-12-04",
-      "text": "I can see y ppl like this book. It's a really emotionally intimate look at the author's life. Damn the psychiatrist here also functions as her therapist for short durations. Quite rare to see a person wield both roles. Apparently it's common in Korea but rare in India due to shortage of psychiatrists and high caseloads here."
-    },
-    {
       "id": "91-99676-97694-mistakes i made at work-15-2026-12-04",
       "readerId": "91-99676-97694",
       "readerName": "Ratna",
@@ -79894,26 +80015,26 @@
       "text": "Korean book is mildly interesting so far but I wonder if some nuance is lost in translation."
     },
     {
-      "id": "you-going postal-15-2026-12-04",
-      "readerId": "you",
-      "readerName": "Himavarshith",
-      "bookKey": "going postal",
-      "bookTitle": "Going Postal",
-      "author": "Terry Pratchett",
+      "id": "likhitha-east of eden-15-2026-12-04",
+      "readerId": "likhitha",
+      "readerName": "Likhitha",
+      "bookKey": "east of eden",
+      "bookTitle": "East of Eden",
+      "author": "John Steinbeck",
       "dayNumber": 15,
       "date": "2026-12-04",
-      "text": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
+      "text": "The last 200 pages were such a disappointment, I almost cried. What a waste of beautiful prose over such bland af characters that kept popping up."
     },
     {
-      "id": "91-96649-11561-cant hurt me-15-2026-12-04",
-      "readerId": "91-96649-11561",
-      "readerName": "Paras",
-      "bookKey": "cant hurt me",
-      "bookTitle": "Can't Hurt Me",
-      "author": "",
+      "id": "91-99678-35094-belonging a journey of love-15-2026-12-04",
+      "readerId": "91-99678-35094",
+      "readerName": "Sharayu",
+      "bookKey": "belonging a journey of love",
+      "bookTitle": "Belonging: A Journey of Love",
+      "author": "Sonia Gandhi",
       "dayNumber": 15,
       "date": "2026-12-04",
-      "text": "Armoured Mind🔥"
+      "text": "We now venture into hardcore politics which everybody seemed to wonder took so long in the book to be described as they clearly failed to resonate with the ordinariness present in her life. Only someone who is comfortable in the mundane domesticity could write it all and still make it sound so very normal."
     },
     {
       "id": "girish-bandit queens-15-2026-12-04",
@@ -79927,6 +80048,17 @@
       "text": "Started this in order to finish before the lit fest and the Meetup."
     },
     {
+      "id": "abhi-i want to die but i want to eat tteokbokki-15-2026-12-04",
+      "readerId": "abhi",
+      "readerName": "Abhi",
+      "bookKey": "i want to die but i want to eat tteokbokki",
+      "bookTitle": "I want to die but I want to eat Tteokbokki",
+      "author": "Baek Sehee",
+      "dayNumber": 15,
+      "date": "2026-12-04",
+      "text": "I can see y ppl like this book. It's a really emotionally intimate look at the author's life. Damn the psychiatrist here also functions as her therapist for short durations. Quite rare to see a person wield both roles. Apparently it's common in Korea but rare in India due to shortage of psychiatrists and high caseloads here."
+    },
+    {
       "id": "pratyush-neogi-our share of night-15-2026-12-04",
       "readerId": "pratyush-neogi",
       "readerName": "Pratyush",
@@ -79938,15 +80070,15 @@
       "text": "Gosh, my reading is going at a snail's pace recently. I work a transferable job and recently got transferred to a new post after my tenure was over. I'm not getting any time to read in this posting 😭. The only thing that's keeping me reading, even if it's just 10 pages daily is this challenge. I hope I get out of this slump soon."
     },
     {
-      "id": "likhitha-east of eden-15-2026-12-04",
-      "readerId": "likhitha",
-      "readerName": "Likhitha",
-      "bookKey": "east of eden",
-      "bookTitle": "East of Eden",
-      "author": "John Steinbeck",
+      "id": "you-going postal-15-2026-12-04",
+      "readerId": "you",
+      "readerName": "Himavarshith",
+      "bookKey": "going postal",
+      "bookTitle": "Going Postal",
+      "author": "Terry Pratchett",
       "dayNumber": 15,
       "date": "2026-12-04",
-      "text": "The last 200 pages were such a disappointment, I almost cried. What a waste of beautiful prose over such bland af characters that kept popping up."
+      "text": "wonderful read , such fun and interesting world building, though the true star is its excellent main character who is very rootable along the quirky bunch of side characters. Slow start but becomes pretty fast paced by the second half. Highly recommended 8.5/10"
     }
   ],
   "unparsedMessages": [],
