@@ -248,7 +248,10 @@ function isRuleOrTemplateMessage(body) {
 // Extract day numbers from a "Day ..." line, e.g.:
 // "Day 5", "Day: 8", "Day 3 & 4", "Day 1,2,3", "Day 2-3", "Day1 and Day2", "Day - 10"
 function parseDayHeader(line) {
-  const clean = line.replace(/[*_`~]/g, "").trim();
+  const clean = line
+    .replace(/[*_`~]/g, "")
+    .trim()
+    .replace(/^date\s+(\d{1,3})\s*$/i, "Day $1");
   // Match leading "Day" / "Days" followed by numbers separated by &, and, comma, dash
   const m = clean.match(
     /^days?\s*[:\-–#]?\s*(\d{1,3})(?:\s*(?:,|&|and|-|–)\s*(?:days?\s*[:\-–#]?\s*)?(\d{1,3}))*(?:\s*(?:,|&|and|-|–)\s*(?:days?\s*[:\-–#]?\s*)?(\d{1,3}))?/i,
@@ -295,7 +298,11 @@ function splitIntoDayBlocks(body) {
   const dayStartIndices = [];
   for (let i = 0; i < lines.length; i++) {
     const t = lines[i].replace(/[*_`]/g, "").trim();
-    if (/^days?\s*[:\-–#]?\s*\d{1,3}\b/i.test(t)) {
+    const nextT = (lines[i + 1] || "").replace(/[*_`]/g, "").trim();
+    if (
+      /^days?\s*[:\-–#]?\s*\d{1,3}\b/i.test(t) ||
+      (/^date\s+\d{1,3}\s*$/i.test(t) && /^dates?\s*[:\-–.]/i.test(nextT))
+    ) {
       dayStartIndices.push(i);
     }
   }
@@ -521,9 +528,9 @@ function splitTitleAndAuthor(rawBook) {
     };
   }
 
-  // Handle "Author's Title" like "N.K. Jemisin's The Fifth Season"
+  // Handle "Author's Title" like "N.K. Jemisin's The Fifth Season" (skip titles starting with "The/A/An")
   const possMatch = cleaned.match(/^([A-Z][A-Za-z.\s]{2,30})'s\s+(.+)$/);
-  if (possMatch) {
+  if (possMatch && !/^(?:the|a|an)\s+/i.test(possMatch[1])) {
     return {
       title: possMatch[2].trim(),
       author: cleanAuthorName(possMatch[1]),
@@ -555,7 +562,7 @@ function cleanAuthorName(author) {
   return author
     .replace(/\((?:re-?read|audiobook|ebook|e-book|kindle)\)/gi, "")
     .replace(/[\p{Emoji_Presentation}\p{Extended_Pictographic}]/gu, "")
-    .replace(/[.\s]+$/, "")
+    .replace(/^[(\s]+|[).\s]+$/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -572,6 +579,11 @@ const CANONICAL_BOOK_KEYS = {
   "suicidal empathy dying to be kind": "suicidal empathy",
   "atlas of heart": "atlas of the heart",
   "animal farm re read": "animal farm",
+  "drive your plough over the bones of the dead": "drive your plow over the bones of the dead",
+  "there is no antimemetics division": "there is no anti memetics divison",
+  "papilan part 1": "papilan",
+  "papilan part 2": "papilan 2",
+  "papilan2": "papilan 2",
 };
 
 function normalizeBookKey(title) {
@@ -706,8 +718,10 @@ function parseDayBlock(blockText, fallbackDateIso) {
       capturingReflectionTarget = null;
       continue;
     }
-    // "Book <title>" without colon, e.g. "Book malegalalli madumagalu by kuvempu"
-    const bookNoColon = stripped.match(/^book\s+(?!\d+\s*[:\-–]?$)([A-Za-z0-9'"‘“].+)$/i);
+    // "Book <title>" without colon, e.g. "Book malegalalli madumagalu by kuvempu" (skip "Book finished"/"Book completed")
+    const bookNoColon = stripped.match(
+      /^book\s+(?!\d+\s*[:\-–]?$|(?:finished|completed|done|over)\s*$)([A-Za-z0-9'"‘“].+)$/i,
+    );
     if (bookNoColon) {
       commitBook();
       const parsed = splitTitleAndAuthor(bookNoColon[1]);
@@ -824,30 +838,55 @@ function parseDayBlock(blockText, fallbackDateIso) {
       continue;
     }
 
-    // 5. Unlabeled book line (e.g. "Humbolts gift" or "Belonging by Sonia Gandhi")
+    // 5. Unlabeled book line (e.g. "Humbolts gift", "Belonging by Sonia Gandhi", or "Papilan2 226-end")
     if (
       !currentBook &&
-      !/^(missed|sorry|note|ps\b|correction)/i.test(stripped) &&
+      !/^(missed|sorry|note|ps\b|correction|finished|completed|done|happy\s+new\s+year)/i.test(stripped) &&
       stripped.length >= 2 &&
       stripped.length <= 140
     ) {
-      const parsed = splitTitleAndAuthor(stripped);
-      currentBook = {
-        title: parsed.title,
-        author: parsed.author,
-        progress: parsed.inlineProgress
-          ? parseProgressText(parsed.inlineProgress)
-          : null,
-        reflection: null,
-      };
+      const trailingEndProg = stripped.match(
+        /^(.+?)\s+(\d{1,4}\s*[-–]\s*(?:\d{1,4}|end))\s*$/i,
+      );
+      if (trailingEndProg) {
+        const parsed = splitTitleAndAuthor(trailingEndProg[1]);
+        currentBook = {
+          title: parsed.title,
+          author: parsed.author,
+          progress: parseProgressText(trailingEndProg[2]),
+          reflection: null,
+        };
+      } else {
+        const parsed = splitTitleAndAuthor(stripped);
+        currentBook = {
+          title: parsed.title,
+          author: parsed.author,
+          progress: parsed.inlineProgress
+            ? parseProgressText(parsed.inlineProgress)
+            : null,
+          reflection: null,
+        };
+      }
       continue;
     }
 
-    // 6. Unlabeled numeric range right after a book with no progress yet
+    // 6. Unlabeled numeric range right after a book with no progress yet, or standalone "finished"/"completed"/"book finished"
+    if (
+      currentBook &&
+      /^(?:book\s+)?(?:finished|completed|done)(?:\s+.*)?$/i.test(stripped) &&
+      stripped.length <= 35
+    ) {
+      if (!currentBook.progress) {
+        currentBook.progress = parseProgressText(stripped);
+      } else {
+        currentBook.progress = { ...currentBook.progress, isFinished: true };
+      }
+      continue;
+    }
     if (
       currentBook &&
       !currentBook.progress &&
-      /^\d{1,4}\s*[-–to]+\s*\d{1,4}\s*%?$/i.test(stripped)
+      /^\d{1,4}\s*[-–to]+\s*(?:\d{1,4}|end)\s*%?$/i.test(stripped)
     ) {
       currentBook.progress = parseProgressText(stripped);
       continue;

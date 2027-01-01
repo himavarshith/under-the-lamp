@@ -244,5 +244,47 @@
     "author": "Nellie Holman",
     "totalPages": 381,
     "source": "Goodreads"
+  },
+  "empire of the dawn": {
+    "title": "Empire of the Dawn",
+    "author": "Jay Kristoff",
+    "totalPages": 768,
+    "source": "Goodreads"
+  },
+  "drive your plow over the bones of the dead": {
+    "title": "Drive Your Plow Over the Bones of the Dead",
+    "author": "Olga Tokarczuk",
+    "totalPages": 274,
+    "source": "Goodreads"
+  },
+  "body keeps score": {
+    "title": "The Body Keeps the Score",
+    "author": "Bessel van der Kolk",
+    "totalPages": 464,
+    "source": "Goodreads"
+  },
+  "age of alchemy": {
+    "title": "The Age of Alchemy",
+    "author": "Kit Chapman",
+    "totalPages": 320,
+    "source": "Goodreads"
+  },
+  "murder of roger ackroyd": {
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "totalPages": 255,
+    "source": "Goodreads"
+  },
+  "limit": {
+    "title": "The Limit",
+    "author": "Rosalind Belben",
+    "totalPages": 112,
+    "source": "Goodreads"
+  },
+  "assassins apprentice": {
+    "title": "Assassin's Apprentice",
+    "author": "Robin Hobb",
+    "totalPages": 435,
+    "source": "Goodreads"
   }
 }
